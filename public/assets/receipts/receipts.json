@@ -4,7 +4,7 @@
     "tracks-1m": [
       {
         "name": "iPod Touch",
-        "secondary": "48 plays",
+        "secondary": "49 plays",
         "id": "1xqT27jSG1Y15vOXfsV0gv",
         "artist": "Ninajirachi",
         "album": "I Love My Computer",
@@ -12,7 +12,7 @@
         "ms": 196522,
         "pic": "https://i.scdn.co/image/ab67616d00001e023b9b742c5c525af6e6767d87",
         "url": "https://open.spotify.com/track/1xqT27jSG1Y15vOXfsV0gv",
-        "last": "2026-11-29T01:26:03.618Z"
+        "last": "2026-11-29T06:36:52.026Z"
       },
       {
         "name": "Talk",
@@ -87,18 +87,6 @@
         "last": "2026-11-28T19:06:50.272Z"
       },
       {
-        "name": "Cherry-coloured Funk",
-        "secondary": "14 plays",
-        "id": "37pKTyMwalomKCZjxTc2QZ",
-        "artist": "Cocteau Twins",
-        "album": "Heaven or Las Vegas",
-        "year": "1990",
-        "ms": 192466,
-        "pic": "https://i.scdn.co/image/ab67616d00001e02fe6211303e796f3d5b7a0e02",
-        "url": "https://open.spotify.com/track/37pKTyMwalomKCZjxTc2QZ",
-        "last": "2026-11-24T05:28:01.053Z"
-      },
-      {
         "name": "blade bird",
         "secondary": "14 plays",
         "id": "1zfPxWc0WSQ2MyVsGTLGtF",
@@ -111,22 +99,34 @@
         "last": "2026-11-29T01:42:38.545Z"
       },
       {
-        "name": "The Only Exception",
+        "name": "The Peace",
         "secondary": "13 plays",
-        "id": "7JIuqL4ZqkpfGKQhYlrirs",
-        "artist": "Paramore",
-        "album": "Brand New Eyes",
-        "year": "2009",
-        "ms": 267653,
-        "pic": "https://i.scdn.co/image/ab67616d00001e02e01d7d558032457b0e4883f6",
-        "url": "https://open.spotify.com/track/7JIuqL4ZqkpfGKQhYlrirs",
-        "last": "2026-11-23T04:13:11.022Z"
+        "id": "6wm3t4VpTxSFfOUgTMlHZM",
+        "artist": "underscores",
+        "album": "U",
+        "year": "2026",
+        "ms": 169500,
+        "pic": "https://i.scdn.co/image/ab67616d00001e02cab898cdda3ee7d1e9b25646",
+        "url": "https://open.spotify.com/track/6wm3t4VpTxSFfOUgTMlHZM",
+        "last": "2026-11-28T21:42:12.283Z"
+      },
+      {
+        "name": "Cherry-coloured Funk",
+        "secondary": "13 plays",
+        "id": "37pKTyMwalomKCZjxTc2QZ",
+        "artist": "Cocteau Twins",
+        "album": "Heaven or Las Vegas",
+        "year": "1990",
+        "ms": 192466,
+        "pic": "https://i.scdn.co/image/ab67616d00001e02fe6211303e796f3d5b7a0e02",
+        "url": "https://open.spotify.com/track/37pKTyMwalomKCZjxTc2QZ",
+        "last": "2026-11-24T05:28:01.053Z"
       }
     ],
     "artists-1m": [
       {
         "name": "Lucy Bedroque",
-        "secondary": "93 listens",
+        "secondary": "90 listens",
         "id": "2I8H267eH5va9da4vGt38O",
         "pic": "https://i.scdn.co/image/ab67616100005174100cfd4653979ed518fbf28f",
         "genres": [],
@@ -149,11 +149,6 @@
             "pic": "https://i.scdn.co/image/ab67616d00001e02928b9418e20589b7e47efa9f"
           },
           {
-            "name": "I KNOW (MY INFLUENCE)",
-            "plays": 4,
-            "pic": "https://i.scdn.co/image/ab67616d00001e02ee2648cc133c8719bd03de6a"
-          },
-          {
             "name": "ERASE YOUR SOCIAL",
             "plays": 4,
             "pic": "https://i.scdn.co/image/ab67616d00001e0242f1c3ef70c241fe934bbcca"
@@ -172,21 +167,26 @@
             "name": "Made In Italy",
             "plays": 2,
             "pic": "https://i.scdn.co/image/ab67616d00001e0235c2d75dff53d549933ca10b"
+          },
+          {
+            "name": "Mimosa",
+            "plays": 2,
+            "pic": "https://i.scdn.co/image/ab67616d00001e02367048530b1e018c30162d35"
           }
         ]
       },
       {
         "name": "Ninajirachi",
-        "secondary": "74 listens",
+        "secondary": "75 listens",
         "id": "3MekbRujJg5VZThubOlrkR",
         "pic": "https://i.scdn.co/image/ab676161000051746363b3a1630b8811a4d3d718",
         "genres": [],
         "url": "https://open.spotify.com/artist/3MekbRujJg5VZThubOlrkR",
-        "last": "2026-11-29T01:26:03.618Z",
+        "last": "2026-11-29T06:36:52.026Z",
         "tracks": [
           {
             "name": "iPod Touch",
-            "plays": 48,
+            "plays": 49,
             "pic": "https://i.scdn.co/image/ab67616d00001e023b9b742c5c525af6e6767d87"
           },
           {
@@ -278,57 +278,6 @@
         ]
       },
       {
-        "name": "The Strokes",
-        "secondary": "63 listens",
-        "id": "0epOFNiUfyON9EYx7Tpr6V",
-        "pic": "https://i.scdn.co/image/ab6761610000517498856eea770468af6dd999d9",
-        "genres": [],
-        "url": "https://open.spotify.com/artist/0epOFNiUfyON9EYx7Tpr6V",
-        "last": "2026-11-29T01:22:14.348Z",
-        "tracks": [
-          {
-            "name": "What Ever Happened?",
-            "plays": 43,
-            "pic": "https://i.scdn.co/image/ab67616d00001e020f35726025e0f025da4c688f"
-          },
-          {
-            "name": "Reptilia",
-            "plays": 7,
-            "pic": "https://i.scdn.co/image/ab67616d00001e020f35726025e0f025da4c688f"
-          },
-          {
-            "name": "The Adults Are Talking",
-            "plays": 4,
-            "pic": "https://i.scdn.co/image/ab67616d00001e02e3f1ba3de4659708c25d0f39"
-          },
-          {
-            "name": "Is This It",
-            "plays": 3,
-            "pic": "https://i.scdn.co/image/ab67616d00001e0213f2466b83507515291acce4"
-          },
-          {
-            "name": "Last Nite",
-            "plays": 2,
-            "pic": "https://i.scdn.co/image/ab67616d00001e0213f2466b83507515291acce4"
-          },
-          {
-            "name": "Hard To Explain",
-            "plays": 1,
-            "pic": "https://i.scdn.co/image/ab67616d00001e0213f2466b83507515291acce4"
-          },
-          {
-            "name": "Ode To The Mets",
-            "plays": 1,
-            "pic": "https://i.scdn.co/image/ab67616d00001e02e3f1ba3de4659708c25d0f39"
-          },
-          {
-            "name": "Someday",
-            "plays": 1,
-            "pic": "https://i.scdn.co/image/ab67616d00001e0213f2466b83507515291acce4"
-          }
-        ]
-      },
-      {
         "name": "A$AP Rocky",
         "secondary": "63 listens",
         "id": "13ubrt8QOOCPljQ2FL1Kca",
@@ -370,8 +319,59 @@
         ]
       },
       {
+        "name": "The Strokes",
+        "secondary": "62 listens",
+        "id": "0epOFNiUfyON9EYx7Tpr6V",
+        "pic": "https://i.scdn.co/image/ab6761610000517498856eea770468af6dd999d9",
+        "genres": [],
+        "url": "https://open.spotify.com/artist/0epOFNiUfyON9EYx7Tpr6V",
+        "last": "2026-11-29T01:22:14.348Z",
+        "tracks": [
+          {
+            "name": "What Ever Happened?",
+            "plays": 43,
+            "pic": "https://i.scdn.co/image/ab67616d00001e020f35726025e0f025da4c688f"
+          },
+          {
+            "name": "Reptilia",
+            "plays": 7,
+            "pic": "https://i.scdn.co/image/ab67616d00001e020f35726025e0f025da4c688f"
+          },
+          {
+            "name": "The Adults Are Talking",
+            "plays": 4,
+            "pic": "https://i.scdn.co/image/ab67616d00001e02e3f1ba3de4659708c25d0f39"
+          },
+          {
+            "name": "Is This It",
+            "plays": 3,
+            "pic": "https://i.scdn.co/image/ab67616d00001e0213f2466b83507515291acce4"
+          },
+          {
+            "name": "Hard To Explain",
+            "plays": 1,
+            "pic": "https://i.scdn.co/image/ab67616d00001e0213f2466b83507515291acce4"
+          },
+          {
+            "name": "Ode To The Mets",
+            "plays": 1,
+            "pic": "https://i.scdn.co/image/ab67616d00001e02e3f1ba3de4659708c25d0f39"
+          },
+          {
+            "name": "Someday",
+            "plays": 1,
+            "pic": "https://i.scdn.co/image/ab67616d00001e0213f2466b83507515291acce4"
+          },
+          {
+            "name": "The Modern Age",
+            "plays": 1,
+            "pic": "https://i.scdn.co/image/ab67616d00001e0213f2466b83507515291acce4"
+          }
+        ]
+      },
+      {
         "name": "beabadoobee",
-        "secondary": "61 listens",
+        "secondary": "59 listens",
         "id": "35l9BRT7MXmM8bv2WDQiyB",
         "pic": "https://i.scdn.co/image/ab676161000051748724b689605796e605b6b439",
         "genres": [],
@@ -385,18 +385,13 @@
           },
           {
             "name": "10:36",
-            "plays": 6,
+            "plays": 5,
             "pic": "https://i.scdn.co/image/ab67616d00001e02384d10f967c2b914de7e2713"
           },
           {
             "name": "Satellite",
             "plays": 3,
             "pic": "https://i.scdn.co/image/ab67616d00001e0212c805544ba208842da0d9f3"
-          },
-          {
-            "name": "Beaches",
-            "plays": 2,
-            "pic": "https://i.scdn.co/image/ab67616d00001e027d9a2e7835a178df7b0153aa"
           },
           {
             "name": "Cologne",
@@ -409,6 +404,11 @@
             "pic": "https://i.scdn.co/image/ab67616d00001e027d9a2e7835a178df7b0153aa"
           },
           {
+            "name": "Beaches",
+            "plays": 1,
+            "pic": "https://i.scdn.co/image/ab67616d00001e027d9a2e7835a178df7b0153aa"
+          },
+          {
             "name": "Sun Has Set",
             "plays": 1,
             "pic": "https://i.scdn.co/image/ab67616d00001e02068caa28105743b03ac6ee0f"
@@ -417,12 +417,12 @@
       },
       {
         "name": "underscores",
-        "secondary": "46 listens",
+        "secondary": "47 listens",
         "id": "7HfUJxeVTgrvhk0eWHFzV7",
         "pic": "https://i.scdn.co/image/ab67616100005174de8dfaf8e64fee65ef479e68",
         "genres": [],
         "url": "https://open.spotify.com/artist/7HfUJxeVTgrvhk0eWHFzV7",
-        "last": "2026-11-29T06:29:58.149Z",
+        "last": "2026-11-29T06:33:35.064Z",
         "tracks": [
           {
             "name": "The Peace",
@@ -431,7 +431,7 @@
           },
           {
             "name": "Do It",
-            "plays": 6,
+            "plays": 7,
             "pic": "https://i.scdn.co/image/ab67616d00001e02cab898cdda3ee7d1e9b25646"
           },
           {
@@ -468,7 +468,7 @@
       },
       {
         "name": "Paramore",
-        "secondary": "35 listens",
+        "secondary": "34 listens",
         "id": "74XFHRwlV6OrjEM0A2NCMF",
         "pic": "https://i.scdn.co/image/ab67616100005174b10c34546a4ca2d7faeb8865",
         "genres": [],
@@ -477,7 +477,7 @@
         "tracks": [
           {
             "name": "The Only Exception",
-            "plays": 13,
+            "plays": 12,
             "pic": "https://i.scdn.co/image/ab67616d00001e02e01d7d558032457b0e4883f6"
           },
           {
@@ -514,42 +514,6 @@
             "name": "Misery Business",
             "plays": 1,
             "pic": "https://i.scdn.co/image/ab67616d00001e0269966efa45b125ed6711b43c"
-          }
-        ]
-      },
-      {
-        "name": "Cocteau Twins",
-        "secondary": "29 listens",
-        "id": "5Wabl1lPdNOeIn0SQ5A1mp",
-        "pic": "https://i.scdn.co/image/ab6761610000517400f01cecce8a4475c3de0998",
-        "genres": [],
-        "url": "https://open.spotify.com/artist/5Wabl1lPdNOeIn0SQ5A1mp",
-        "last": "2026-11-24T05:28:01.053Z",
-        "tracks": [
-          {
-            "name": "Cherry-coloured Funk",
-            "plays": 14,
-            "pic": "https://i.scdn.co/image/ab67616d00001e02fe6211303e796f3d5b7a0e02"
-          },
-          {
-            "name": "Heaven or Las Vegas",
-            "plays": 12,
-            "pic": "https://i.scdn.co/image/ab67616d00001e02fe6211303e796f3d5b7a0e02"
-          },
-          {
-            "name": "Pitch the Baby",
-            "plays": 1,
-            "pic": "https://i.scdn.co/image/ab67616d00001e02fe6211303e796f3d5b7a0e02"
-          },
-          {
-            "name": "Iceblink Luck",
-            "plays": 1,
-            "pic": "https://i.scdn.co/image/ab67616d00001e02fe6211303e796f3d5b7a0e02"
-          },
-          {
-            "name": "Fifty-fifty Clown",
-            "plays": 1,
-            "pic": "https://i.scdn.co/image/ab67616d00001e02fe6211303e796f3d5b7a0e02"
           }
         ]
       },
@@ -603,12 +567,48 @@
             "pic": "https://i.scdn.co/image/ab67616d00001e022a6a5bd7ec690d91a384245d"
           }
         ]
+      },
+      {
+        "name": "Cocteau Twins",
+        "secondary": "27 listens",
+        "id": "5Wabl1lPdNOeIn0SQ5A1mp",
+        "pic": "https://i.scdn.co/image/ab6761610000517400f01cecce8a4475c3de0998",
+        "genres": [],
+        "url": "https://open.spotify.com/artist/5Wabl1lPdNOeIn0SQ5A1mp",
+        "last": "2026-11-24T05:28:01.053Z",
+        "tracks": [
+          {
+            "name": "Cherry-coloured Funk",
+            "plays": 13,
+            "pic": "https://i.scdn.co/image/ab67616d00001e02fe6211303e796f3d5b7a0e02"
+          },
+          {
+            "name": "Heaven or Las Vegas",
+            "plays": 11,
+            "pic": "https://i.scdn.co/image/ab67616d00001e02fe6211303e796f3d5b7a0e02"
+          },
+          {
+            "name": "Pitch the Baby",
+            "plays": 1,
+            "pic": "https://i.scdn.co/image/ab67616d00001e02fe6211303e796f3d5b7a0e02"
+          },
+          {
+            "name": "Iceblink Luck",
+            "plays": 1,
+            "pic": "https://i.scdn.co/image/ab67616d00001e02fe6211303e796f3d5b7a0e02"
+          },
+          {
+            "name": "Fifty-fifty Clown",
+            "plays": 1,
+            "pic": "https://i.scdn.co/image/ab67616d00001e02fe6211303e796f3d5b7a0e02"
+          }
+        ]
       }
     ],
     "tracks-6m": [
       {
         "name": "iPod Touch",
-        "secondary": "48 plays",
+        "secondary": "49 plays",
         "id": "1xqT27jSG1Y15vOXfsV0gv",
         "artist": "Ninajirachi",
         "album": "I Love My Computer",
@@ -616,7 +616,7 @@
         "ms": 196522,
         "pic": "https://i.scdn.co/image/ab67616d00001e023b9b742c5c525af6e6767d87",
         "url": "https://open.spotify.com/track/1xqT27jSG1Y15vOXfsV0gv",
-        "last": "2026-11-29T01:26:03.618Z"
+        "last": "2026-11-29T06:36:52.026Z"
       },
       {
         "name": "Talk",
@@ -781,16 +781,16 @@
       },
       {
         "name": "Ninajirachi",
-        "secondary": "74 listens",
+        "secondary": "75 listens",
         "id": "3MekbRujJg5VZThubOlrkR",
         "pic": "https://i.scdn.co/image/ab676161000051746363b3a1630b8811a4d3d718",
         "genres": [],
         "url": "https://open.spotify.com/artist/3MekbRujJg5VZThubOlrkR",
-        "last": "2026-11-29T01:26:03.618Z",
+        "last": "2026-11-29T06:36:52.026Z",
         "tracks": [
           {
             "name": "iPod Touch",
-            "plays": 48,
+            "plays": 49,
             "pic": "https://i.scdn.co/image/ab67616d00001e023b9b742c5c525af6e6767d87"
           },
           {
@@ -1021,12 +1021,12 @@
       },
       {
         "name": "underscores",
-        "secondary": "46 listens",
+        "secondary": "47 listens",
         "id": "7HfUJxeVTgrvhk0eWHFzV7",
         "pic": "https://i.scdn.co/image/ab67616100005174de8dfaf8e64fee65ef479e68",
         "genres": [],
         "url": "https://open.spotify.com/artist/7HfUJxeVTgrvhk0eWHFzV7",
-        "last": "2026-11-29T06:29:58.149Z",
+        "last": "2026-11-29T06:33:35.064Z",
         "tracks": [
           {
             "name": "The Peace",
@@ -1035,7 +1035,7 @@
           },
           {
             "name": "Do It",
-            "plays": 6,
+            "plays": 7,
             "pic": "https://i.scdn.co/image/ab67616d00001e02cab898cdda3ee7d1e9b25646"
           },
           {
