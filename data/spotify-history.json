@@ -17348,6 +17348,265 @@
       "artists": [
         "Lucy Bedroque"
       ]
+    },
+    {
+      "played_at": "2026-12-04T07:46:17.073Z",
+      "track_id": "3n6Djc8XgC8VJwe1MGmWYf",
+      "track_name": "Knot Me",
+      "artist_ids": [
+        "2I8H267eH5va9da4vGt38O"
+      ],
+      "artists": [
+        "Lucy Bedroque"
+      ]
+    },
+    {
+      "played_at": "2026-12-04T08:05:07.171Z",
+      "track_id": "4X3IYJyBLMVvynSDkSagAw",
+      "track_name": "undercover",
+      "artist_ids": [
+        "2qWWux0rPt1TL9UsygIpCA"
+      ],
+      "artists": [
+        "isobel"
+      ]
+    },
+    {
+      "played_at": "2026-12-04T08:07:33.962Z",
+      "track_id": "2tpK0AlCu4t8wSdA03IjVz",
+      "track_name": "sober sally",
+      "artist_ids": [
+        "2qWWux0rPt1TL9UsygIpCA",
+        "0RZtAmDno2JtPGBCfUjUOy"
+      ],
+      "artists": [
+        "isobel",
+        "kidlucky"
+      ]
+    },
+    {
+      "played_at": "2026-12-04T08:09:55.469Z",
+      "track_id": "6rt5TwRZDb3PcDAy0UP3jJ",
+      "track_name": "fauna",
+      "artist_ids": [
+        "2qWWux0rPt1TL9UsygIpCA"
+      ],
+      "artists": [
+        "isobel"
+      ]
+    },
+    {
+      "played_at": "2026-12-04T11:01:35.383Z",
+      "track_id": "1JvDkdCMyyuObD11ER5Zc3",
+      "track_name": "DANCE...",
+      "artist_ids": [
+        "4QM5QCHicznALtX885CnZC"
+      ],
+      "artists": [
+        "Slayyyter"
+      ]
+    },
+    {
+      "played_at": "2026-12-04T17:46:53.480Z",
+      "track_id": "6q2PbvM9UEig4r8xku7VIb",
+      "track_name": "HBA",
+      "artist_ids": [
+        "699OTQXzgjhIYAHMy9RyPD"
+      ],
+      "artists": [
+        "Playboi Carti"
+      ]
+    },
+    {
+      "played_at": "2026-12-04T17:49:19.165Z",
+      "track_id": "5YQ34RKhPrJzojv7LmbekW",
+      "track_name": "Eyesight",
+      "artist_ids": [
+        "0SL3lfuoRP67mrvkdnwIMA"
+      ],
+      "artists": [
+        "slayr"
+      ]
+    },
+    {
+      "played_at": "2026-12-04T17:51:26.868Z",
+      "track_id": "5sE9XpE2ukIwC2sYhIvUrs",
+      "track_name": "Made Sum Plans",
+      "artist_ids": [
+        "0uj6QiPsPfK8ywLC7uwBE1"
+      ],
+      "artists": [
+        "OsamaSon"
+      ]
+    },
+    {
+      "played_at": "2026-12-04T17:54:01.671Z",
+      "track_id": "4IBTU8b4bM3ycYYrvwcURk",
+      "track_name": "Fidelio",
+      "artist_ids": [
+        "0qc4BFxcwRFZfevTck4fOi"
+      ],
+      "artists": [
+        "fakemink"
+      ]
+    },
+    {
+      "played_at": "2026-12-04T17:57:53.623Z",
+      "track_id": "0CVbCtcdXAIw00YBXXbneu",
+      "track_name": "Delete",
+      "artist_ids": [
+        "3MekbRujJg5VZThubOlrkR"
+      ],
+      "artists": [
+        "Ninajirachi"
+      ]
+    },
+    {
+      "played_at": "2026-12-04T18:00:09.213Z",
+      "track_id": "1BpKJw4RZxaFB88NE5uxXf",
+      "track_name": "ILoveUIHateU",
+      "artist_ids": [
+        "699OTQXzgjhIYAHMy9RyPD"
+      ],
+      "artists": [
+        "Playboi Carti"
+      ]
+    },
+    {
+      "played_at": "2026-12-04T18:01:58.314Z",
+      "track_id": "2yXyDFCnB6qcAmMZA2HfEl",
+      "track_name": "MAKE IT RIGHT",
+      "artist_ids": [
+        "4lyCoxLN0aW7nJy5rec0tG"
+      ],
+      "artists": [
+        "daine"
+      ]
+    },
+    {
+      "played_at": "2026-12-04T18:04:32.512Z",
+      "track_id": "2NumN4ZhSOff680vGhRu03",
+      "track_name": "Holding",
+      "artist_ids": [
+        "0SL3lfuoRP67mrvkdnwIMA"
+      ],
+      "artists": [
+        "slayr"
+      ]
+    },
+    {
+      "played_at": "2026-12-04T18:06:25.208Z",
+      "track_id": "3h7QZ9cXhlOoh1ywJWS8GH",
+      "track_name": "Nothing like uuu",
+      "artist_ids": [
+        "2jl4qd6UbzeCmImT4nWbtA"
+      ],
+      "artists": [
+        "Nettspend"
+      ]
+    },
+    {
+      "played_at": "2026-12-04T18:08:36.430Z",
+      "track_id": "77q9G0H5wnXlT9OWm1QXTc",
+      "track_name": "Blow Me",
+      "artist_ids": [
+        "0qc4BFxcwRFZfevTck4fOi"
+      ],
+      "artists": [
+        "fakemink"
+      ]
+    },
+    {
+      "played_at": "2026-12-04T18:10:39.204Z",
+      "track_id": "6MXF0W1OJ36nSXxmPMD2q1",
+      "track_name": "Look At Me",
+      "artist_ids": [
+        "0qc4BFxcwRFZfevTck4fOi"
+      ],
+      "artists": [
+        "fakemink"
+      ]
+    },
+    {
+      "played_at": "2026-12-04T18:13:38.611Z",
+      "track_id": "41YlWhySoJVw2TXaxW1q5G",
+      "track_name": "afraid (feat. nate sib)",
+      "artist_ids": [
+        "72NhFAGG5Pt91VbheJeEPG",
+        "4TNu2ZIE566yKwEhOT8eTv"
+      ],
+      "artists": [
+        "2hollis",
+        "nate sib"
+      ]
+    },
+    {
+      "played_at": "2026-12-04T18:16:46.989Z",
+      "track_id": "187zHzb6JDM4YDSFNGkQ9u",
+      "track_name": "LANCEY OR LANCEY",
+      "artist_ids": [
+        "2LakckgvXEtJlKOYP6BO11"
+      ],
+      "artists": [
+        "Lancey Foux"
+      ]
+    },
+    {
+      "played_at": "2026-12-04T18:19:47.013Z",
+      "track_id": "6HvwmWTC5TOOxDyIKaxuzO",
+      "track_name": "Congrats",
+      "artist_ids": [
+        "0uj6QiPsPfK8ywLC7uwBE1"
+      ],
+      "artists": [
+        "OsamaSon"
+      ]
+    },
+    {
+      "played_at": "2026-12-04T18:37:26.899Z",
+      "track_id": "1xqT27jSG1Y15vOXfsV0gv",
+      "track_name": "iPod Touch",
+      "artist_ids": [
+        "3MekbRujJg5VZThubOlrkR"
+      ],
+      "artists": [
+        "Ninajirachi"
+      ]
+    },
+    {
+      "played_at": "2026-12-04T18:40:29.193Z",
+      "track_id": "1e1JKLEDKP7hEQzJfNAgPl",
+      "track_name": "Magnolia",
+      "artist_ids": [
+        "699OTQXzgjhIYAHMy9RyPD"
+      ],
+      "artists": [
+        "Playboi Carti"
+      ]
+    },
+    {
+      "played_at": "2026-12-04T18:42:17.098Z",
+      "track_id": "3RSeSeVmYBeCi4lolq6SJk",
+      "track_name": "Crush",
+      "artist_ids": [
+        "0qc4BFxcwRFZfevTck4fOi",
+        "1uiGVqVPmQxy5lD8SHGAy5"
+      ],
+      "artists": [
+        "fakemink",
+        "ok"
+      ]
+    },
+    {
+      "played_at": "2026-12-04T18:45:36.887Z",
+      "track_id": "6P8rBeOxn0ervew8cr0jcD",
+      "track_name": "Randomly",
+      "artist_ids": [
+        "5tQMB0cuNXdCtzovGt55uD"
+      ],
+      "artists": [
+        "LUCKI"
+      ]
     }
   ]
 }
