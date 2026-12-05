@@ -366,7 +366,7 @@
       },
       {
         "name": "beabadoobee",
-        "secondary": "58 listens",
+        "secondary": "57 listens",
         "id": "35l9BRT7MXmM8bv2WDQiyB",
         "pic": "https://i.scdn.co/image/ab676161000051748724b689605796e605b6b439",
         "genres": [],
@@ -380,7 +380,7 @@
           },
           {
             "name": "10:36",
-            "plays": 6,
+            "plays": 5,
             "pic": "https://i.scdn.co/image/ab67616d00001e02384d10f967c2b914de7e2713"
           },
           {
@@ -539,53 +539,33 @@
         ]
       },
       {
-        "name": "fakemink",
+        "name": "Frank Ocean",
         "secondary": "27 listens",
-        "id": "0qc4BFxcwRFZfevTck4fOi",
-        "pic": "https://i.scdn.co/image/ab67616100005174fea7ad1b3bc4a7f94234bd1c",
+        "id": "2h93pZq0e7k5yf4dywlkpM",
+        "pic": "https://i.scdn.co/image/ab67616100005174ee3123e593174208f9754fab",
         "genres": [],
-        "url": "https://open.spotify.com/artist/0qc4BFxcwRFZfevTck4fOi",
-        "last": "2026-12-04T18:42:17.098Z",
+        "url": "https://open.spotify.com/artist/2h93pZq0e7k5yf4dywlkpM",
+        "last": "2026-12-04T06:31:10.491Z",
         "tracks": [
           {
-            "name": "Easter Pink",
-            "plays": 7,
-            "pic": "https://i.scdn.co/image/ab67616d00001e02148b32e65eb2564ea53b5f74"
+            "name": "Self Control",
+            "plays": 9,
+            "pic": "https://i.scdn.co/image/ab67616d00001e02c5649add07ed3720be9d5526"
           },
           {
-            "name": "Face To Face",
-            "plays": 5,
-            "pic": "https://i.scdn.co/image/ab67616d00001e02909a8f4e79302b0d43737330"
+            "name": "Nights",
+            "plays": 8,
+            "pic": "https://i.scdn.co/image/ab67616d00001e02c5649add07ed3720be9d5526"
           },
           {
-            "name": "Crush",
+            "name": "Pink + White",
+            "plays": 6,
+            "pic": "https://i.scdn.co/image/ab67616d00001e02c5649add07ed3720be9d5526"
+          },
+          {
+            "name": "Bad Religion",
             "plays": 4,
-            "pic": "https://i.scdn.co/image/ab67616d00001e024a8d870aff0c63f489ebd063"
-          },
-          {
-            "name": "Celebrity Deathmatch",
-            "plays": 4,
-            "pic": "https://i.scdn.co/image/ab67616d00001e0211177bbdbdd2ed6f8d409616"
-          },
-          {
-            "name": "Blow Me",
-            "plays": 3,
-            "pic": "https://i.scdn.co/image/ab67616d00001e028524768edcd9faef59f8dc49"
-          },
-          {
-            "name": "MAKKA",
-            "plays": 2,
-            "pic": "https://i.scdn.co/image/ab67616d00001e0265ee509885af9d1e59ed7b55"
-          },
-          {
-            "name": "Fidelio",
-            "plays": 1,
-            "pic": "https://i.scdn.co/image/ab67616d00001e0256bd54fa17fce27a5fb19c1f"
-          },
-          {
-            "name": "Look At Me",
-            "plays": 1,
-            "pic": "https://i.scdn.co/image/ab67616d00001e02124264cc7959edf33748823c"
+            "pic": "https://i.scdn.co/image/ab67616d00001e027aede4855f6d0d738012e2e5"
           }
         ]
       }
@@ -1006,16 +986,16 @@
       },
       {
         "name": "PinkPantheress",
-        "secondary": "50 listens",
+        "secondary": "51 listens",
         "id": "78rUTD7y6Cy67W1RVzYs7t",
         "pic": "https://i.scdn.co/image/ab676161000051746bf10d74063b45938f5d8656",
         "genres": [],
         "url": "https://open.spotify.com/artist/78rUTD7y6Cy67W1RVzYs7t",
-        "last": "2026-12-04T05:59:37.983Z",
+        "last": "2026-12-04T21:13:04.674Z",
         "tracks": [
           {
             "name": "Stateside",
-            "plays": 11,
+            "plays": 12,
             "pic": "https://i.scdn.co/image/ab67616d00001e022a6a5bd7ec690d91a384245d"
           },
           {
@@ -1107,6 +1087,57 @@
         ]
       },
       {
+        "name": "fakemink",
+        "secondary": "44 listens",
+        "id": "0qc4BFxcwRFZfevTck4fOi",
+        "pic": "https://i.scdn.co/image/ab67616100005174fea7ad1b3bc4a7f94234bd1c",
+        "genres": [],
+        "url": "https://open.spotify.com/artist/0qc4BFxcwRFZfevTck4fOi",
+        "last": "2026-12-04T21:24:25.049Z",
+        "tracks": [
+          {
+            "name": "Easter Pink",
+            "plays": 13,
+            "pic": "https://i.scdn.co/image/ab67616d00001e02148b32e65eb2564ea53b5f74"
+          },
+          {
+            "name": "Face To Face",
+            "plays": 8,
+            "pic": "https://i.scdn.co/image/ab67616d00001e02909a8f4e79302b0d43737330"
+          },
+          {
+            "name": "Crush",
+            "plays": 5,
+            "pic": "https://i.scdn.co/image/ab67616d00001e024a8d870aff0c63f489ebd063"
+          },
+          {
+            "name": "Celebrity Deathmatch",
+            "plays": 5,
+            "pic": "https://i.scdn.co/image/ab67616d00001e0211177bbdbdd2ed6f8d409616"
+          },
+          {
+            "name": "Fidelio",
+            "plays": 3,
+            "pic": "https://i.scdn.co/image/ab67616d00001e0256bd54fa17fce27a5fb19c1f"
+          },
+          {
+            "name": "Blow Me",
+            "plays": 3,
+            "pic": "https://i.scdn.co/image/ab67616d00001e028524768edcd9faef59f8dc49"
+          },
+          {
+            "name": "Hard Candy",
+            "plays": 2,
+            "pic": "https://i.scdn.co/image/ab67616d00001e024987b5a78ae7e264e17aa35e"
+          },
+          {
+            "name": "MAKKA",
+            "plays": 2,
+            "pic": "https://i.scdn.co/image/ab67616d00001e0265ee509885af9d1e59ed7b55"
+          }
+        ]
+      },
+      {
         "name": "Paramore",
         "secondary": "44 listens",
         "id": "74XFHRwlV6OrjEM0A2NCMF",
@@ -1154,57 +1185,6 @@
             "name": "Misery Business",
             "plays": 1,
             "pic": "https://i.scdn.co/image/ab67616d00001e0269966efa45b125ed6711b43c"
-          }
-        ]
-      },
-      {
-        "name": "fakemink",
-        "secondary": "43 listens",
-        "id": "0qc4BFxcwRFZfevTck4fOi",
-        "pic": "https://i.scdn.co/image/ab67616100005174fea7ad1b3bc4a7f94234bd1c",
-        "genres": [],
-        "url": "https://open.spotify.com/artist/0qc4BFxcwRFZfevTck4fOi",
-        "last": "2026-12-04T18:42:17.098Z",
-        "tracks": [
-          {
-            "name": "Easter Pink",
-            "plays": 12,
-            "pic": "https://i.scdn.co/image/ab67616d00001e02148b32e65eb2564ea53b5f74"
-          },
-          {
-            "name": "Face To Face",
-            "plays": 8,
-            "pic": "https://i.scdn.co/image/ab67616d00001e02909a8f4e79302b0d43737330"
-          },
-          {
-            "name": "Crush",
-            "plays": 5,
-            "pic": "https://i.scdn.co/image/ab67616d00001e024a8d870aff0c63f489ebd063"
-          },
-          {
-            "name": "Celebrity Deathmatch",
-            "plays": 5,
-            "pic": "https://i.scdn.co/image/ab67616d00001e0211177bbdbdd2ed6f8d409616"
-          },
-          {
-            "name": "Fidelio",
-            "plays": 3,
-            "pic": "https://i.scdn.co/image/ab67616d00001e0256bd54fa17fce27a5fb19c1f"
-          },
-          {
-            "name": "Blow Me",
-            "plays": 3,
-            "pic": "https://i.scdn.co/image/ab67616d00001e028524768edcd9faef59f8dc49"
-          },
-          {
-            "name": "Hard Candy",
-            "plays": 2,
-            "pic": "https://i.scdn.co/image/ab67616d00001e024987b5a78ae7e264e17aa35e"
-          },
-          {
-            "name": "MAKKA",
-            "plays": 2,
-            "pic": "https://i.scdn.co/image/ab67616d00001e0265ee509885af9d1e59ed7b55"
           }
         ]
       }
