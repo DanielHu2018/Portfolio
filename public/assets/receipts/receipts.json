@@ -126,12 +126,12 @@
     "artists-1m": [
       {
         "name": "Lucy Bedroque",
-        "secondary": "98 listens",
+        "secondary": "100 listens",
         "id": "2I8H267eH5va9da4vGt38O",
         "pic": "https://i.scdn.co/image/ab67616100005174100cfd4653979ed518fbf28f",
         "genres": [],
         "url": "https://open.spotify.com/artist/2I8H267eH5va9da4vGt38O",
-        "last": "2026-12-04T07:46:17.073Z",
+        "last": "2026-12-05T18:49:41.988Z",
         "tracks": [
           {
             "name": "Knot Me",
@@ -169,15 +169,15 @@
             "pic": "https://i.scdn.co/image/ab67616d00001e0235c2d75dff53d549933ca10b"
           },
           {
-            "name": "Yes, You May",
-            "plays": 2,
+            "name": "2010 Justin Bieber",
+            "plays": 3,
             "pic": "https://i.scdn.co/image/ab67616d00001e0235c2d75dff53d549933ca10b"
           }
         ]
       },
       {
         "name": "The Cranberries",
-        "secondary": "73 listens",
+        "secondary": "72 listens",
         "id": "7t0rwkOPGlDPEhaOcVtOt9",
         "pic": "https://i.scdn.co/image/ab676161000051749d7ed10720669900a0649c98",
         "genres": [],
@@ -206,7 +206,7 @@
           },
           {
             "name": "Dreams - Remastered 2026",
-            "plays": 7,
+            "plays": 6,
             "pic": "https://i.scdn.co/image/ab67616d00001e02753dbf92830094154a21b193"
           },
           {
@@ -228,7 +228,7 @@
       },
       {
         "name": "Ninajirachi",
-        "secondary": "68 listens",
+        "secondary": "67 listens",
         "id": "3MekbRujJg5VZThubOlrkR",
         "pic": "https://i.scdn.co/image/ab676161000051746363b3a1630b8811a4d3d718",
         "genres": [],
@@ -261,17 +261,17 @@
             "pic": "https://i.scdn.co/image/ab67616d00001e02e235098ab3dbca087f211312"
           },
           {
-            "name": "CSIRAC",
-            "plays": 1,
-            "pic": "https://i.scdn.co/image/ab67616d00001e023b9b742c5c525af6e6767d87"
-          },
-          {
             "name": "Fuck My Computer",
             "plays": 1,
             "pic": "https://i.scdn.co/image/ab67616d00001e023b9b742c5c525af6e6767d87"
           },
           {
             "name": "All I Am",
+            "plays": 1,
+            "pic": "https://i.scdn.co/image/ab67616d00001e023b9b742c5c525af6e6767d87"
+          },
+          {
+            "name": "It's You",
             "plays": 1,
             "pic": "https://i.scdn.co/image/ab67616d00001e023b9b742c5c525af6e6767d87"
           }
@@ -402,7 +402,7 @@
       },
       {
         "name": "Paramore",
-        "secondary": "40 listens",
+        "secondary": "39 listens",
         "id": "74XFHRwlV6OrjEM0A2NCMF",
         "pic": "https://i.scdn.co/image/ab67616100005174b10c34546a4ca2d7faeb8865",
         "genres": [],
@@ -416,7 +416,7 @@
           },
           {
             "name": "All I Wanted",
-            "plays": 11,
+            "plays": 10,
             "pic": "https://i.scdn.co/image/ab67616d00001e02e01d7d558032457b0e4883f6"
           },
           {
@@ -695,12 +695,12 @@
     "artists-6m": [
       {
         "name": "Lucy Bedroque",
-        "secondary": "129 listens",
+        "secondary": "131 listens",
         "id": "2I8H267eH5va9da4vGt38O",
         "pic": "https://i.scdn.co/image/ab67616100005174100cfd4653979ed518fbf28f",
         "genres": [],
         "url": "https://open.spotify.com/artist/2I8H267eH5va9da4vGt38O",
-        "last": "2026-12-04T07:46:17.073Z",
+        "last": "2026-12-05T18:49:41.988Z",
         "tracks": [
           {
             "name": "Knot Me",
@@ -738,9 +738,9 @@
             "pic": "https://i.scdn.co/image/ab67616d00001e02ee2648cc133c8719bd03de6a"
           },
           {
-            "name": "I Am, She Is, We Are",
-            "plays": 3,
-            "pic": "https://i.scdn.co/image/ab67616d00001e02367048530b1e018c30162d35"
+            "name": "2010 Justin Bieber",
+            "plays": 4,
+            "pic": "https://i.scdn.co/image/ab67616d00001e0235c2d75dff53d549933ca10b"
           }
         ]
       },

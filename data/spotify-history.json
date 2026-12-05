@@ -17695,6 +17695,61 @@
       "artists": [
         "Chief Keef"
       ]
+    },
+    {
+      "played_at": "2026-12-05T00:59:49.386Z",
+      "track_id": "5WIGbrfNMvFeCQOx5XykBO",
+      "track_name": "2010 Justin Bieber",
+      "artist_ids": [
+        "2I8H267eH5va9da4vGt38O"
+      ],
+      "artists": [
+        "Lucy Bedroque"
+      ]
+    },
+    {
+      "played_at": "2026-12-05T18:49:41.988Z",
+      "track_id": "5WIGbrfNMvFeCQOx5XykBO",
+      "track_name": "2010 Justin Bieber",
+      "artist_ids": [
+        "2I8H267eH5va9da4vGt38O"
+      ],
+      "artists": [
+        "Lucy Bedroque"
+      ]
+    },
+    {
+      "played_at": "2026-12-05T18:53:23.171Z",
+      "track_id": "7ejepEh5DJ79YI6owGRfkk",
+      "track_name": "New N3on",
+      "artist_ids": [
+        "699OTQXzgjhIYAHMy9RyPD"
+      ],
+      "artists": [
+        "Playboi Carti"
+      ]
+    },
+    {
+      "played_at": "2026-12-05T19:02:30.565Z",
+      "track_id": "1BpKJw4RZxaFB88NE5uxXf",
+      "track_name": "ILoveUIHateU",
+      "artist_ids": [
+        "699OTQXzgjhIYAHMy9RyPD"
+      ],
+      "artists": [
+        "Playboi Carti"
+      ]
+    },
+    {
+      "played_at": "2026-12-05T19:04:23.248Z",
+      "track_id": "3h7QZ9cXhlOoh1ywJWS8GH",
+      "track_name": "Nothing like uuu",
+      "artist_ids": [
+        "2jl4qd6UbzeCmImT4nWbtA"
+      ],
+      "artists": [
+        "Nettspend"
+      ]
     }
   ]
 }
