@@ -17884,6 +17884,107 @@
       "artists": [
         "Playboi Carti"
       ]
+    },
+    {
+      "played_at": "2026-12-06T19:43:09.694Z",
+      "track_id": "5dUg4sGusRRtfgX5WjQ6hF",
+      "track_name": "Pretty Peach",
+      "artist_ids": [
+        "2I8H267eH5va9da4vGt38O"
+      ],
+      "artists": [
+        "Lucy Bedroque"
+      ]
+    },
+    {
+      "played_at": "2026-12-06T19:45:54.519Z",
+      "track_id": "1z8YIll8YL4H0HqWH6MRH8",
+      "track_name": "Daytona",
+      "artist_ids": [
+        "0SL3lfuoRP67mrvkdnwIMA",
+        "2I8H267eH5va9da4vGt38O"
+      ],
+      "artists": [
+        "slayr",
+        "Lucy Bedroque"
+      ]
+    },
+    {
+      "played_at": "2026-12-06T19:49:10.471Z",
+      "track_id": "0rq8Vr1Rwjgf97tAcT9EkN",
+      "track_name": "G6 Anthem",
+      "artist_ids": [
+        "2I8H267eH5va9da4vGt38O"
+      ],
+      "artists": [
+        "Lucy Bedroque"
+      ]
+    },
+    {
+      "played_at": "2026-12-06T19:51:57.549Z",
+      "track_id": "7ajtHztSp6n46rFz1lLrWO",
+      "track_name": "Mimosa",
+      "artist_ids": [
+        "2I8H267eH5va9da4vGt38O"
+      ],
+      "artists": [
+        "Lucy Bedroque"
+      ]
+    },
+    {
+      "played_at": "2026-12-06T19:54:03.101Z",
+      "track_id": "4O0B9nHK3xBrYx5oOerdEp",
+      "track_name": "true perspective",
+      "artist_ids": [
+        "2I8H267eH5va9da4vGt38O"
+      ],
+      "artists": [
+        "Lucy Bedroque"
+      ]
+    },
+    {
+      "played_at": "2026-12-06T19:56:41.589Z",
+      "track_id": "5m1NhECNVfCMb2ov6lYOh4",
+      "track_name": "C SECTION",
+      "artist_ids": [
+        "2I8H267eH5va9da4vGt38O"
+      ],
+      "artists": [
+        "Lucy Bedroque"
+      ]
+    },
+    {
+      "played_at": "2026-12-06T20:00:44.735Z",
+      "track_id": "3I4ryyC88EltQh67H5WY0i",
+      "track_name": "I KNOW (MY INFLUENCE)",
+      "artist_ids": [
+        "2I8H267eH5va9da4vGt38O"
+      ],
+      "artists": [
+        "Lucy Bedroque"
+      ]
+    },
+    {
+      "played_at": "2026-12-06T20:02:59.384Z",
+      "track_id": "43U3Z78I4uoAPsy42MIVSl",
+      "track_name": "Fenty Face",
+      "artist_ids": [
+        "2I8H267eH5va9da4vGt38O"
+      ],
+      "artists": [
+        "Lucy Bedroque"
+      ]
+    },
+    {
+      "played_at": "2026-12-06T20:05:41.997Z",
+      "track_id": "1IjLLOz3hmXBcqwIYt0Cxi",
+      "track_name": "B.Y.O.B.",
+      "artist_ids": [
+        "2I8H267eH5va9da4vGt38O"
+      ],
+      "artists": [
+        "Lucy Bedroque"
+      ]
     }
   ]
 }

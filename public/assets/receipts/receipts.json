@@ -16,7 +16,7 @@
       },
       {
         "name": "Knot Me",
-        "secondary": "48 plays",
+        "secondary": "47 plays",
         "id": "6qyRaRvjQIIYBBRMHSPiz7",
         "artist": "Lucy Bedroque",
         "album": "Fête de la Vanille",
@@ -28,7 +28,7 @@
       },
       {
         "name": "Talk",
-        "secondary": "47 plays",
+        "secondary": "46 plays",
         "id": "4tf04WrZTy60CawyvueIdK",
         "artist": "beabadoobee",
         "album": "Beatopia",
@@ -64,7 +64,7 @@
       },
       {
         "name": "Sunday - Remastered 2026",
-        "secondary": "16 plays",
+        "secondary": "15 plays",
         "id": "2nTcgF0BGEJBI3argOQWps",
         "artist": "The Cranberries",
         "album": "Everybody Else Is Doing It, So Why Can't We? (Remastered 2026)",
@@ -99,18 +99,6 @@
         "last": "2026-12-03T05:51:19.626Z"
       },
       {
-        "name": "Linger - Remastered 2026",
-        "secondary": "13 plays",
-        "id": "1WYrTfvKjQYaYfVziGG1ET",
-        "artist": "The Cranberries",
-        "album": "Everybody Else Is Doing It, So Why Can't We? (Remastered 2026)",
-        "year": "1993",
-        "ms": 274720,
-        "pic": "https://i.scdn.co/image/ab67616d00001e02753dbf92830094154a21b193",
-        "url": "https://open.spotify.com/track/1WYrTfvKjQYaYfVziGG1ET",
-        "last": "2026-12-04T05:43:27.833Z"
-      },
-      {
         "name": "How to Pretend",
         "secondary": "13 plays",
         "id": "0H0eIjcXruQpntK0LuNa5v",
@@ -121,21 +109,33 @@
         "pic": "https://i.scdn.co/image/ab67616d00001e02367048530b1e018c30162d35",
         "url": "https://open.spotify.com/track/0H0eIjcXruQpntK0LuNa5v",
         "last": "2026-12-04T07:09:33.267Z"
+      },
+      {
+        "name": "The Only Exception",
+        "secondary": "12 plays",
+        "id": "7JIuqL4ZqkpfGKQhYlrirs",
+        "artist": "Paramore",
+        "album": "Brand New Eyes",
+        "year": "2009",
+        "ms": 267653,
+        "pic": "https://i.scdn.co/image/ab67616d00001e02e01d7d558032457b0e4883f6",
+        "url": "https://open.spotify.com/track/7JIuqL4ZqkpfGKQhYlrirs",
+        "last": "2026-12-04T04:37:45.448Z"
       }
     ],
     "artists-1m": [
       {
         "name": "Lucy Bedroque",
-        "secondary": "99 listens",
+        "secondary": "107 listens",
         "id": "2I8H267eH5va9da4vGt38O",
         "pic": "https://i.scdn.co/image/ab67616100005174100cfd4653979ed518fbf28f",
         "genres": [],
         "url": "https://open.spotify.com/artist/2I8H267eH5va9da4vGt38O",
-        "last": "2026-12-05T18:49:41.988Z",
+        "last": "2026-12-06T20:05:41.997Z",
         "tracks": [
           {
             "name": "Knot Me",
-            "plays": 48,
+            "plays": 47,
             "pic": "https://i.scdn.co/image/ab67616d00001e02da81537bdc7de47cb60b48fd"
           },
           {
@@ -155,12 +155,12 @@
           },
           {
             "name": "Mimosa",
-            "plays": 3,
+            "plays": 4,
             "pic": "https://i.scdn.co/image/ab67616d00001e02367048530b1e018c30162d35"
           },
           {
             "name": "Pretty Peach",
-            "plays": 3,
+            "plays": 4,
             "pic": "https://i.scdn.co/image/ab67616d00001e02367048530b1e018c30162d35"
           },
           {
@@ -310,7 +310,7 @@
       },
       {
         "name": "The Cranberries",
-        "secondary": "60 listens",
+        "secondary": "58 listens",
         "id": "7t0rwkOPGlDPEhaOcVtOt9",
         "pic": "https://i.scdn.co/image/ab676161000051749d7ed10720669900a0649c98",
         "genres": [],
@@ -319,12 +319,12 @@
         "tracks": [
           {
             "name": "Sunday - Remastered 2026",
-            "plays": 16,
+            "plays": 15,
             "pic": "https://i.scdn.co/image/ab67616d00001e02753dbf92830094154a21b193"
           },
           {
             "name": "Linger - Remastered 2026",
-            "plays": 13,
+            "plays": 12,
             "pic": "https://i.scdn.co/image/ab67616d00001e02753dbf92830094154a21b193"
           },
           {
@@ -361,7 +361,7 @@
       },
       {
         "name": "beabadoobee",
-        "secondary": "56 listens",
+        "secondary": "55 listens",
         "id": "35l9BRT7MXmM8bv2WDQiyB",
         "pic": "https://i.scdn.co/image/ab676161000051748724b689605796e605b6b439",
         "genres": [],
@@ -370,7 +370,7 @@
         "tracks": [
           {
             "name": "Talk",
-            "plays": 47,
+            "plays": 46,
             "pic": "https://i.scdn.co/image/ab67616d00001e02384d10f967c2b914de7e2713"
           },
           {
@@ -690,12 +690,12 @@
     "artists-6m": [
       {
         "name": "Lucy Bedroque",
-        "secondary": "131 listens",
+        "secondary": "140 listens",
         "id": "2I8H267eH5va9da4vGt38O",
         "pic": "https://i.scdn.co/image/ab67616100005174100cfd4653979ed518fbf28f",
         "genres": [],
         "url": "https://open.spotify.com/artist/2I8H267eH5va9da4vGt38O",
-        "last": "2026-12-05T18:49:41.988Z",
+        "last": "2026-12-06T20:05:41.997Z",
         "tracks": [
           {
             "name": "Knot Me",
@@ -718,18 +718,18 @@
             "pic": "https://i.scdn.co/image/ab67616d00001e0242f1c3ef70c241fe934bbcca"
           },
           {
+            "name": "Mimosa",
+            "plays": 5,
+            "pic": "https://i.scdn.co/image/ab67616d00001e02367048530b1e018c30162d35"
+          },
+          {
             "name": "One Of Us Is Lying",
             "plays": 5,
             "pic": "https://i.scdn.co/image/ab67616d00001e0235c2d75dff53d549933ca10b"
           },
           {
-            "name": "Mimosa",
-            "plays": 4,
-            "pic": "https://i.scdn.co/image/ab67616d00001e02367048530b1e018c30162d35"
-          },
-          {
             "name": "I KNOW (MY INFLUENCE)",
-            "plays": 4,
+            "plays": 5,
             "pic": "https://i.scdn.co/image/ab67616d00001e02ee2648cc133c8719bd03de6a"
           },
           {
