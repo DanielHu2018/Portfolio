@@ -4,7 +4,7 @@
     "tracks-1m": [
       {
         "name": "iPod Touch",
-        "secondary": "49 plays",
+        "secondary": "48 plays",
         "id": "1xqT27jSG1Y15vOXfsV0gv",
         "artist": "Ninajirachi",
         "album": "I Love My Computer",
@@ -75,18 +75,6 @@
         "last": "2026-12-06T22:22:48.640Z"
       },
       {
-        "name": "blade bird",
-        "secondary": "13 plays",
-        "id": "1zfPxWc0WSQ2MyVsGTLGtF",
-        "artist": "Oklou",
-        "album": "choke enough",
-        "year": "2025",
-        "ms": 198587,
-        "pic": "https://i.scdn.co/image/ab67616d00001e020b68095c4016bdeabd032e89",
-        "url": "https://open.spotify.com/track/1zfPxWc0WSQ2MyVsGTLGtF",
-        "last": "2026-12-03T05:51:19.626Z"
-      },
-      {
         "name": "Cherry-coloured Funk",
         "secondary": "13 plays",
         "id": "37pKTyMwalomKCZjxTc2QZ",
@@ -121,6 +109,18 @@
         "pic": "https://i.scdn.co/image/ab67616d00001e027a4c8c59851c88f6794c3cbf",
         "url": "https://open.spotify.com/track/12dU3vAh6AFoJkisorfoUl",
         "last": "2026-12-04T06:09:57.634Z"
+      },
+      {
+        "name": "Linger - Remastered 2026",
+        "secondary": "11 plays",
+        "id": "1WYrTfvKjQYaYfVziGG1ET",
+        "artist": "The Cranberries",
+        "album": "Everybody Else Is Doing It, So Why Can't We? (Remastered 2026)",
+        "year": "1993",
+        "ms": 274720,
+        "pic": "https://i.scdn.co/image/ab67616d00001e02753dbf92830094154a21b193",
+        "url": "https://open.spotify.com/track/1WYrTfvKjQYaYfVziGG1ET",
+        "last": "2026-12-04T05:43:27.833Z"
       }
     ],
     "artists-1m": [
@@ -177,7 +177,7 @@
       },
       {
         "name": "Ninajirachi",
-        "secondary": "69 listens",
+        "secondary": "62 listens",
         "id": "3MekbRujJg5VZThubOlrkR",
         "pic": "https://i.scdn.co/image/ab676161000051746363b3a1630b8811a4d3d718",
         "genres": [],
@@ -186,23 +186,13 @@
         "tracks": [
           {
             "name": "iPod Touch",
-            "plays": 49,
+            "plays": 48,
             "pic": "https://i.scdn.co/image/ab67616d00001e023b9b742c5c525af6e6767d87"
           },
           {
             "name": "Delete",
-            "plays": 7,
+            "plays": 6,
             "pic": "https://i.scdn.co/image/ab67616d00001e023b9b742c5c525af6e6767d87"
-          },
-          {
-            "name": "WannaCry",
-            "plays": 2,
-            "pic": "https://i.scdn.co/image/ab67616d00001e02a4cd3b67b8747f787068b366"
-          },
-          {
-            "name": "Perfect Pinterest Garden - Ninajirachi & underscores Remix",
-            "plays": 2,
-            "pic": "https://i.scdn.co/image/ab67616d00001e02d2425ac83bd7f4fec63f1c9c"
           },
           {
             "name": "Battery Death / Took It Too Far",
@@ -210,19 +200,29 @@
             "pic": "https://i.scdn.co/image/ab67616d00001e02e235098ab3dbca087f211312"
           },
           {
-            "name": "Fuck My Computer",
-            "plays": 1,
-            "pic": "https://i.scdn.co/image/ab67616d00001e023b9b742c5c525af6e6767d87"
-          },
-          {
-            "name": "All I Am",
-            "plays": 1,
-            "pic": "https://i.scdn.co/image/ab67616d00001e023b9b742c5c525af6e6767d87"
-          },
-          {
             "name": "It's You",
             "plays": 1,
             "pic": "https://i.scdn.co/image/ab67616d00001e023b9b742c5c525af6e6767d87"
+          },
+          {
+            "name": "London Song - Genesis Owusu Remix",
+            "plays": 1,
+            "pic": "https://i.scdn.co/image/ab67616d00001e025627491f58da1415e3d01f08"
+          },
+          {
+            "name": "neva been 2 london - Wet Leg Remix",
+            "plays": 1,
+            "pic": "https://i.scdn.co/image/ab67616d00001e025627491f58da1415e3d01f08"
+          },
+          {
+            "name": "Perfect Pinterest Garden - Ninajirachi & underscores Remix",
+            "plays": 1,
+            "pic": "https://i.scdn.co/image/ab67616d00001e0223ec08c009803fc432437314"
+          },
+          {
+            "name": "iPod Touch - nate sib & kimj Remix",
+            "plays": 1,
+            "pic": "https://i.scdn.co/image/ab67616d00001e022df94c148f37ef8e4a0444af"
           }
         ]
       },
@@ -361,7 +361,7 @@
       },
       {
         "name": "beabadoobee",
-        "secondary": "52 listens",
+        "secondary": "51 listens",
         "id": "35l9BRT7MXmM8bv2WDQiyB",
         "pic": "https://i.scdn.co/image/ab676161000051748724b689605796e605b6b439",
         "genres": [],
@@ -375,7 +375,7 @@
           },
           {
             "name": "10:36",
-            "plays": 5,
+            "plays": 4,
             "pic": "https://i.scdn.co/image/ab67616d00001e02384d10f967c2b914de7e2713"
           },
           {
@@ -448,7 +448,7 @@
       },
       {
         "name": "underscores",
-        "secondary": "30 listens",
+        "secondary": "29 listens",
         "id": "7HfUJxeVTgrvhk0eWHFzV7",
         "pic": "https://i.scdn.co/image/ab67616100005174de8dfaf8e64fee65ef479e68",
         "genres": [],
@@ -476,11 +476,6 @@
             "pic": "https://i.scdn.co/image/ab67616d00001e02cab898cdda3ee7d1e9b25646"
           },
           {
-            "name": "Perfect Pinterest Garden - Ninajirachi & underscores Remix",
-            "plays": 2,
-            "pic": "https://i.scdn.co/image/ab67616d00001e02d2425ac83bd7f4fec63f1c9c"
-          },
-          {
             "name": "Tell Me (U Want It)",
             "plays": 2,
             "pic": "https://i.scdn.co/image/ab67616d00001e02cab898cdda3ee7d1e9b25646"
@@ -494,6 +489,11 @@
             "name": "Bodyfeeling",
             "plays": 2,
             "pic": "https://i.scdn.co/image/ab67616d00001e02cab898cdda3ee7d1e9b25646"
+          },
+          {
+            "name": "Stupid (Can’t run from the urge)",
+            "plays": 2,
+            "pic": "https://i.scdn.co/image/ab67616d00001e02c3ab8d3ef3518c83fee8f50e"
           }
         ]
       },
