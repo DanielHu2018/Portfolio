@@ -4,7 +4,7 @@
     "tracks-1m": [
       {
         "name": "iPod Touch",
-        "secondary": "48 plays",
+        "secondary": "49 plays",
         "id": "1xqT27jSG1Y15vOXfsV0gv",
         "artist": "Ninajirachi",
         "album": "I Love My Computer",
@@ -12,7 +12,7 @@
         "ms": 196522,
         "pic": "https://i.scdn.co/image/ab67616d00001e023b9b742c5c525af6e6767d87",
         "url": "https://open.spotify.com/track/1xqT27jSG1Y15vOXfsV0gv",
-        "last": "2026-12-04T18:37:26.899Z"
+        "last": "2026-12-09T19:21:00.238Z"
       },
       {
         "name": "Knot Me",
@@ -126,12 +126,12 @@
     "artists-1m": [
       {
         "name": "Lucy Bedroque",
-        "secondary": "116 listens",
+        "secondary": "117 listens",
         "id": "2I8H267eH5va9da4vGt38O",
         "pic": "https://i.scdn.co/image/ab67616100005174100cfd4653979ed518fbf28f",
         "genres": [],
         "url": "https://open.spotify.com/artist/2I8H267eH5va9da4vGt38O",
-        "last": "2026-12-07T21:30:54.030Z",
+        "last": "2026-12-09T18:41:38.715Z",
         "tracks": [
           {
             "name": "Knot Me",
@@ -154,6 +154,11 @@
             "pic": "https://i.scdn.co/image/ab67616d00001e0242f1c3ef70c241fe934bbcca"
           },
           {
+            "name": "2010 Justin Bieber",
+            "plays": 5,
+            "pic": "https://i.scdn.co/image/ab67616d00001e0235c2d75dff53d549933ca10b"
+          },
+          {
             "name": "Mimosa",
             "plays": 4,
             "pic": "https://i.scdn.co/image/ab67616d00001e02367048530b1e018c30162d35"
@@ -164,11 +169,6 @@
             "pic": "https://i.scdn.co/image/ab67616d00001e02367048530b1e018c30162d35"
           },
           {
-            "name": "2010 Justin Bieber",
-            "plays": 4,
-            "pic": "https://i.scdn.co/image/ab67616d00001e0235c2d75dff53d549933ca10b"
-          },
-          {
             "name": "One Of Us Is Lying",
             "plays": 3,
             "pic": "https://i.scdn.co/image/ab67616d00001e0235c2d75dff53d549933ca10b"
@@ -177,21 +177,21 @@
       },
       {
         "name": "Ninajirachi",
-        "secondary": "62 listens",
+        "secondary": "66 listens",
         "id": "3MekbRujJg5VZThubOlrkR",
         "pic": "https://i.scdn.co/image/ab676161000051746363b3a1630b8811a4d3d718",
         "genres": [],
         "url": "https://open.spotify.com/artist/3MekbRujJg5VZThubOlrkR",
-        "last": "2026-12-05T20:19:22.442Z",
+        "last": "2026-12-09T19:47:13.338Z",
         "tracks": [
           {
             "name": "iPod Touch",
-            "plays": 48,
+            "plays": 49,
             "pic": "https://i.scdn.co/image/ab67616d00001e023b9b742c5c525af6e6767d87"
           },
           {
             "name": "Delete",
-            "plays": 6,
+            "plays": 9,
             "pic": "https://i.scdn.co/image/ab67616d00001e023b9b742c5c525af6e6767d87"
           },
           {
@@ -397,21 +397,21 @@
       },
       {
         "name": "fakemink",
-        "secondary": "34 listens",
+        "secondary": "39 listens",
         "id": "0qc4BFxcwRFZfevTck4fOi",
         "pic": "https://i.scdn.co/image/ab67616100005174fea7ad1b3bc4a7f94234bd1c",
         "genres": [],
         "url": "https://open.spotify.com/artist/0qc4BFxcwRFZfevTck4fOi",
-        "last": "2026-12-07T21:44:08.731Z",
+        "last": "2026-12-09T19:51:36.157Z",
         "tracks": [
           {
             "name": "Easter Pink",
-            "plays": 9,
+            "plays": 10,
             "pic": "https://i.scdn.co/image/ab67616d00001e02148b32e65eb2564ea53b5f74"
           },
           {
             "name": "Crush",
-            "plays": 5,
+            "plays": 6,
             "pic": "https://i.scdn.co/image/ab67616d00001e024a8d870aff0c63f489ebd063"
           },
           {
@@ -420,18 +420,18 @@
             "pic": "https://i.scdn.co/image/ab67616d00001e02909a8f4e79302b0d43737330"
           },
           {
+            "name": "Blow Me",
+            "plays": 5,
+            "pic": "https://i.scdn.co/image/ab67616d00001e028524768edcd9faef59f8dc49"
+          },
+          {
             "name": "Celebrity Deathmatch",
             "plays": 4,
             "pic": "https://i.scdn.co/image/ab67616d00001e0211177bbdbdd2ed6f8d409616"
           },
           {
-            "name": "Blow Me",
-            "plays": 4,
-            "pic": "https://i.scdn.co/image/ab67616d00001e028524768edcd9faef59f8dc49"
-          },
-          {
             "name": "Fidelio",
-            "plays": 2,
+            "plays": 3,
             "pic": "https://i.scdn.co/image/ab67616d00001e0256bd54fa17fce27a5fb19c1f"
           },
           {
@@ -440,9 +440,9 @@
             "pic": "https://i.scdn.co/image/ab67616d00001e0220317b5b8928c25ba9b3e498"
           },
           {
-            "name": "MAKKA",
-            "plays": 1,
-            "pic": "https://i.scdn.co/image/ab67616d00001e0265ee509885af9d1e59ed7b55"
+            "name": "Music and Me",
+            "plays": 2,
+            "pic": "https://i.scdn.co/image/ab67616d00001e025352455888ba3b9073215d37"
           }
         ]
       },
@@ -568,7 +568,7 @@
     "tracks-6m": [
       {
         "name": "iPod Touch",
-        "secondary": "53 plays",
+        "secondary": "54 plays",
         "id": "1xqT27jSG1Y15vOXfsV0gv",
         "artist": "Ninajirachi",
         "album": "I Love My Computer",
@@ -576,7 +576,7 @@
         "ms": 196522,
         "pic": "https://i.scdn.co/image/ab67616d00001e023b9b742c5c525af6e6767d87",
         "url": "https://open.spotify.com/track/1xqT27jSG1Y15vOXfsV0gv",
-        "last": "2026-12-04T18:37:26.899Z"
+        "last": "2026-12-09T19:21:00.238Z"
       },
       {
         "name": "Knot Me",
@@ -690,12 +690,12 @@
     "artists-6m": [
       {
         "name": "Lucy Bedroque",
-        "secondary": "150 listens",
+        "secondary": "151 listens",
         "id": "2I8H267eH5va9da4vGt38O",
         "pic": "https://i.scdn.co/image/ab67616100005174100cfd4653979ed518fbf28f",
         "genres": [],
         "url": "https://open.spotify.com/artist/2I8H267eH5va9da4vGt38O",
-        "last": "2026-12-07T21:30:54.030Z",
+        "last": "2026-12-09T18:41:38.715Z",
         "tracks": [
           {
             "name": "Knot Me",
@@ -718,6 +718,11 @@
             "pic": "https://i.scdn.co/image/ab67616d00001e0242f1c3ef70c241fe934bbcca"
           },
           {
+            "name": "2010 Justin Bieber",
+            "plays": 6,
+            "pic": "https://i.scdn.co/image/ab67616d00001e0235c2d75dff53d549933ca10b"
+          },
+          {
             "name": "Mimosa",
             "plays": 5,
             "pic": "https://i.scdn.co/image/ab67616d00001e02367048530b1e018c30162d35"
@@ -731,31 +736,26 @@
             "name": "I KNOW (MY INFLUENCE)",
             "plays": 5,
             "pic": "https://i.scdn.co/image/ab67616d00001e02ee2648cc133c8719bd03de6a"
-          },
-          {
-            "name": "2010 Justin Bieber",
-            "plays": 5,
-            "pic": "https://i.scdn.co/image/ab67616d00001e0235c2d75dff53d549933ca10b"
           }
         ]
       },
       {
         "name": "Ninajirachi",
-        "secondary": "84 listens",
+        "secondary": "88 listens",
         "id": "3MekbRujJg5VZThubOlrkR",
         "pic": "https://i.scdn.co/image/ab676161000051746363b3a1630b8811a4d3d718",
         "genres": [],
         "url": "https://open.spotify.com/artist/3MekbRujJg5VZThubOlrkR",
-        "last": "2026-12-05T20:19:22.442Z",
+        "last": "2026-12-09T19:47:13.338Z",
         "tracks": [
           {
             "name": "iPod Touch",
-            "plays": 53,
+            "plays": 54,
             "pic": "https://i.scdn.co/image/ab67616d00001e023b9b742c5c525af6e6767d87"
           },
           {
             "name": "Delete",
-            "plays": 10,
+            "plays": 13,
             "pic": "https://i.scdn.co/image/ab67616d00001e023b9b742c5c525af6e6767d87"
           },
           {
@@ -980,6 +980,57 @@
         ]
       },
       {
+        "name": "fakemink",
+        "secondary": "56 listens",
+        "id": "0qc4BFxcwRFZfevTck4fOi",
+        "pic": "https://i.scdn.co/image/ab67616100005174fea7ad1b3bc4a7f94234bd1c",
+        "genres": [],
+        "url": "https://open.spotify.com/artist/0qc4BFxcwRFZfevTck4fOi",
+        "last": "2026-12-09T19:51:36.157Z",
+        "tracks": [
+          {
+            "name": "Easter Pink",
+            "plays": 15,
+            "pic": "https://i.scdn.co/image/ab67616d00001e02148b32e65eb2564ea53b5f74"
+          },
+          {
+            "name": "Face To Face",
+            "plays": 8,
+            "pic": "https://i.scdn.co/image/ab67616d00001e02909a8f4e79302b0d43737330"
+          },
+          {
+            "name": "Crush",
+            "plays": 7,
+            "pic": "https://i.scdn.co/image/ab67616d00001e024a8d870aff0c63f489ebd063"
+          },
+          {
+            "name": "Celebrity Deathmatch",
+            "plays": 5,
+            "pic": "https://i.scdn.co/image/ab67616d00001e0211177bbdbdd2ed6f8d409616"
+          },
+          {
+            "name": "Fidelio",
+            "plays": 5,
+            "pic": "https://i.scdn.co/image/ab67616d00001e0256bd54fa17fce27a5fb19c1f"
+          },
+          {
+            "name": "Blow Me",
+            "plays": 5,
+            "pic": "https://i.scdn.co/image/ab67616d00001e028524768edcd9faef59f8dc49"
+          },
+          {
+            "name": "Music and Me",
+            "plays": 3,
+            "pic": "https://i.scdn.co/image/ab67616d00001e025352455888ba3b9073215d37"
+          },
+          {
+            "name": "Hard Candy",
+            "plays": 2,
+            "pic": "https://i.scdn.co/image/ab67616d00001e024987b5a78ae7e264e17aa35e"
+          }
+        ]
+      },
+      {
         "name": "PinkPantheress",
         "secondary": "52 listens",
         "id": "78rUTD7y6Cy67W1RVzYs7t",
@@ -1027,57 +1078,6 @@
             "name": "Mosquito",
             "plays": 2,
             "pic": "https://i.scdn.co/image/ab67616d00001e0215a9d5a02103c2d683c07fb4"
-          }
-        ]
-      },
-      {
-        "name": "fakemink",
-        "secondary": "51 listens",
-        "id": "0qc4BFxcwRFZfevTck4fOi",
-        "pic": "https://i.scdn.co/image/ab67616100005174fea7ad1b3bc4a7f94234bd1c",
-        "genres": [],
-        "url": "https://open.spotify.com/artist/0qc4BFxcwRFZfevTck4fOi",
-        "last": "2026-12-07T21:44:08.731Z",
-        "tracks": [
-          {
-            "name": "Easter Pink",
-            "plays": 14,
-            "pic": "https://i.scdn.co/image/ab67616d00001e02148b32e65eb2564ea53b5f74"
-          },
-          {
-            "name": "Face To Face",
-            "plays": 8,
-            "pic": "https://i.scdn.co/image/ab67616d00001e02909a8f4e79302b0d43737330"
-          },
-          {
-            "name": "Crush",
-            "plays": 6,
-            "pic": "https://i.scdn.co/image/ab67616d00001e024a8d870aff0c63f489ebd063"
-          },
-          {
-            "name": "Celebrity Deathmatch",
-            "plays": 5,
-            "pic": "https://i.scdn.co/image/ab67616d00001e0211177bbdbdd2ed6f8d409616"
-          },
-          {
-            "name": "Fidelio",
-            "plays": 4,
-            "pic": "https://i.scdn.co/image/ab67616d00001e0256bd54fa17fce27a5fb19c1f"
-          },
-          {
-            "name": "Blow Me",
-            "plays": 4,
-            "pic": "https://i.scdn.co/image/ab67616d00001e028524768edcd9faef59f8dc49"
-          },
-          {
-            "name": "Music and Me",
-            "plays": 2,
-            "pic": "https://i.scdn.co/image/ab67616d00001e025352455888ba3b9073215d37"
-          },
-          {
-            "name": "Hard Candy",
-            "plays": 2,
-            "pic": "https://i.scdn.co/image/ab67616d00001e024987b5a78ae7e264e17aa35e"
           }
         ]
       },
