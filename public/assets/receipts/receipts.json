@@ -16,7 +16,7 @@
       },
       {
         "name": "Knot Me",
-        "secondary": "47 plays",
+        "secondary": "46 plays",
         "id": "6qyRaRvjQIIYBBRMHSPiz7",
         "artist": "Lucy Bedroque",
         "album": "Fête de la Vanille",
@@ -28,7 +28,7 @@
       },
       {
         "name": "Talk",
-        "secondary": "45 plays",
+        "secondary": "44 plays",
         "id": "4tf04WrZTy60CawyvueIdK",
         "artist": "beabadoobee",
         "album": "Beatopia",
@@ -64,7 +64,7 @@
       },
       {
         "name": "How to Pretend",
-        "secondary": "15 plays",
+        "secondary": "13 plays",
         "id": "0H0eIjcXruQpntK0LuNa5v",
         "artist": "Lucy Bedroque",
         "album": "Fête de la Vanille",
@@ -73,30 +73,6 @@
         "pic": "https://i.scdn.co/image/ab67616d00001e02367048530b1e018c30162d35",
         "url": "https://open.spotify.com/track/0H0eIjcXruQpntK0LuNa5v",
         "last": "2026-12-11T01:35:10.353Z"
-      },
-      {
-        "name": "Cherry-coloured Funk",
-        "secondary": "13 plays",
-        "id": "37pKTyMwalomKCZjxTc2QZ",
-        "artist": "Cocteau Twins",
-        "album": "Heaven or Las Vegas",
-        "year": "1990",
-        "ms": 192466,
-        "pic": "https://i.scdn.co/image/ab67616d00001e02fe6211303e796f3d5b7a0e02",
-        "url": "https://open.spotify.com/track/37pKTyMwalomKCZjxTc2QZ",
-        "last": "2026-12-11T02:25:04.280Z"
-      },
-      {
-        "name": "Heaven or Las Vegas",
-        "secondary": "12 plays",
-        "id": "0AxZUYeQ9bZwSdt1LmZuok",
-        "artist": "Cocteau Twins",
-        "album": "Heaven or Las Vegas",
-        "year": "1990",
-        "ms": 298400,
-        "pic": "https://i.scdn.co/image/ab67616d00001e02fe6211303e796f3d5b7a0e02",
-        "url": "https://open.spotify.com/track/0AxZUYeQ9bZwSdt1LmZuok",
-        "last": "2026-12-11T05:46:48.216Z"
       },
       {
         "name": "blade bird",
@@ -111,6 +87,18 @@
         "last": "2026-12-11T02:57:01.217Z"
       },
       {
+        "name": "Cherry-coloured Funk",
+        "secondary": "12 plays",
+        "id": "37pKTyMwalomKCZjxTc2QZ",
+        "artist": "Cocteau Twins",
+        "album": "Heaven or Las Vegas",
+        "year": "1990",
+        "ms": 192466,
+        "pic": "https://i.scdn.co/image/ab67616d00001e02fe6211303e796f3d5b7a0e02",
+        "url": "https://open.spotify.com/track/37pKTyMwalomKCZjxTc2QZ",
+        "last": "2026-12-11T02:25:04.280Z"
+      },
+      {
         "name": "Don't Look Back In Anger - Remastered",
         "secondary": "12 plays",
         "id": "12dU3vAh6AFoJkisorfoUl",
@@ -121,36 +109,43 @@
         "pic": "https://i.scdn.co/image/ab67616d00001e027a4c8c59851c88f6794c3cbf",
         "url": "https://open.spotify.com/track/12dU3vAh6AFoJkisorfoUl",
         "last": "2026-12-11T01:25:20.735Z"
+      },
+      {
+        "name": "Sunday - Remastered 2026",
+        "secondary": "12 plays",
+        "id": "2nTcgF0BGEJBI3argOQWps",
+        "artist": "The Cranberries",
+        "album": "Everybody Else Is Doing It, So Why Can't We? (Remastered 2026)",
+        "year": "1993",
+        "ms": 210760,
+        "pic": "https://i.scdn.co/image/ab67616d00001e02753dbf92830094154a21b193",
+        "url": "https://open.spotify.com/track/2nTcgF0BGEJBI3argOQWps",
+        "last": "2026-12-11T01:38:41.648Z"
       }
     ],
     "artists-1m": [
       {
         "name": "Lucy Bedroque",
-        "secondary": "119 listens",
+        "secondary": "113 listens",
         "id": "2I8H267eH5va9da4vGt38O",
         "pic": "https://i.scdn.co/image/ab67616100005174100cfd4653979ed518fbf28f",
         "genres": [],
         "url": "https://open.spotify.com/artist/2I8H267eH5va9da4vGt38O",
-        "last": "2026-12-11T01:35:10.353Z",
+        "last": "2026-12-11T21:21:07.373Z",
         "tracks": [
           {
             "name": "Knot Me",
-            "plays": 47,
+            "plays": 46,
             "pic": "https://i.scdn.co/image/ab67616d00001e02da81537bdc7de47cb60b48fd"
           },
           {
             "name": "How to Pretend",
-            "plays": 15,
-            "pic": "https://i.scdn.co/image/ab67616d00001e02367048530b1e018c30162d35"
-          },
-          {
-            "name": "Mimosa",
-            "plays": 5,
+            "plays": 13,
             "pic": "https://i.scdn.co/image/ab67616d00001e02367048530b1e018c30162d35"
           },
           {
             "name": "2010 Justin Bieber",
-            "plays": 5,
+            "plays": 6,
             "pic": "https://i.scdn.co/image/ab67616d00001e0235c2d75dff53d549933ca10b"
           },
           {
@@ -169,6 +164,11 @@
             "pic": "https://i.scdn.co/image/ab67616d00001e02367048530b1e018c30162d35"
           },
           {
+            "name": "Mimosa",
+            "plays": 4,
+            "pic": "https://i.scdn.co/image/ab67616d00001e02367048530b1e018c30162d35"
+          },
+          {
             "name": "Yes, You May",
             "plays": 4,
             "pic": "https://i.scdn.co/image/ab67616d00001e0235c2d75dff53d549933ca10b"
@@ -177,12 +177,12 @@
       },
       {
         "name": "Ninajirachi",
-        "secondary": "65 listens",
+        "secondary": "66 listens",
         "id": "3MekbRujJg5VZThubOlrkR",
         "pic": "https://i.scdn.co/image/ab676161000051746363b3a1630b8811a4d3d718",
         "genres": [],
         "url": "https://open.spotify.com/artist/3MekbRujJg5VZThubOlrkR",
-        "last": "2026-12-11T00:50:21.443Z",
+        "last": "2026-12-11T23:00:18.614Z",
         "tracks": [
           {
             "name": "iPod Touch",
@@ -191,7 +191,7 @@
           },
           {
             "name": "Delete",
-            "plays": 8,
+            "plays": 9,
             "pic": "https://i.scdn.co/image/ab67616d00001e023b9b742c5c525af6e6767d87"
           },
           {
@@ -228,7 +228,7 @@
       },
       {
         "name": "A$AP Rocky",
-        "secondary": "61 listens",
+        "secondary": "58 listens",
         "id": "13ubrt8QOOCPljQ2FL1Kca",
         "pic": "https://i.scdn.co/image/ab67616100005174ad160b333f9a240f84aff7d7",
         "genres": [],
@@ -242,12 +242,12 @@
           },
           {
             "name": "LVL",
-            "plays": 10,
+            "plays": 9,
             "pic": "https://i.scdn.co/image/ab67616d00001e022ae92030b51fb8135d694af9"
           },
           {
             "name": "Fashion Killa",
-            "plays": 7,
+            "plays": 5,
             "pic": "https://i.scdn.co/image/ab67616d00001e022ae92030b51fb8135d694af9"
           },
           {
@@ -264,7 +264,7 @@
       },
       {
         "name": "The Strokes",
-        "secondary": "59 listens",
+        "secondary": "57 listens",
         "id": "0epOFNiUfyON9EYx7Tpr6V",
         "pic": "https://i.scdn.co/image/ab6761610000517498856eea770468af6dd999d9",
         "genres": [],
@@ -278,7 +278,7 @@
           },
           {
             "name": "Reptilia",
-            "plays": 8,
+            "plays": 6,
             "pic": "https://i.scdn.co/image/ab67616d00001e020f35726025e0f025da4c688f"
           },
           {
@@ -300,7 +300,7 @@
       },
       {
         "name": "beabadoobee",
-        "secondary": "52 listens",
+        "secondary": "51 listens",
         "id": "35l9BRT7MXmM8bv2WDQiyB",
         "pic": "https://i.scdn.co/image/ab676161000051748724b689605796e605b6b439",
         "genres": [],
@@ -309,7 +309,7 @@
         "tracks": [
           {
             "name": "Talk",
-            "plays": 45,
+            "plays": 44,
             "pic": "https://i.scdn.co/image/ab67616d00001e02384d10f967c2b914de7e2713"
           },
           {
@@ -336,7 +336,7 @@
       },
       {
         "name": "The Cranberries",
-        "secondary": "49 listens",
+        "secondary": "46 listens",
         "id": "7t0rwkOPGlDPEhaOcVtOt9",
         "pic": "https://i.scdn.co/image/ab676161000051749d7ed10720669900a0649c98",
         "genres": [],
@@ -350,17 +350,17 @@
           },
           {
             "name": "Linger - Remastered 2026",
-            "plays": 11,
+            "plays": 10,
             "pic": "https://i.scdn.co/image/ab67616d00001e02753dbf92830094154a21b193"
           },
           {
             "name": "Zombie - 2025 Remastered",
-            "plays": 9,
+            "plays": 8,
             "pic": "https://i.scdn.co/image/ab67616d00001e0220a28883cdd0fc7d5f85a9a9"
           },
           {
             "name": "Ode To My Family - 2025 Remastered",
-            "plays": 6,
+            "plays": 5,
             "pic": "https://i.scdn.co/image/ab67616d00001e0220a28883cdd0fc7d5f85a9a9"
           },
           {
@@ -387,12 +387,12 @@
       },
       {
         "name": "fakemink",
-        "secondary": "38 listens",
+        "secondary": "39 listens",
         "id": "0qc4BFxcwRFZfevTck4fOi",
         "pic": "https://i.scdn.co/image/ab67616100005174fea7ad1b3bc4a7f94234bd1c",
         "genres": [],
         "url": "https://open.spotify.com/artist/0qc4BFxcwRFZfevTck4fOi",
-        "last": "2026-12-11T00:57:33.539Z",
+        "last": "2026-12-11T22:08:10.080Z",
         "tracks": [
           {
             "name": "Easter Pink",
@@ -425,20 +425,20 @@
             "pic": "https://i.scdn.co/image/ab67616d00001e0211177bbdbdd2ed6f8d409616"
           },
           {
+            "name": "Look At Me",
+            "plays": 2,
+            "pic": "https://i.scdn.co/image/ab67616d00001e02124264cc7959edf33748823c"
+          },
+          {
             "name": "What Now ?",
             "plays": 2,
             "pic": "https://i.scdn.co/image/ab67616d00001e0220317b5b8928c25ba9b3e498"
-          },
-          {
-            "name": "Music and Me",
-            "plays": 2,
-            "pic": "https://i.scdn.co/image/ab67616d00001e025352455888ba3b9073215d37"
           }
         ]
       },
       {
         "name": "Paramore",
-        "secondary": "32 listens",
+        "secondary": "29 listens",
         "id": "74XFHRwlV6OrjEM0A2NCMF",
         "pic": "https://i.scdn.co/image/ab67616100005174b10c34546a4ca2d7faeb8865",
         "genres": [],
@@ -447,11 +447,6 @@
         "tracks": [
           {
             "name": "All I Wanted",
-            "plays": 9,
-            "pic": "https://i.scdn.co/image/ab67616d00001e02e01d7d558032457b0e4883f6"
-          },
-          {
-            "name": "The Only Exception",
             "plays": 8,
             "pic": "https://i.scdn.co/image/ab67616d00001e02e01d7d558032457b0e4883f6"
           },
@@ -461,15 +456,20 @@
             "pic": "https://i.scdn.co/image/ab67616d00001e025cab62839794c2cc3d6a135b"
           },
           {
-            "name": "Decode",
+            "name": "The Only Exception",
             "plays": 7,
+            "pic": "https://i.scdn.co/image/ab67616d00001e02e01d7d558032457b0e4883f6"
+          },
+          {
+            "name": "Decode",
+            "plays": 6,
             "pic": "https://i.scdn.co/image/ab67616d00001e02b236d0eae2659e7e7adb8b56"
           }
         ]
       },
       {
         "name": "Cocteau Twins",
-        "secondary": "28 listens",
+        "secondary": "26 listens",
         "id": "5Wabl1lPdNOeIn0SQ5A1mp",
         "pic": "https://i.scdn.co/image/ab6761610000517400f01cecce8a4475c3de0998",
         "genres": [],
@@ -478,12 +478,12 @@
         "tracks": [
           {
             "name": "Cherry-coloured Funk",
-            "plays": 13,
+            "plays": 12,
             "pic": "https://i.scdn.co/image/ab67616d00001e02fe6211303e796f3d5b7a0e02"
           },
           {
             "name": "Heaven or Las Vegas",
-            "plays": 12,
+            "plays": 11,
             "pic": "https://i.scdn.co/image/ab67616d00001e02fe6211303e796f3d5b7a0e02"
           },
           {
@@ -504,33 +504,53 @@
         ]
       },
       {
-        "name": "Frank Ocean",
-        "secondary": "24 listens",
-        "id": "2h93pZq0e7k5yf4dywlkpM",
-        "pic": "https://i.scdn.co/image/ab67616100005174ee3123e593174208f9754fab",
+        "name": "Playboi Carti",
+        "secondary": "26 listens",
+        "id": "699OTQXzgjhIYAHMy9RyPD",
+        "pic": "https://i.scdn.co/image/ab67616100005174ba50ca67ffc3097f6ea1710a",
         "genres": [],
-        "url": "https://open.spotify.com/artist/2h93pZq0e7k5yf4dywlkpM",
-        "last": "2026-12-11T02:37:20.478Z",
+        "url": "https://open.spotify.com/artist/699OTQXzgjhIYAHMy9RyPD",
+        "last": "2026-12-11T23:23:49.756Z",
         "tracks": [
           {
-            "name": "Self Control",
-            "plays": 9,
-            "pic": "https://i.scdn.co/image/ab67616d00001e02c5649add07ed3720be9d5526"
-          },
-          {
-            "name": "Nights",
-            "plays": 7,
-            "pic": "https://i.scdn.co/image/ab67616d00001e02c5649add07ed3720be9d5526"
-          },
-          {
-            "name": "Pink + White",
+            "name": "wokeuplikethis*",
             "plays": 5,
-            "pic": "https://i.scdn.co/image/ab67616d00001e02c5649add07ed3720be9d5526"
+            "pic": "https://i.scdn.co/image/ab67616d00001e02e31a279d267f3b3d8912e6f1"
           },
           {
-            "name": "Bad Religion",
+            "name": "Magnolia",
+            "plays": 5,
+            "pic": "https://i.scdn.co/image/ab67616d00001e02e31a279d267f3b3d8912e6f1"
+          },
+          {
+            "name": "AHH YEA",
+            "plays": 4,
+            "pic": "https://i.scdn.co/image/ab67616d00001e026c5ca989e992f812b88c964d"
+          },
+          {
+            "name": "New N3on",
+            "plays": 4,
+            "pic": "https://i.scdn.co/image/ab67616d00001e0298ea0e689c91f8fea726d9bb"
+          },
+          {
+            "name": "ILoveUIHateU",
             "plays": 3,
-            "pic": "https://i.scdn.co/image/ab67616d00001e027aede4855f6d0d738012e2e5"
+            "pic": "https://i.scdn.co/image/ab67616d00001e0298ea0e689c91f8fea726d9bb"
+          },
+          {
+            "name": "Over",
+            "plays": 2,
+            "pic": "https://i.scdn.co/image/ab67616d00001e0298ea0e689c91f8fea726d9bb"
+          },
+          {
+            "name": "HBA",
+            "plays": 1,
+            "pic": "https://i.scdn.co/image/ab67616d00001e026b219c8d8462bfe254a20469"
+          },
+          {
+            "name": "Shoota (feat. Lil Uzi Vert)",
+            "plays": 1,
+            "pic": "https://i.scdn.co/image/ab67616d00001e02a1e867d40e7bb29ced5c0194"
           }
         ]
       }
@@ -660,12 +680,12 @@
     "artists-6m": [
       {
         "name": "Lucy Bedroque",
-        "secondary": "157 listens",
+        "secondary": "158 listens",
         "id": "2I8H267eH5va9da4vGt38O",
         "pic": "https://i.scdn.co/image/ab67616100005174100cfd4653979ed518fbf28f",
         "genres": [],
         "url": "https://open.spotify.com/artist/2I8H267eH5va9da4vGt38O",
-        "last": "2026-12-11T01:35:10.353Z",
+        "last": "2026-12-11T21:21:07.373Z",
         "tracks": [
           {
             "name": "Knot Me",
@@ -688,6 +708,11 @@
             "pic": "https://i.scdn.co/image/ab67616d00001e0242f1c3ef70c241fe934bbcca"
           },
           {
+            "name": "2010 Justin Bieber",
+            "plays": 7,
+            "pic": "https://i.scdn.co/image/ab67616d00001e0235c2d75dff53d549933ca10b"
+          },
+          {
             "name": "Mimosa",
             "plays": 6,
             "pic": "https://i.scdn.co/image/ab67616d00001e02367048530b1e018c30162d35"
@@ -698,11 +723,6 @@
             "pic": "https://i.scdn.co/image/ab67616d00001e02ee2648cc133c8719bd03de6a"
           },
           {
-            "name": "2010 Justin Bieber",
-            "plays": 6,
-            "pic": "https://i.scdn.co/image/ab67616d00001e0235c2d75dff53d549933ca10b"
-          },
-          {
             "name": "Yes, You May",
             "plays": 5,
             "pic": "https://i.scdn.co/image/ab67616d00001e0235c2d75dff53d549933ca10b"
@@ -711,12 +731,12 @@
       },
       {
         "name": "Ninajirachi",
-        "secondary": "91 listens",
+        "secondary": "92 listens",
         "id": "3MekbRujJg5VZThubOlrkR",
         "pic": "https://i.scdn.co/image/ab676161000051746363b3a1630b8811a4d3d718",
         "genres": [],
         "url": "https://open.spotify.com/artist/3MekbRujJg5VZThubOlrkR",
-        "last": "2026-12-11T00:50:21.443Z",
+        "last": "2026-12-11T23:00:18.614Z",
         "tracks": [
           {
             "name": "iPod Touch",
@@ -725,7 +745,7 @@
           },
           {
             "name": "Delete",
-            "plays": 13,
+            "plays": 14,
             "pic": "https://i.scdn.co/image/ab67616d00001e023b9b742c5c525af6e6767d87"
           },
           {
@@ -951,12 +971,12 @@
       },
       {
         "name": "fakemink",
-        "secondary": "60 listens",
+        "secondary": "61 listens",
         "id": "0qc4BFxcwRFZfevTck4fOi",
         "pic": "https://i.scdn.co/image/ab67616100005174fea7ad1b3bc4a7f94234bd1c",
         "genres": [],
         "url": "https://open.spotify.com/artist/0qc4BFxcwRFZfevTck4fOi",
-        "last": "2026-12-11T00:57:33.539Z",
+        "last": "2026-12-11T22:08:10.080Z",
         "tracks": [
           {
             "name": "Easter Pink",
@@ -1002,12 +1022,12 @@
       },
       {
         "name": "underscores",
-        "secondary": "55 listens",
+        "secondary": "56 listens",
         "id": "7HfUJxeVTgrvhk0eWHFzV7",
         "pic": "https://i.scdn.co/image/ab67616100005174de8dfaf8e64fee65ef479e68",
         "genres": [],
         "url": "https://open.spotify.com/artist/7HfUJxeVTgrvhk0eWHFzV7",
-        "last": "2026-12-10T07:59:23.403Z",
+        "last": "2026-12-12T05:29:04.441Z",
         "tracks": [
           {
             "name": "The Peace",
@@ -1045,9 +1065,9 @@
             "pic": "https://i.scdn.co/image/ab67616d00001e02cab898cdda3ee7d1e9b25646"
           },
           {
-            "name": "Locals (Girls like us) [with gabby start]",
-            "plays": 2,
-            "pic": "https://i.scdn.co/image/ab67616d00001e02a1252ae06848a2d182eec0c7"
+            "name": "Stupid (Can’t run from the urge)",
+            "plays": 3,
+            "pic": "https://i.scdn.co/image/ab67616d00001e02c3ab8d3ef3518c83fee8f50e"
           }
         ]
       },
