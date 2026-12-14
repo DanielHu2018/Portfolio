@@ -75,18 +75,6 @@
         "last": "2026-12-11T01:35:10.353Z"
       },
       {
-        "name": "Heaven or Las Vegas",
-        "secondary": "11 plays",
-        "id": "0AxZUYeQ9bZwSdt1LmZuok",
-        "artist": "Cocteau Twins",
-        "album": "Heaven or Las Vegas",
-        "year": "1990",
-        "ms": 298400,
-        "pic": "https://i.scdn.co/image/ab67616d00001e02fe6211303e796f3d5b7a0e02",
-        "url": "https://open.spotify.com/track/0AxZUYeQ9bZwSdt1LmZuok",
-        "last": "2026-12-11T05:46:48.216Z"
-      },
-      {
         "name": "Cherry-coloured Funk",
         "secondary": "11 plays",
         "id": "37pKTyMwalomKCZjxTc2QZ",
@@ -121,6 +109,18 @@
         "pic": "https://i.scdn.co/image/ab67616d00001e027a4c8c59851c88f6794c3cbf",
         "url": "https://open.spotify.com/track/12dU3vAh6AFoJkisorfoUl",
         "last": "2026-12-11T01:25:20.735Z"
+      },
+      {
+        "name": "Easter Pink",
+        "secondary": "11 plays",
+        "id": "6RM6SBmaiv1ouUxh9nmQLj",
+        "artist": "fakemink",
+        "album": "Easter Pink",
+        "year": "2025",
+        "ms": 84846,
+        "pic": "https://i.scdn.co/image/ab67616d00001e02148b32e65eb2564ea53b5f74",
+        "url": "https://open.spotify.com/track/6RM6SBmaiv1ouUxh9nmQLj",
+        "last": "2026-12-11T00:57:33.539Z"
       }
     ],
     "artists-1m": [
@@ -510,7 +510,7 @@
       },
       {
         "name": "Cocteau Twins",
-        "secondary": "25 listens",
+        "secondary": "24 listens",
         "id": "5Wabl1lPdNOeIn0SQ5A1mp",
         "pic": "https://i.scdn.co/image/ab6761610000517400f01cecce8a4475c3de0998",
         "genres": [],
@@ -518,13 +518,13 @@
         "last": "2026-12-11T05:46:48.216Z",
         "tracks": [
           {
-            "name": "Heaven or Las Vegas",
+            "name": "Cherry-coloured Funk",
             "plays": 11,
             "pic": "https://i.scdn.co/image/ab67616d00001e02fe6211303e796f3d5b7a0e02"
           },
           {
-            "name": "Cherry-coloured Funk",
-            "plays": 11,
+            "name": "Heaven or Las Vegas",
+            "plays": 10,
             "pic": "https://i.scdn.co/image/ab67616d00001e02fe6211303e796f3d5b7a0e02"
           },
           {
