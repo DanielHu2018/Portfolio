@@ -31,3 +31,7 @@ Daniel picked B from side-by-side mockups.
 
 - Keep canvas ids and inline styles that code matches by string.
 - Port comparison scenarios that capture these edges will fail until the baseline commit is moved.
+
+## Update (2026-12-15)
+
+After trying the panels live, Daniel switched to **A · Blend**: each section with a color change fades in from the color above over its first 220px (Off the Clock to Contact fades through white to avoid a green midpoint). The `.panel` class is removed.

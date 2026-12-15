@@ -4,7 +4,7 @@ import { parseStyle } from '../site/style';
 
 export function Contact({ v }: { v: SiteVals }) {
   return (
-    <footer id="contact" className="shift panel" style={{ position: 'relative', padding: '120px clamp(16px, 4vw, 48px) 90px', background: 'linear-gradient(180deg, #BDEBFB 0%, #8FDBF5 100%)', overflow: 'hidden' }}>
+    <footer id="contact" className="shift" style={{ position: 'relative', padding: '120px clamp(16px, 4vw, 48px) 90px', background: 'linear-gradient(180deg, #FFF6D6 0px, #FFFFFF 110px, #BDEBFB 220px, #8FDBF5 100%)', overflow: 'hidden' }}>
       <canvas className="staffs" id="stf-contact" aria-hidden="true" />
       <div className={v.rv_contact} style={{ position: 'relative', maxWidth: '860px', margin: '0 auto' }}>
         <div className="dots rv-item" style={{ '--dot': '#4FA6D3', borderRadius: '44px', padding: '8px', background: 'linear-gradient(135deg, #FFFFFF 0%, #C9CED6 22%, #F4F6F9 40%, #9AA2AD 60%, #EEF1F5 78%, #B9BFC8 100%)' } as CSSProperties}>

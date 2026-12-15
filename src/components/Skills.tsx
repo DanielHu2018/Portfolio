@@ -4,7 +4,7 @@ import { parseStyle } from '../site/style';
 
 export function Skills({ v }: { v: SiteVals }) {
   return (
-    <section id="skills" className="shift panel" style={{ position: 'relative', padding: '100px clamp(16px, 4vw, 48px)', overflow: 'hidden', backgroundColor: '#FFFFFF', backgroundImage: 'repeating-linear-gradient(0deg, #F3F5F8 0px, #F3F5F8 calc(2px / var(--z, 1)), #FFFFFF calc(2px / var(--z, 1)), #FFFFFF calc(6px / var(--z, 1)))' }}>
+    <section id="skills" className="shift" style={{ position: 'relative', padding: '100px clamp(16px, 4vw, 48px)', overflow: 'hidden', background: 'linear-gradient(180deg, #E9F8FE 0px, rgba(233, 248, 254, 0) 220px)' }}>
       <canvas className="staffs" id="stf-skills" aria-hidden="true" />
       <div className={v.rv_skills} style={{ position: 'relative', maxWidth: '1200px', margin: '0 auto', display: 'flex', flexDirection: 'column', gap: '28px' }}>
         <div className="rv-item" style={{ display: 'flex', flexDirection: 'column', gap: '10px', alignItems: 'flex-start' }}>

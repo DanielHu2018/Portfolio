@@ -70,8 +70,6 @@ html[data-wii],html[data-wii] *{cursor:none !important}
 @media (prefers-reduced-motion: reduce){.np{animation:none}.np-eq span{animation:none;transform:scaleY(0.6)}}
 .shift{isolation:isolate;min-height:calc(100vh / var(--z,1));box-sizing:border-box;display:flex;flex-direction:column;justify-content:center}
 header.shift{justify-content:flex-start}
-.panel{margin-top:-40px;border-top:3px solid #D5DAE1;border-radius:40px 40px 0 0;box-shadow:0 -6px 14px rgba(60,64,70,.05)}
-@media (max-width:699px){.panel{border-radius:28px 28px 0 0}}
 .shift > *:not(.bleed):not(canvas){width:100%}
 .mini{position:fixed;z-index:48;bottom:16px;left:calc((100% - 260px * var(--z,1)) / 2);transform:translateX(-50%)}
 @media (max-width:1099px){.mini{left:12px;right:160px;transform:none}.mini-progress{display:none !important}}
