@@ -34,6 +34,7 @@ export function renderVals(site: SiteController) {
     { artist: 'Jane Remover', date: 'September 18, 2026', city: 'Columbus', src: '/assets/web/Jane_Remover_09182026_Columbus.jpg' },
     { artist: 'JPEGMAFIA', date: 'September 20, 2024', city: 'Columbus', src: '/assets/web/jpegmafia_9202024_Columbus.jpg' },
     { artist: 'Kid Cudi', date: 'September 17, 2022', city: 'Cleveland', src: '/assets/web/Kid_Cudi_09172022_Cleveland.jpg' },
+    { artist: 'Lucy Bedroque', date: 'December 6, 2026', city: 'Cleveland', src: '/assets/web/Lucy_Bedroque_12062026_Cleveland.jpg' },
     { artist: 'Ninajirachi', date: 'September 22, 2026', city: 'Columbus', src: '/assets/web/Ninajirachi_099222026_Columbus.jpg' },
     { artist: 'Slayr', date: 'September 5, 2026', city: 'Columbus', src: '/assets/web/slayr_09052026_Columbus.jpg' },
     { artist: 'The Strokes', date: 'July 14, 2026', city: 'Cincinnati', src: '/assets/web/The_Strokes_07142026_Cincinnati.jpg' },
