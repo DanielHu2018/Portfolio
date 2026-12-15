@@ -30,6 +30,7 @@ PHOTOS = [
     ('Jane_Remover_09182026_Columbus.JPEG', 1200, 82),
     ('jpegmafia_9202024_Columbus.JPEG', 1200, 82),
     ('Kid_Cudi_09172022_Cleveland.JPG', 1200, 82),
+    ('Lucy_Bedroque_12062026_Cleveland.jpg', 1200, 82),
     ('Ninajirachi_099222026_Columbus.JPG', 1200, 82),
     ('slayr_09052026_Columbus.jpg', 1200, 82),
     ('The_Strokes_07142026_Cincinnati.jpg', 1200, 82),

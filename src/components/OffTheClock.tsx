@@ -7,7 +7,7 @@ import { ReceiptScreen } from './ReceiptScreen';
 
 export function OffTheClock({ v }: { v: SiteVals }) {
   return (
-    <section id="off" className="shift" style={{ position: 'relative', padding: '110px clamp(16px, 4vw, 48px)', background: '#FFF6D6', borderTop: '4px solid #D5DAE1', overflow: 'hidden' }}>
+    <section id="off" className="shift panel" style={{ position: 'relative', padding: '110px clamp(16px, 4vw, 48px)', background: '#FFF6D6', overflow: 'hidden' }}>
       <canvas className="staffs" id="stf-off" aria-hidden="true" />
       <div className={v.rv_off} style={{ position: 'relative', maxWidth: '1200px', margin: '0 auto', display: 'flex', flexDirection: 'column', gap: '56px' }}>
         <div className="rv-item" style={{ display: 'flex', flexDirection: 'column', gap: '10px', alignItems: 'flex-start' }}>
