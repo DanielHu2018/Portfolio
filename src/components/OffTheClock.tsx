@@ -10,6 +10,7 @@ export function OffTheClock({ v }: { v: SiteVals }) {
     <section id="off" className="shift" style={{ position: 'relative', padding: '110px clamp(16px, 4vw, 48px)', background: 'linear-gradient(180deg, rgba(255, 246, 214, 0) 0px, #FFF6D6 220px)', overflow: 'hidden' }}>
       <canvas className="staffs" id="stf-off" aria-hidden="true" />
       <div className={v.rv_off} style={{ position: 'relative', maxWidth: '1200px', margin: '0 auto', display: 'flex', flexDirection: 'column', gap: '56px' }}>
+        <div className="off-screen" style={{ display: 'flex', flexDirection: 'column', gap: '56px' }}>
         <div className="rv-item" style={{ display: 'flex', flexDirection: 'column', gap: '10px', alignItems: 'flex-start' }}>
           <span style={{ fontWeight: '800', fontSize: '13px', color: '#2E1F70', background: '#CDBDFF', borderRadius: '999px', padding: '5px 14px' }}>
             Off the clock
@@ -73,7 +74,8 @@ export function OffTheClock({ v }: { v: SiteVals }) {
             </p>
           </div>
         </div>
-        <div style={{ display: 'flex', flexDirection: 'column', gap: '10px' }}>
+        </div>
+        <div className="off-screen" id="off-interests" style={{ display: 'flex', flexDirection: 'column', gap: '10px' }}>
           <h3 style={{ margin: '0', fontWeight: '800', fontSize: '28px' }}>
             Interests
           </h3>
@@ -135,7 +137,9 @@ export function OffTheClock({ v }: { v: SiteVals }) {
             </div>
           </div>
         </div>
-        <Places v={v} />
+        <div className="off-screen" id="off-places">
+          <Places v={v} />
+        </div>
       </div>
     </section>
   );

@@ -140,3 +140,6 @@ footer.shift{padding-bottom:120px !important}
 
 /* Keep the resume above the mobile focus avatar. */
 @media (max-width:699px){.focus-root iframe{max-height:calc((100dvh - 260px) / var(--z,1))}}
+/* Off the clock: on wider screens the header + Concerts, Interests and Places each fill one screen, so only one
+   group shows at a time (the navigator's arrows step between them, see stops() in the controller). */
+@media (min-width:700px){#off{padding-top:0 !important;padding-bottom:0 !important}#off>div{gap:0 !important}.off-screen{min-height:calc(100vh / var(--z,1));box-sizing:border-box;padding:72px 0;display:flex;flex-direction:column;justify-content:center}}

@@ -666,8 +666,7 @@ export class SiteController {
     const cur = this.st().boot || this._bootInit;
     if (cur !== 'on') return;
     this.sfx('boot');
-    this.setState({ boot: 'loading' });
-    const minLoad = new Promise((resolve) => setTimeout(resolve, 1650));
+    this.setState({ boot: 'loading' });    const minLoad = new Promise((resolve) => setTimeout(resolve, 1650));
     Promise.resolve(minLoad).then(() => {
       this.setState({ boot: 'leaving' });
       setTimeout(() => this.setState({ boot: 'done' }), 650);
@@ -682,6 +681,29 @@ export class SiteController {
     const el = typeof document !== 'undefined' ? document.getElementById(ids[n]) : null;
     if (el) el.scrollIntoView({ behavior: this.st().reduced ? 'auto' : 'smooth', block: 'start' });
     this.setState({ sel: n, jumping: true });
+    if (this.jumpTimer) clearTimeout(this.jumpTimer);
+    this.jumpTimer = setTimeout(() => this.setState({ jumping: false }), 900);
+  }
+  // The navigator's back/forward arrows: one stop per section, plus Off the clock's Interests and Places
+  // screens (each group fills a screen there), so forward from Concerts goes to Interests, not Contact.
+  step(dir: number) {
+    const ids = this.sectionIds();
+    if (typeof document === 'undefined') { this.go((this.st().sel || 0) + dir); return; }
+    const off = ids.indexOf('off');
+    const stops: { id: string; sec: number }[] = [];
+    ids.forEach((id, i) => {
+      stops.push({ id, sec: i });
+      if (id === 'off') ['off-interests', 'off-places'].forEach((sub) => { if (window.innerWidth >= 700 && document.getElementById(sub)) stops.push({ id: sub, sec: off }); });
+    });
+    // The current stop: the last one whose top has reached the upper part of the screen.
+    let cur = 0;
+    stops.forEach((s, k) => { const el = document.getElementById(s.id); if (el && el.getBoundingClientRect().top <= window.innerHeight * 0.4) cur = k; });
+    const next = stops[Math.max(0, Math.min(stops.length - 1, cur + dir))];
+    if (next.id === ids[next.sec]) { this.go(next.sec); return; }
+    if (this.tourOn && this.tourJump) { this.tourJump(next.sec); return; }
+    const el = document.getElementById(next.id);
+    if (el) el.scrollIntoView({ behavior: this.st().reduced ? 'auto' : 'smooth', block: 'start' });
+    this.setState({ sel: next.sec, jumping: true });
     if (this.jumpTimer) clearTimeout(this.jumpTimer);
     this.jumpTimer = setTimeout(() => this.setState({ jumping: false }), 900);
   }

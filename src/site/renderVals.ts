@@ -467,8 +467,8 @@ export function renderVals(site: SiteController) {
     anim: !s.rm,
     menu: () => { site.setState({ receiptView: 0, receiptSel: 0, album: null, artist: null, top: null }); site.go(0); },
     // While the tour plays, the arrows move between its checkpoints instead of sections.
-    prev: () => { if (site.tourOn && site.tourStep) site.tourStep(-1); else site.go(sel - 1); },
-    next: () => { if (site.tourOn && site.tourStep) site.tourStep(1); else site.go(sel + 1); },
+    prev: () => { if (site.tourOn && site.tourStep) site.tourStep(-1); else site.step(-1); },
+    next: () => { if (site.tourOn && site.tourStep) site.tourStep(1); else site.step(1); },
     center: () => site.go(sel),
     placeHome: placeHome,
     placesVisited: placesVisited,
