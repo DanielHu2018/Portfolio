@@ -35,7 +35,8 @@ async function runOn(browser: Browser, url: string, s: Scenario, mutate: boolean
     // Load every face now, then let size-at-mount canvases re-measure the settled layout.
     await Promise.all(Array.from(document.fonts).map((f) => f.load()));
     await document.fonts.ready;
-    await Promise.all(Array.from(document.images).map((i) => i.decode().catch(() => undefined)));
+    // A lazy image off screen never loads, so its decode() would never settle: load them all now.
+    await Promise.all(Array.from(document.images).map((i) => { i.loading = 'eager'; return i.decode().catch(() => undefined); }));
     window.dispatchEvent(new Event('resize'));
   });
   await settle(page);

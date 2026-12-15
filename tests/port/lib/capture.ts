@@ -111,7 +111,8 @@ function firstDomDiff(a: DomNode | string, b: DomNode | string, path: string): s
   const here = `${path}>${a.tag}`;
   if (a.tag !== b.tag) return `${path}: tag ${a.tag} vs ${b.tag}`;
   const names = new Set([...Object.keys(a.attrs), ...Object.keys(b.attrs)]);
-  for (const name of names) if (a.attrs[name] !== b.attrs[name]) return `${here}: @${name} ${String(a.attrs[name]).slice(0, 2000)} vs ${String(b.attrs[name]).slice(0, 2000)}`;
+  // loading/decoding are load-timing hints (the run loads every image first), not part of the page.
+  for (const name of names) if (name !== 'loading' && name !== 'decoding' && a.attrs[name] !== b.attrs[name]) return `${here}: @${name} ${String(a.attrs[name]).slice(0, 2000)} vs ${String(b.attrs[name]).slice(0, 2000)}`;
   if (JSON.stringify(a.props) !== JSON.stringify(b.props)) return `${here}: props ${JSON.stringify(a.props)} vs ${JSON.stringify(b.props)}`;
   if (a.canvas !== b.canvas) return `${here}#${a.attrs.id}: canvas bitmap differs`;
   if (a.kids.length !== b.kids.length) return `${here}: ${a.kids.length} vs ${b.kids.length} children`;

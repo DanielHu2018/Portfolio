@@ -30,7 +30,8 @@ export function initMii(site: SiteController) {
   const imgs: any = {};
   const load = (k: any) => { if (!imgs[k]) { const im = new Image(); im.decoding = 'async'; im.src = BASE + SPR[k][0]; imgs[k] = im; } return imgs[k]; };
   ['still', 'blink', 'idle', 'wave', 'cheer'].forEach(load);
-  const preload = setTimeout(() => { Object.keys(SPR).forEach((k) => { if (LAZY.indexOf(k) < 0) load(k); }); }, 1200);
+  // Then the rest (walks, dance) right away, so they're ready by the first click.
+  Object.keys(SPR).forEach((k) => { if (LAZY.indexOf(k) < 0) load(k); });
   const ready = (k: any) => { const im = load(k); return im.complete && im.naturalWidth > 0; };
   let cur: any = '';
   const st: any = { x: 0, y: 0, tx: 0, ty: 0, walking: false, head: 180, dir: '6', lastClick: -1e9, hop: 1, wave: -10, nextWave: 3, blink: 0, nextBlink: 2, react: null, reactT: -10, notes: [], nextNote: 0 };
@@ -355,5 +356,5 @@ export function initMii(site: SiteController) {
     raf = requestAnimationFrame(frame);
   };
   raf = requestAnimationFrame(frame);
-  site.miiOff = () => { cancelAnimationFrame(raf); clearTimeout(preload); window.removeEventListener('pointerdown', onDown, true); window.removeEventListener('pointerup', onUp, true); };
+  site.miiOff = () => { cancelAnimationFrame(raf); window.removeEventListener('pointerdown', onDown, true); window.removeEventListener('pointerup', onUp, true); };
 }

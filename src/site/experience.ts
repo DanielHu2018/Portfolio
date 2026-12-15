@@ -35,11 +35,11 @@ export const experience: ExperienceItem[] = [
     chips: ['VLA policies', 'Behavior cloning']
   },
   {
-    logo: '/assets/bdaa.png', headerBg: '#A96F5A', logoSize: 'cover',
+    logo: '/assets/bdaa.webp', headerBg: '#A96F5A', logoSize: 'cover',
     body: 'linear-gradient(180deg, #E6FAEE, #A9EBC2)', dot: '#8BDBA9', meta: '#12452A',
     company: 'Big Data & Analytics Association',
     role: 'Foundations of AI Track Lead',
-    tag: 'Leadership', dates: 'Nov 2025 — Present',
+    tag: 'Leadership', dates: 'Nov 2025 — Dec 2026',
     blurb: 'Led the Foundations of AI track for a 300+ member organization, overseeing teams building AI-powered products and mentoring students on scoping, AI integration, and presentation.',
     chips: ['Teaching', 'Workshops']
   }

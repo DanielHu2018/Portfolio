@@ -19,7 +19,7 @@ function shortDate(date: string) {
 // `cardBg` is the color behind the square, used for the stub's punched notches.
 export function ConcertArt({ c, radius, cardBg = '#FFFFFF' }: { c: Concert; radius: string; cardBg?: string }) {
   if (c.src) {
-    return <img src={c.src} alt={`${c.artist} concert photo`} style={{ display: 'block', width: '100%', aspectRatio: '1 / 1', objectFit: 'cover', background: '#3C4046', borderRadius: radius }} />;
+    return <img src={c.src} alt={`${c.artist} concert photo`} loading="lazy" decoding="async" style={{ display: 'block', width: '100%', aspectRatio: '1 / 1', objectFit: 'cover', background: '#3C4046', borderRadius: radius }} />;
   }
   const bg = ticketColor(c.artist);
   const notch = (side: 'top' | 'bottom') => (
