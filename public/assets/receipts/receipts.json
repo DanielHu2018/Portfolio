@@ -12,11 +12,11 @@
         "ms": 196522,
         "pic": "https://i.scdn.co/image/ab67616d00001e023b9b742c5c525af6e6767d87",
         "url": "https://open.spotify.com/track/1xqT27jSG1Y15vOXfsV0gv",
-        "last": "2026-12-16T06:17:11.904Z"
+        "last": "2026-12-16T23:17:27.119Z"
       },
       {
         "name": "Knot Me",
-        "secondary": "46 plays",
+        "secondary": "45 plays",
         "id": "6qyRaRvjQIIYBBRMHSPiz7",
         "artist": "Lucy Bedroque",
         "album": "Fête de la Vanille",
@@ -75,30 +75,6 @@
         "last": "2026-12-16T07:01:24.082Z"
       },
       {
-        "name": "Cherry-coloured Funk",
-        "secondary": "11 plays",
-        "id": "37pKTyMwalomKCZjxTc2QZ",
-        "artist": "Cocteau Twins",
-        "album": "Heaven or Las Vegas",
-        "year": "1990",
-        "ms": 192466,
-        "pic": "https://i.scdn.co/image/ab67616d00001e02fe6211303e796f3d5b7a0e02",
-        "url": "https://open.spotify.com/track/37pKTyMwalomKCZjxTc2QZ",
-        "last": "2026-12-15T06:50:44.937Z"
-      },
-      {
-        "name": "How to Pretend",
-        "secondary": "11 plays",
-        "id": "0H0eIjcXruQpntK0LuNa5v",
-        "artist": "Lucy Bedroque",
-        "album": "Fête de la Vanille",
-        "year": "2024",
-        "ms": 224086,
-        "pic": "https://i.scdn.co/image/ab67616d00001e02367048530b1e018c30162d35",
-        "url": "https://open.spotify.com/track/0H0eIjcXruQpntK0LuNa5v",
-        "last": "2026-12-11T01:35:10.353Z"
-      },
-      {
         "name": "blade bird",
         "secondary": "11 plays",
         "id": "1zfPxWc0WSQ2MyVsGTLGtF",
@@ -111,47 +87,66 @@
         "last": "2026-12-15T06:36:54.353Z"
       },
       {
-        "name": "Sunday - Remastered 2026",
+        "name": "Delete",
         "secondary": "10 plays",
-        "id": "2nTcgF0BGEJBI3argOQWps",
-        "artist": "The Cranberries",
-        "album": "Everybody Else Is Doing It, So Why Can't We? (Remastered 2026)",
-        "year": "1993",
-        "ms": 210760,
-        "pic": "https://i.scdn.co/image/ab67616d00001e02753dbf92830094154a21b193",
-        "url": "https://open.spotify.com/track/2nTcgF0BGEJBI3argOQWps",
-        "last": "2026-12-16T06:24:32.007Z"
+        "id": "0CVbCtcdXAIw00YBXXbneu",
+        "artist": "Ninajirachi",
+        "album": "I Love My Computer",
+        "year": "2025",
+        "ms": 231365,
+        "pic": "https://i.scdn.co/image/ab67616d00001e023b9b742c5c525af6e6767d87",
+        "url": "https://open.spotify.com/track/0CVbCtcdXAIw00YBXXbneu",
+        "last": "2026-12-16T06:21:02.206Z"
+      },
+      {
+        "name": "Heaven or Las Vegas",
+        "secondary": "10 plays",
+        "id": "0AxZUYeQ9bZwSdt1LmZuok",
+        "artist": "Cocteau Twins",
+        "album": "Heaven or Las Vegas",
+        "year": "1990",
+        "ms": 298400,
+        "pic": "https://i.scdn.co/image/ab67616d00001e02fe6211303e796f3d5b7a0e02",
+        "url": "https://open.spotify.com/track/0AxZUYeQ9bZwSdt1LmZuok",
+        "last": "2026-12-15T19:50:22.933Z"
+      },
+      {
+        "name": "Stateside",
+        "secondary": "10 plays",
+        "id": "5UBfLYnkImP1RKMMy4TGs8",
+        "artist": "PinkPantheress",
+        "album": "Fancy That",
+        "year": "2025",
+        "ms": 168040,
+        "pic": "https://i.scdn.co/image/ab67616d00001e022a6a5bd7ec690d91a384245d",
+        "url": "https://open.spotify.com/track/5UBfLYnkImP1RKMMy4TGs8",
+        "last": "2026-12-16T19:29:02.411Z"
       }
     ],
     "artists-1m": [
       {
         "name": "Lucy Bedroque",
-        "secondary": "122 listens",
+        "secondary": "120 listens",
         "id": "2I8H267eH5va9da4vGt38O",
-        "pic": "https://i.scdn.co/image/ab67616100005174100cfd4653979ed518fbf28f",
+        "pic": "https://i.scdn.co/image/ab676161000051749803c5232720ce1f024ca93f",
         "genres": [],
         "url": "https://open.spotify.com/artist/2I8H267eH5va9da4vGt38O",
-        "last": "2026-12-16T06:42:09.421Z",
+        "last": "2026-12-16T22:57:28.849Z",
         "tracks": [
           {
             "name": "Knot Me",
-            "plays": 46,
+            "plays": 45,
             "pic": "https://i.scdn.co/image/ab67616d00001e02da81537bdc7de47cb60b48fd"
           },
           {
             "name": "How to Pretend",
-            "plays": 11,
+            "plays": 10,
             "pic": "https://i.scdn.co/image/ab67616d00001e02367048530b1e018c30162d35"
           },
           {
             "name": "2010 Justin Bieber",
             "plays": 7,
             "pic": "https://i.scdn.co/image/ab67616d00001e0235c2d75dff53d549933ca10b"
-          },
-          {
-            "name": "ERASE YOUR SOCIAL",
-            "plays": 6,
-            "pic": "https://i.scdn.co/image/ab67616d00001e0242f1c3ef70c241fe934bbcca"
           },
           {
             "name": "SORORITY",
@@ -169,20 +164,25 @@
             "pic": "https://i.scdn.co/image/ab67616d00001e0235c2d75dff53d549933ca10b"
           },
           {
-            "name": "Pretty Peach",
-            "plays": 4,
-            "pic": "https://i.scdn.co/image/ab67616d00001e02367048530b1e018c30162d35"
+            "name": "ERASE YOUR SOCIAL",
+            "plays": 5,
+            "pic": "https://i.scdn.co/image/ab67616d00001e0242f1c3ef70c241fe934bbcca"
+          },
+          {
+            "name": "I KNOW (MY INFLUENCE)",
+            "plays": 5,
+            "pic": "https://i.scdn.co/image/ab67616d00001e02ee2648cc133c8719bd03de6a"
           }
         ]
       },
       {
         "name": "Ninajirachi",
-        "secondary": "67 listens",
+        "secondary": "68 listens",
         "id": "3MekbRujJg5VZThubOlrkR",
         "pic": "https://i.scdn.co/image/ab676161000051746363b3a1630b8811a4d3d718",
         "genres": [],
         "url": "https://open.spotify.com/artist/3MekbRujJg5VZThubOlrkR",
-        "last": "2026-12-16T06:21:02.206Z",
+        "last": "2026-12-16T23:17:27.119Z",
         "tracks": [
           {
             "name": "iPod Touch",
@@ -279,12 +279,12 @@
       },
       {
         "name": "beabadoobee",
-        "secondary": "54 listens",
+        "secondary": "56 listens",
         "id": "35l9BRT7MXmM8bv2WDQiyB",
         "pic": "https://i.scdn.co/image/ab676161000051748724b689605796e605b6b439",
         "genres": [],
         "url": "https://open.spotify.com/artist/35l9BRT7MXmM8bv2WDQiyB",
-        "last": "2026-12-16T06:32:50.746Z",
+        "last": "2026-12-16T22:21:25.864Z",
         "tracks": [
           {
             "name": "Talk",
@@ -298,6 +298,11 @@
           },
           {
             "name": "Beaches",
+            "plays": 3,
+            "pic": "https://i.scdn.co/image/ab67616d00001e027d9a2e7835a178df7b0153aa"
+          },
+          {
+            "name": "California",
             "plays": 2,
             "pic": "https://i.scdn.co/image/ab67616d00001e027d9a2e7835a178df7b0153aa"
           },
@@ -305,11 +310,6 @@
             "name": "Cologne",
             "plays": 1,
             "pic": "https://i.scdn.co/image/ab67616d00001e02110bbc10d8188cf73b3d336c"
-          },
-          {
-            "name": "California",
-            "plays": 1,
-            "pic": "https://i.scdn.co/image/ab67616d00001e027d9a2e7835a178df7b0153aa"
           },
           {
             "name": "Take A Bite",
@@ -366,7 +366,7 @@
       },
       {
         "name": "fakemink",
-        "secondary": "40 listens",
+        "secondary": "39 listens",
         "id": "0qc4BFxcwRFZfevTck4fOi",
         "pic": "https://i.scdn.co/image/ab67616100005174fea7ad1b3bc4a7f94234bd1c",
         "genres": [],
@@ -400,7 +400,7 @@
           },
           {
             "name": "Celebrity Deathmatch",
-            "plays": 3,
+            "plays": 2,
             "pic": "https://i.scdn.co/image/ab67616d00001e0211177bbdbdd2ed6f8d409616"
           },
           {
@@ -468,7 +468,7 @@
       },
       {
         "name": "The Cranberries",
-        "secondary": "34 listens",
+        "secondary": "32 listens",
         "id": "7t0rwkOPGlDPEhaOcVtOt9",
         "pic": "https://i.scdn.co/image/ab676161000051749d7ed10720669900a0649c98",
         "genres": [],
@@ -476,12 +476,12 @@
         "last": "2026-12-16T06:29:36.695Z",
         "tracks": [
           {
-            "name": "Sunday - Remastered 2026",
-            "plays": 10,
+            "name": "Linger - Remastered 2026",
+            "plays": 8,
             "pic": "https://i.scdn.co/image/ab67616d00001e02753dbf92830094154a21b193"
           },
           {
-            "name": "Linger - Remastered 2026",
+            "name": "Sunday - Remastered 2026",
             "plays": 8,
             "pic": "https://i.scdn.co/image/ab67616d00001e02753dbf92830094154a21b193"
           },
@@ -508,13 +508,64 @@
         ]
       },
       {
+        "name": "underscores",
+        "secondary": "28 listens",
+        "id": "7HfUJxeVTgrvhk0eWHFzV7",
+        "pic": "https://i.scdn.co/image/ab67616100005174de8dfaf8e64fee65ef479e68",
+        "genres": [],
+        "url": "https://open.spotify.com/artist/7HfUJxeVTgrvhk0eWHFzV7",
+        "last": "2026-12-16T21:00:30.206Z",
+        "tracks": [
+          {
+            "name": "The Peace",
+            "plays": 5,
+            "pic": "https://i.scdn.co/image/ab67616d00001e02cab898cdda3ee7d1e9b25646"
+          },
+          {
+            "name": "Do It",
+            "plays": 4,
+            "pic": "https://i.scdn.co/image/ab67616d00001e02cab898cdda3ee7d1e9b25646"
+          },
+          {
+            "name": "Music",
+            "plays": 3,
+            "pic": "https://i.scdn.co/image/ab67616d00001e02cab898cdda3ee7d1e9b25646"
+          },
+          {
+            "name": "Wish U Well",
+            "plays": 3,
+            "pic": "https://i.scdn.co/image/ab67616d00001e02cab898cdda3ee7d1e9b25646"
+          },
+          {
+            "name": "Perfect Pinterest Garden - Ninajirachi & underscores Remix",
+            "plays": 2,
+            "pic": "https://i.scdn.co/image/ab67616d00001e0223ec08c009803fc432437314"
+          },
+          {
+            "name": "Lovefield",
+            "plays": 2,
+            "pic": "https://i.scdn.co/image/ab67616d00001e02cab898cdda3ee7d1e9b25646"
+          },
+          {
+            "name": "Stupid (Can’t run from the urge)",
+            "plays": 2,
+            "pic": "https://i.scdn.co/image/ab67616d00001e02c3ab8d3ef3518c83fee8f50e"
+          },
+          {
+            "name": "Tell Me (U Want It)",
+            "plays": 2,
+            "pic": "https://i.scdn.co/image/ab67616d00001e02cab898cdda3ee7d1e9b25646"
+          }
+        ]
+      },
+      {
         "name": "Playboi Carti",
-        "secondary": "27 listens",
+        "secondary": "28 listens",
         "id": "699OTQXzgjhIYAHMy9RyPD",
         "pic": "https://i.scdn.co/image/ab67616100005174ba50ca67ffc3097f6ea1710a",
         "genres": [],
         "url": "https://open.spotify.com/artist/699OTQXzgjhIYAHMy9RyPD",
-        "last": "2026-12-12T23:55:43.218Z",
+        "last": "2026-12-16T18:09:31.417Z",
         "tracks": [
           {
             "name": "Magnolia",
@@ -557,63 +608,12 @@
             "pic": "https://i.scdn.co/image/ab67616d00001e026b219c8d8462bfe254a20469"
           }
         ]
-      },
-      {
-        "name": "underscores",
-        "secondary": "26 listens",
-        "id": "7HfUJxeVTgrvhk0eWHFzV7",
-        "pic": "https://i.scdn.co/image/ab67616100005174de8dfaf8e64fee65ef479e68",
-        "genres": [],
-        "url": "https://open.spotify.com/artist/7HfUJxeVTgrvhk0eWHFzV7",
-        "last": "2026-12-15T22:13:21.927Z",
-        "tracks": [
-          {
-            "name": "The Peace",
-            "plays": 5,
-            "pic": "https://i.scdn.co/image/ab67616d00001e02cab898cdda3ee7d1e9b25646"
-          },
-          {
-            "name": "Do It",
-            "plays": 4,
-            "pic": "https://i.scdn.co/image/ab67616d00001e02cab898cdda3ee7d1e9b25646"
-          },
-          {
-            "name": "Music",
-            "plays": 3,
-            "pic": "https://i.scdn.co/image/ab67616d00001e02cab898cdda3ee7d1e9b25646"
-          },
-          {
-            "name": "Wish U Well",
-            "plays": 3,
-            "pic": "https://i.scdn.co/image/ab67616d00001e02cab898cdda3ee7d1e9b25646"
-          },
-          {
-            "name": "Perfect Pinterest Garden - Ninajirachi & underscores Remix",
-            "plays": 2,
-            "pic": "https://i.scdn.co/image/ab67616d00001e0223ec08c009803fc432437314"
-          },
-          {
-            "name": "Lovefield",
-            "plays": 2,
-            "pic": "https://i.scdn.co/image/ab67616d00001e02cab898cdda3ee7d1e9b25646"
-          },
-          {
-            "name": "Stupid (Can’t run from the urge)",
-            "plays": 2,
-            "pic": "https://i.scdn.co/image/ab67616d00001e02c3ab8d3ef3518c83fee8f50e"
-          },
-          {
-            "name": "Tell Me (U Want It)",
-            "plays": 1,
-            "pic": "https://i.scdn.co/image/ab67616d00001e02cab898cdda3ee7d1e9b25646"
-          }
-        ]
       }
     ],
     "tracks-6m": [
       {
         "name": "iPod Touch",
-        "secondary": "56 plays",
+        "secondary": "57 plays",
         "id": "1xqT27jSG1Y15vOXfsV0gv",
         "artist": "Ninajirachi",
         "album": "I Love My Computer",
@@ -621,7 +621,7 @@
         "ms": 196522,
         "pic": "https://i.scdn.co/image/ab67616d00001e023b9b742c5c525af6e6767d87",
         "url": "https://open.spotify.com/track/1xqT27jSG1Y15vOXfsV0gv",
-        "last": "2026-12-16T06:17:11.904Z"
+        "last": "2026-12-16T23:17:27.119Z"
       },
       {
         "name": "Knot Me",
@@ -735,12 +735,12 @@
     "artists-6m": [
       {
         "name": "Lucy Bedroque",
-        "secondary": "170 listens",
+        "secondary": "171 listens",
         "id": "2I8H267eH5va9da4vGt38O",
-        "pic": "https://i.scdn.co/image/ab67616100005174100cfd4653979ed518fbf28f",
+        "pic": "https://i.scdn.co/image/ab676161000051749803c5232720ce1f024ca93f",
         "genres": [],
         "url": "https://open.spotify.com/artist/2I8H267eH5va9da4vGt38O",
-        "last": "2026-12-16T06:42:09.421Z",
+        "last": "2026-12-16T22:57:28.849Z",
         "tracks": [
           {
             "name": "Knot Me",
@@ -758,14 +758,14 @@
             "pic": "https://i.scdn.co/image/ab67616d00001e02928b9418e20589b7e47efa9f"
           },
           {
+            "name": "I KNOW (MY INFLUENCE)",
+            "plays": 9,
+            "pic": "https://i.scdn.co/image/ab67616d00001e02ee2648cc133c8719bd03de6a"
+          },
+          {
             "name": "ERASE YOUR SOCIAL",
             "plays": 9,
             "pic": "https://i.scdn.co/image/ab67616d00001e0242f1c3ef70c241fe934bbcca"
-          },
-          {
-            "name": "I KNOW (MY INFLUENCE)",
-            "plays": 8,
-            "pic": "https://i.scdn.co/image/ab67616d00001e02ee2648cc133c8719bd03de6a"
           },
           {
             "name": "2010 Justin Bieber",
@@ -786,16 +786,16 @@
       },
       {
         "name": "Ninajirachi",
-        "secondary": "95 listens",
+        "secondary": "97 listens",
         "id": "3MekbRujJg5VZThubOlrkR",
         "pic": "https://i.scdn.co/image/ab676161000051746363b3a1630b8811a4d3d718",
         "genres": [],
         "url": "https://open.spotify.com/artist/3MekbRujJg5VZThubOlrkR",
-        "last": "2026-12-16T06:21:02.206Z",
+        "last": "2026-12-16T23:17:27.119Z",
         "tracks": [
           {
             "name": "iPod Touch",
-            "plays": 56,
+            "plays": 57,
             "pic": "https://i.scdn.co/image/ab67616d00001e023b9b742c5c525af6e6767d87"
           },
           {
@@ -819,6 +819,11 @@
             "pic": "https://i.scdn.co/image/ab67616d00001e023b9b742c5c525af6e6767d87"
           },
           {
+            "name": "Battery Death",
+            "plays": 2,
+            "pic": "https://i.scdn.co/image/ab67616d00001e023b9b742c5c525af6e6767d87"
+          },
+          {
             "name": "girl EDM",
             "plays": 2,
             "pic": "https://i.scdn.co/image/ab67616d00001e02debe7f77e35c78a95ad5603c"
@@ -827,11 +832,6 @@
             "name": "Fuck My Computer",
             "plays": 2,
             "pic": "https://i.scdn.co/image/ab67616d00001e023b9b742c5c525af6e6767d87"
-          },
-          {
-            "name": "Battery Death / Took It Too Far",
-            "plays": 2,
-            "pic": "https://i.scdn.co/image/ab67616d00001e02e235098ab3dbca087f211312"
           }
         ]
       },
@@ -939,12 +939,12 @@
       },
       {
         "name": "beabadoobee",
-        "secondary": "75 listens",
+        "secondary": "77 listens",
         "id": "35l9BRT7MXmM8bv2WDQiyB",
         "pic": "https://i.scdn.co/image/ab676161000051748724b689605796e605b6b439",
         "genres": [],
         "url": "https://open.spotify.com/artist/35l9BRT7MXmM8bv2WDQiyB",
-        "last": "2026-12-16T06:32:50.746Z",
+        "last": "2026-12-16T22:21:25.864Z",
         "tracks": [
           {
             "name": "Talk",
@@ -958,7 +958,7 @@
           },
           {
             "name": "Beaches",
-            "plays": 4,
+            "plays": 5,
             "pic": "https://i.scdn.co/image/ab67616d00001e027d9a2e7835a178df7b0153aa"
           },
           {
@@ -967,14 +967,14 @@
             "pic": "https://i.scdn.co/image/ab67616d00001e0212c805544ba208842da0d9f3"
           },
           {
+            "name": "California",
+            "plays": 3,
+            "pic": "https://i.scdn.co/image/ab67616d00001e027d9a2e7835a178df7b0153aa"
+          },
+          {
             "name": "Cologne",
             "plays": 2,
             "pic": "https://i.scdn.co/image/ab67616d00001e02110bbc10d8188cf73b3d336c"
-          },
-          {
-            "name": "California",
-            "plays": 2,
-            "pic": "https://i.scdn.co/image/ab67616d00001e027d9a2e7835a178df7b0153aa"
           },
           {
             "name": "Sun Has Set",
@@ -1082,12 +1082,12 @@
       },
       {
         "name": "underscores",
-        "secondary": "61 listens",
+        "secondary": "63 listens",
         "id": "7HfUJxeVTgrvhk0eWHFzV7",
         "pic": "https://i.scdn.co/image/ab67616100005174de8dfaf8e64fee65ef479e68",
         "genres": [],
         "url": "https://open.spotify.com/artist/7HfUJxeVTgrvhk0eWHFzV7",
-        "last": "2026-12-15T22:13:21.927Z",
+        "last": "2026-12-16T21:00:30.206Z",
         "tracks": [
           {
             "name": "The Peace",
@@ -1125,24 +1125,24 @@
             "pic": "https://i.scdn.co/image/ab67616d00001e02d2425ac83bd7f4fec63f1c9c"
           },
           {
-            "name": "Stupid (Can’t run from the urge)",
+            "name": "Tell Me (U Want It)",
             "plays": 3,
-            "pic": "https://i.scdn.co/image/ab67616d00001e02c3ab8d3ef3518c83fee8f50e"
+            "pic": "https://i.scdn.co/image/ab67616d00001e02cab898cdda3ee7d1e9b25646"
           }
         ]
       },
       {
         "name": "PinkPantheress",
-        "secondary": "60 listens",
+        "secondary": "61 listens",
         "id": "78rUTD7y6Cy67W1RVzYs7t",
         "pic": "https://i.scdn.co/image/ab676161000051746bf10d74063b45938f5d8656",
         "genres": [],
         "url": "https://open.spotify.com/artist/78rUTD7y6Cy67W1RVzYs7t",
-        "last": "2026-12-15T21:23:08.851Z",
+        "last": "2026-12-16T19:29:02.411Z",
         "tracks": [
           {
             "name": "Stateside",
-            "plays": 15,
+            "plays": 16,
             "pic": "https://i.scdn.co/image/ab67616d00001e022a6a5bd7ec690d91a384245d"
           },
           {
