@@ -87,18 +87,6 @@
         "last": "2026-12-15T06:36:54.353Z"
       },
       {
-        "name": "Heaven or Las Vegas",
-        "secondary": "10 plays",
-        "id": "0AxZUYeQ9bZwSdt1LmZuok",
-        "artist": "Cocteau Twins",
-        "album": "Heaven or Las Vegas",
-        "year": "1990",
-        "ms": 298400,
-        "pic": "https://i.scdn.co/image/ab67616d00001e02fe6211303e796f3d5b7a0e02",
-        "url": "https://open.spotify.com/track/0AxZUYeQ9bZwSdt1LmZuok",
-        "last": "2026-12-15T19:50:22.933Z"
-      },
-      {
         "name": "Stateside",
         "secondary": "10 plays",
         "id": "5UBfLYnkImP1RKMMy4TGs8",
@@ -121,17 +109,29 @@
         "pic": "https://i.scdn.co/image/ab67616d00001e02367048530b1e018c30162d35",
         "url": "https://open.spotify.com/track/0H0eIjcXruQpntK0LuNa5v",
         "last": "2026-12-11T01:35:10.353Z"
+      },
+      {
+        "name": "Ex-Factor",
+        "secondary": "9 plays",
+        "id": "2VjXGuPVVxyhMgER3Uz2Fe",
+        "artist": "Ms. Lauryn Hill",
+        "album": "The Miseducation of Lauryn Hill",
+        "year": "1998",
+        "ms": 326533,
+        "pic": "https://i.scdn.co/image/ab67616d00001e02e08b1250db5f75643f1508c9",
+        "url": "https://open.spotify.com/track/2VjXGuPVVxyhMgER3Uz2Fe",
+        "last": "2026-12-15T19:33:02.458Z"
       }
     ],
     "artists-1m": [
       {
         "name": "Lucy Bedroque",
-        "secondary": "120 listens",
+        "secondary": "121 listens",
         "id": "2I8H267eH5va9da4vGt38O",
         "pic": "https://i.scdn.co/image/ab676161000051749803c5232720ce1f024ca93f",
         "genres": [],
         "url": "https://open.spotify.com/artist/2I8H267eH5va9da4vGt38O",
-        "last": "2026-12-18T02:23:25.437Z",
+        "last": "2026-12-18T21:20:48.627Z",
         "tracks": [
           {
             "name": "Knot Me",
@@ -330,7 +330,7 @@
       },
       {
         "name": "A$AP Rocky",
-        "secondary": "51 listens",
+        "secondary": "50 listens",
         "id": "13ubrt8QOOCPljQ2FL1Kca",
         "pic": "https://i.scdn.co/image/ab67616100005174ad160b333f9a240f84aff7d7",
         "genres": [],
@@ -344,7 +344,7 @@
           },
           {
             "name": "LVL",
-            "plays": 8,
+            "plays": 7,
             "pic": "https://i.scdn.co/image/ab67616d00001e022ae92030b51fb8135d694af9"
           },
           {
@@ -417,7 +417,7 @@
       },
       {
         "name": "Paramore",
-        "secondary": "39 listens",
+        "secondary": "38 listens",
         "id": "74XFHRwlV6OrjEM0A2NCMF",
         "pic": "https://i.scdn.co/image/ab67616100005174b10c34546a4ca2d7faeb8865",
         "genres": [],
@@ -430,13 +430,13 @@
             "pic": "https://i.scdn.co/image/ab67616d00001e025cab62839794c2cc3d6a135b"
           },
           {
-            "name": "The Only Exception",
+            "name": "All I Wanted",
             "plays": 8,
             "pic": "https://i.scdn.co/image/ab67616d00001e02e01d7d558032457b0e4883f6"
           },
           {
-            "name": "All I Wanted",
-            "plays": 8,
+            "name": "The Only Exception",
+            "plays": 7,
             "pic": "https://i.scdn.co/image/ab67616d00001e02e01d7d558032457b0e4883f6"
           },
           {
@@ -509,12 +509,12 @@
       },
       {
         "name": "Playboi Carti",
-        "secondary": "28 listens",
+        "secondary": "29 listens",
         "id": "699OTQXzgjhIYAHMy9RyPD",
         "pic": "https://i.scdn.co/image/ab67616100005174ba50ca67ffc3097f6ea1710a",
         "genres": [],
         "url": "https://open.spotify.com/artist/699OTQXzgjhIYAHMy9RyPD",
-        "last": "2026-12-16T18:09:31.417Z",
+        "last": "2026-12-18T21:30:33.899Z",
         "tracks": [
           {
             "name": "Magnolia",
@@ -735,12 +735,12 @@
     "artists-6m": [
       {
         "name": "Lucy Bedroque",
-        "secondary": "173 listens",
+        "secondary": "174 listens",
         "id": "2I8H267eH5va9da4vGt38O",
         "pic": "https://i.scdn.co/image/ab676161000051749803c5232720ce1f024ca93f",
         "genres": [],
         "url": "https://open.spotify.com/artist/2I8H267eH5va9da4vGt38O",
-        "last": "2026-12-18T02:23:25.437Z",
+        "last": "2026-12-18T21:20:48.627Z",
         "tracks": [
           {
             "name": "Knot Me",
@@ -1133,12 +1133,12 @@
       },
       {
         "name": "PinkPantheress",
-        "secondary": "61 listens",
+        "secondary": "62 listens",
         "id": "78rUTD7y6Cy67W1RVzYs7t",
         "pic": "https://i.scdn.co/image/ab676161000051746bf10d74063b45938f5d8656",
         "genres": [],
         "url": "https://open.spotify.com/artist/78rUTD7y6Cy67W1RVzYs7t",
-        "last": "2026-12-16T19:29:02.411Z",
+        "last": "2026-12-18T20:41:42.155Z",
         "tracks": [
           {
             "name": "Stateside",
@@ -1157,7 +1157,7 @@
           },
           {
             "name": "The aisle",
-            "plays": 5,
+            "plays": 6,
             "pic": "https://i.scdn.co/image/ab67616d00001e0215a9d5a02103c2d683c07fb4"
           },
           {
