@@ -4,7 +4,7 @@
     "tracks-1m": [
       {
         "name": "iPod Touch",
-        "secondary": "47 plays",
+        "secondary": "46 plays",
         "id": "1xqT27jSG1Y15vOXfsV0gv",
         "artist": "Ninajirachi",
         "album": "I Love My Computer",
@@ -28,7 +28,7 @@
       },
       {
         "name": "Talk",
-        "secondary": "43 plays",
+        "secondary": "42 plays",
         "id": "4tf04WrZTy60CawyvueIdK",
         "artist": "beabadoobee",
         "album": "Beatopia",
@@ -40,7 +40,7 @@
       },
       {
         "name": "What Ever Happened?",
-        "secondary": "43 plays",
+        "secondary": "42 plays",
         "id": "78Gzxi27GuNHTfkn2BylG4",
         "artist": "The Strokes",
         "album": "Room On Fire",
@@ -52,7 +52,7 @@
       },
       {
         "name": "Peso",
-        "secondary": "37 plays",
+        "secondary": "36 plays",
         "id": "3tTpvK7QgjjQCKGnHt5xn3",
         "artist": "A$AP Rocky",
         "album": "LIVE.LOVE.A$AP",
@@ -75,30 +75,6 @@
         "last": "2026-12-16T07:01:24.082Z"
       },
       {
-        "name": "blade bird",
-        "secondary": "11 plays",
-        "id": "1zfPxWc0WSQ2MyVsGTLGtF",
-        "artist": "Oklou",
-        "album": "choke enough",
-        "year": "2025",
-        "ms": 198587,
-        "pic": "https://i.scdn.co/image/ab67616d00001e020b68095c4016bdeabd032e89",
-        "url": "https://open.spotify.com/track/1zfPxWc0WSQ2MyVsGTLGtF",
-        "last": "2026-12-15T06:36:54.353Z"
-      },
-      {
-        "name": "Stateside",
-        "secondary": "10 plays",
-        "id": "5UBfLYnkImP1RKMMy4TGs8",
-        "artist": "PinkPantheress",
-        "album": "Fancy That",
-        "year": "2025",
-        "ms": 168040,
-        "pic": "https://i.scdn.co/image/ab67616d00001e022a6a5bd7ec690d91a384245d",
-        "url": "https://open.spotify.com/track/5UBfLYnkImP1RKMMy4TGs8",
-        "last": "2026-12-16T19:29:02.411Z"
-      },
-      {
         "name": "How to Pretend",
         "secondary": "10 plays",
         "id": "0H0eIjcXruQpntK0LuNa5v",
@@ -111,27 +87,51 @@
         "last": "2026-12-11T01:35:10.353Z"
       },
       {
-        "name": "Ex-Factor",
+        "name": "blade bird",
+        "secondary": "10 plays",
+        "id": "1zfPxWc0WSQ2MyVsGTLGtF",
+        "artist": "Oklou",
+        "album": "choke enough",
+        "year": "2025",
+        "ms": 198587,
+        "pic": "https://i.scdn.co/image/ab67616d00001e020b68095c4016bdeabd032e89",
+        "url": "https://open.spotify.com/track/1zfPxWc0WSQ2MyVsGTLGtF",
+        "last": "2026-12-15T06:36:54.353Z"
+      },
+      {
+        "name": "Stateside",
         "secondary": "9 plays",
-        "id": "2VjXGuPVVxyhMgER3Uz2Fe",
-        "artist": "Ms. Lauryn Hill",
-        "album": "The Miseducation of Lauryn Hill",
-        "year": "1998",
-        "ms": 326533,
-        "pic": "https://i.scdn.co/image/ab67616d00001e02e08b1250db5f75643f1508c9",
-        "url": "https://open.spotify.com/track/2VjXGuPVVxyhMgER3Uz2Fe",
-        "last": "2026-12-15T19:33:02.458Z"
+        "id": "5UBfLYnkImP1RKMMy4TGs8",
+        "artist": "PinkPantheress",
+        "album": "Fancy That",
+        "year": "2025",
+        "ms": 168040,
+        "pic": "https://i.scdn.co/image/ab67616d00001e022a6a5bd7ec690d91a384245d",
+        "url": "https://open.spotify.com/track/5UBfLYnkImP1RKMMy4TGs8",
+        "last": "2026-12-16T19:29:02.411Z"
+      },
+      {
+        "name": "Don't Look Back In Anger - Remastered",
+        "secondary": "9 plays",
+        "id": "12dU3vAh6AFoJkisorfoUl",
+        "artist": "Oasis",
+        "album": "(What's The Story) Morning Glory? (Deluxe Remastered Edition)",
+        "year": "1995",
+        "ms": 289560,
+        "pic": "https://i.scdn.co/image/ab67616d00001e027a4c8c59851c88f6794c3cbf",
+        "url": "https://open.spotify.com/track/12dU3vAh6AFoJkisorfoUl",
+        "last": "2026-12-11T01:25:20.735Z"
       }
     ],
     "artists-1m": [
       {
         "name": "Lucy Bedroque",
-        "secondary": "121 listens",
+        "secondary": "128 listens",
         "id": "2I8H267eH5va9da4vGt38O",
         "pic": "https://i.scdn.co/image/ab676161000051749803c5232720ce1f024ca93f",
         "genres": [],
         "url": "https://open.spotify.com/artist/2I8H267eH5va9da4vGt38O",
-        "last": "2026-12-18T21:20:48.627Z",
+        "last": "2026-12-19T03:17:13.835Z",
         "tracks": [
           {
             "name": "Knot Me",
@@ -145,8 +145,13 @@
           },
           {
             "name": "2010 Justin Bieber",
-            "plays": 8,
+            "plays": 9,
             "pic": "https://i.scdn.co/image/ab67616d00001e0235c2d75dff53d549933ca10b"
+          },
+          {
+            "name": "ERASE YOUR SOCIAL",
+            "plays": 7,
+            "pic": "https://i.scdn.co/image/ab67616d00001e0242f1c3ef70c241fe934bbcca"
           },
           {
             "name": "Mimosa",
@@ -157,11 +162,6 @@
             "name": "Yes, You May",
             "plays": 5,
             "pic": "https://i.scdn.co/image/ab67616d00001e0235c2d75dff53d549933ca10b"
-          },
-          {
-            "name": "ERASE YOUR SOCIAL",
-            "plays": 5,
-            "pic": "https://i.scdn.co/image/ab67616d00001e0242f1c3ef70c241fe934bbcca"
           },
           {
             "name": "I KNOW (MY INFLUENCE)",
@@ -177,7 +177,7 @@
       },
       {
         "name": "Ninajirachi",
-        "secondary": "68 listens",
+        "secondary": "67 listens",
         "id": "3MekbRujJg5VZThubOlrkR",
         "pic": "https://i.scdn.co/image/ab676161000051746363b3a1630b8811a4d3d718",
         "genres": [],
@@ -186,7 +186,7 @@
         "tracks": [
           {
             "name": "iPod Touch",
-            "plays": 47,
+            "plays": 46,
             "pic": "https://i.scdn.co/image/ab67616d00001e023b9b742c5c525af6e6767d87"
           },
           {
@@ -228,16 +228,16 @@
       },
       {
         "name": "The Strokes",
-        "secondary": "64 listens",
+        "secondary": "62 listens",
         "id": "0epOFNiUfyON9EYx7Tpr6V",
         "pic": "https://i.scdn.co/image/ab6761610000517498856eea770468af6dd999d9",
         "genres": [],
         "url": "https://open.spotify.com/artist/0epOFNiUfyON9EYx7Tpr6V",
-        "last": "2026-12-16T07:07:59.907Z",
+        "last": "2026-12-18T23:38:39.971Z",
         "tracks": [
           {
             "name": "What Ever Happened?",
-            "plays": 43,
+            "plays": 42,
             "pic": "https://i.scdn.co/image/ab67616d00001e020f35726025e0f025da4c688f"
           },
           {
@@ -247,7 +247,7 @@
           },
           {
             "name": "The Adults Are Talking",
-            "plays": 6,
+            "plays": 5,
             "pic": "https://i.scdn.co/image/ab67616d00001e02e3f1ba3de4659708c25d0f39"
           },
           {
@@ -279,7 +279,7 @@
       },
       {
         "name": "beabadoobee",
-        "secondary": "56 listens",
+        "secondary": "54 listens",
         "id": "35l9BRT7MXmM8bv2WDQiyB",
         "pic": "https://i.scdn.co/image/ab676161000051748724b689605796e605b6b439",
         "genres": [],
@@ -288,12 +288,12 @@
         "tracks": [
           {
             "name": "Talk",
-            "plays": 43,
+            "plays": 42,
             "pic": "https://i.scdn.co/image/ab67616d00001e02384d10f967c2b914de7e2713"
           },
           {
             "name": "10:36",
-            "plays": 4,
+            "plays": 3,
             "pic": "https://i.scdn.co/image/ab67616d00001e02384d10f967c2b914de7e2713"
           },
           {
@@ -330,7 +330,7 @@
       },
       {
         "name": "A$AP Rocky",
-        "secondary": "50 listens",
+        "secondary": "48 listens",
         "id": "13ubrt8QOOCPljQ2FL1Kca",
         "pic": "https://i.scdn.co/image/ab67616100005174ad160b333f9a240f84aff7d7",
         "genres": [],
@@ -339,7 +339,7 @@
         "tracks": [
           {
             "name": "Peso",
-            "plays": 37,
+            "plays": 36,
             "pic": "https://i.scdn.co/image/ab67616d00001e02c8ced8a4d6b6b61eb592f3dd"
           },
           {
@@ -349,7 +349,7 @@
           },
           {
             "name": "Fashion Killa",
-            "plays": 4,
+            "plays": 3,
             "pic": "https://i.scdn.co/image/ab67616d00001e022ae92030b51fb8135d694af9"
           },
           {
@@ -417,36 +417,36 @@
       },
       {
         "name": "Paramore",
-        "secondary": "38 listens",
+        "secondary": "35 listens",
         "id": "74XFHRwlV6OrjEM0A2NCMF",
         "pic": "https://i.scdn.co/image/ab67616100005174b10c34546a4ca2d7faeb8865",
         "genres": [],
         "url": "https://open.spotify.com/artist/74XFHRwlV6OrjEM0A2NCMF",
-        "last": "2026-12-18T05:21:04.967Z",
+        "last": "2026-12-19T00:16:35.687Z",
         "tracks": [
           {
             "name": "Pressure",
-            "plays": 9,
+            "plays": 8,
             "pic": "https://i.scdn.co/image/ab67616d00001e025cab62839794c2cc3d6a135b"
           },
           {
             "name": "All I Wanted",
-            "plays": 8,
-            "pic": "https://i.scdn.co/image/ab67616d00001e02e01d7d558032457b0e4883f6"
-          },
-          {
-            "name": "The Only Exception",
             "plays": 7,
             "pic": "https://i.scdn.co/image/ab67616d00001e02e01d7d558032457b0e4883f6"
           },
           {
             "name": "Decode",
-            "plays": 7,
+            "plays": 6,
             "pic": "https://i.scdn.co/image/ab67616d00001e02b236d0eae2659e7e7adb8b56"
           },
           {
+            "name": "The Only Exception",
+            "plays": 6,
+            "pic": "https://i.scdn.co/image/ab67616d00001e02e01d7d558032457b0e4883f6"
+          },
+          {
             "name": "That's What You Get",
-            "plays": 1,
+            "plays": 2,
             "pic": "https://i.scdn.co/image/ab67616d00001e02bee754528c08d5ff6799a1eb"
           },
           {
@@ -467,8 +467,59 @@
         ]
       },
       {
+        "name": "Playboi Carti",
+        "secondary": "30 listens",
+        "id": "699OTQXzgjhIYAHMy9RyPD",
+        "pic": "https://i.scdn.co/image/ab67616100005174ba50ca67ffc3097f6ea1710a",
+        "genres": [],
+        "url": "https://open.spotify.com/artist/699OTQXzgjhIYAHMy9RyPD",
+        "last": "2026-12-19T03:15:22.632Z",
+        "tracks": [
+          {
+            "name": "Magnolia",
+            "plays": 5,
+            "pic": "https://i.scdn.co/image/ab67616d00001e02e31a279d267f3b3d8912e6f1"
+          },
+          {
+            "name": "AHH YEA",
+            "plays": 4,
+            "pic": "https://i.scdn.co/image/ab67616d00001e026c5ca989e992f812b88c964d"
+          },
+          {
+            "name": "New N3on",
+            "plays": 4,
+            "pic": "https://i.scdn.co/image/ab67616d00001e0298ea0e689c91f8fea726d9bb"
+          },
+          {
+            "name": "Shoota (feat. Lil Uzi Vert)",
+            "plays": 4,
+            "pic": "https://i.scdn.co/image/ab67616d00001e02a1e867d40e7bb29ced5c0194"
+          },
+          {
+            "name": "wokeuplikethis*",
+            "plays": 3,
+            "pic": "https://i.scdn.co/image/ab67616d00001e02e31a279d267f3b3d8912e6f1"
+          },
+          {
+            "name": "ILoveUIHateU",
+            "plays": 3,
+            "pic": "https://i.scdn.co/image/ab67616d00001e0298ea0e689c91f8fea726d9bb"
+          },
+          {
+            "name": "Over",
+            "plays": 2,
+            "pic": "https://i.scdn.co/image/ab67616d00001e0298ea0e689c91f8fea726d9bb"
+          },
+          {
+            "name": "HBA",
+            "plays": 1,
+            "pic": "https://i.scdn.co/image/ab67616d00001e026b219c8d8462bfe254a20469"
+          }
+        ]
+      },
+      {
         "name": "The Cranberries",
-        "secondary": "29 listens",
+        "secondary": "26 listens",
         "id": "7t0rwkOPGlDPEhaOcVtOt9",
         "pic": "https://i.scdn.co/image/ab676161000051749d7ed10720669900a0649c98",
         "genres": [],
@@ -477,17 +528,17 @@
         "tracks": [
           {
             "name": "Linger - Remastered 2026",
-            "plays": 8,
+            "plays": 7,
             "pic": "https://i.scdn.co/image/ab67616d00001e02753dbf92830094154a21b193"
           },
           {
             "name": "Sunday - Remastered 2026",
-            "plays": 8,
+            "plays": 7,
             "pic": "https://i.scdn.co/image/ab67616d00001e02753dbf92830094154a21b193"
           },
           {
             "name": "Zombie - 2025 Remastered",
-            "plays": 7,
+            "plays": 6,
             "pic": "https://i.scdn.co/image/ab67616d00001e0220a28883cdd0fc7d5f85a9a9"
           },
           {
@@ -504,57 +555,6 @@
             "name": "When You're Gone",
             "plays": 1,
             "pic": "https://i.scdn.co/image/ab67616d00001e021eab8368d90f9c87692e6474"
-          }
-        ]
-      },
-      {
-        "name": "Playboi Carti",
-        "secondary": "29 listens",
-        "id": "699OTQXzgjhIYAHMy9RyPD",
-        "pic": "https://i.scdn.co/image/ab67616100005174ba50ca67ffc3097f6ea1710a",
-        "genres": [],
-        "url": "https://open.spotify.com/artist/699OTQXzgjhIYAHMy9RyPD",
-        "last": "2026-12-18T21:30:33.899Z",
-        "tracks": [
-          {
-            "name": "Magnolia",
-            "plays": 5,
-            "pic": "https://i.scdn.co/image/ab67616d00001e02e31a279d267f3b3d8912e6f1"
-          },
-          {
-            "name": "wokeuplikethis*",
-            "plays": 4,
-            "pic": "https://i.scdn.co/image/ab67616d00001e02e31a279d267f3b3d8912e6f1"
-          },
-          {
-            "name": "AHH YEA",
-            "plays": 4,
-            "pic": "https://i.scdn.co/image/ab67616d00001e026c5ca989e992f812b88c964d"
-          },
-          {
-            "name": "New N3on",
-            "plays": 4,
-            "pic": "https://i.scdn.co/image/ab67616d00001e0298ea0e689c91f8fea726d9bb"
-          },
-          {
-            "name": "ILoveUIHateU",
-            "plays": 3,
-            "pic": "https://i.scdn.co/image/ab67616d00001e0298ea0e689c91f8fea726d9bb"
-          },
-          {
-            "name": "Over",
-            "plays": 2,
-            "pic": "https://i.scdn.co/image/ab67616d00001e0298ea0e689c91f8fea726d9bb"
-          },
-          {
-            "name": "Shoota (feat. Lil Uzi Vert)",
-            "plays": 2,
-            "pic": "https://i.scdn.co/image/ab67616d00001e02a1e867d40e7bb29ced5c0194"
-          },
-          {
-            "name": "HBA",
-            "plays": 1,
-            "pic": "https://i.scdn.co/image/ab67616d00001e026b219c8d8462bfe254a20469"
           }
         ]
       },
@@ -735,12 +735,12 @@
     "artists-6m": [
       {
         "name": "Lucy Bedroque",
-        "secondary": "174 listens",
+        "secondary": "181 listens",
         "id": "2I8H267eH5va9da4vGt38O",
         "pic": "https://i.scdn.co/image/ab676161000051749803c5232720ce1f024ca93f",
         "genres": [],
         "url": "https://open.spotify.com/artist/2I8H267eH5va9da4vGt38O",
-        "last": "2026-12-18T21:20:48.627Z",
+        "last": "2026-12-19T03:17:13.835Z",
         "tracks": [
           {
             "name": "Knot Me",
@@ -753,24 +753,24 @@
             "pic": "https://i.scdn.co/image/ab67616d00001e02367048530b1e018c30162d35"
           },
           {
+            "name": "ERASE YOUR SOCIAL",
+            "plays": 11,
+            "pic": "https://i.scdn.co/image/ab67616d00001e0242f1c3ef70c241fe934bbcca"
+          },
+          {
             "name": "SORORITY",
             "plays": 10,
             "pic": "https://i.scdn.co/image/ab67616d00001e02928b9418e20589b7e47efa9f"
           },
           {
+            "name": "2010 Justin Bieber",
+            "plays": 10,
+            "pic": "https://i.scdn.co/image/ab67616d00001e0235c2d75dff53d549933ca10b"
+          },
+          {
             "name": "I KNOW (MY INFLUENCE)",
             "plays": 9,
             "pic": "https://i.scdn.co/image/ab67616d00001e02ee2648cc133c8719bd03de6a"
-          },
-          {
-            "name": "ERASE YOUR SOCIAL",
-            "plays": 9,
-            "pic": "https://i.scdn.co/image/ab67616d00001e0242f1c3ef70c241fe934bbcca"
-          },
-          {
-            "name": "2010 Justin Bieber",
-            "plays": 9,
-            "pic": "https://i.scdn.co/image/ab67616d00001e0235c2d75dff53d549933ca10b"
           },
           {
             "name": "Mimosa",
@@ -888,12 +888,12 @@
       },
       {
         "name": "The Strokes",
-        "secondary": "84 listens",
+        "secondary": "85 listens",
         "id": "0epOFNiUfyON9EYx7Tpr6V",
         "pic": "https://i.scdn.co/image/ab6761610000517498856eea770468af6dd999d9",
         "genres": [],
         "url": "https://open.spotify.com/artist/0epOFNiUfyON9EYx7Tpr6V",
-        "last": "2026-12-16T07:07:59.907Z",
+        "last": "2026-12-18T23:38:39.971Z",
         "tracks": [
           {
             "name": "What Ever Happened?",
@@ -902,7 +902,7 @@
           },
           {
             "name": "Reptilia",
-            "plays": 11,
+            "plays": 12,
             "pic": "https://i.scdn.co/image/ab67616d00001e020f35726025e0f025da4c688f"
           },
           {
@@ -1184,12 +1184,12 @@
       },
       {
         "name": "Paramore",
-        "secondary": "61 listens",
+        "secondary": "62 listens",
         "id": "74XFHRwlV6OrjEM0A2NCMF",
         "pic": "https://i.scdn.co/image/ab67616100005174b10c34546a4ca2d7faeb8865",
         "genres": [],
         "url": "https://open.spotify.com/artist/74XFHRwlV6OrjEM0A2NCMF",
-        "last": "2026-12-18T05:21:04.967Z",
+        "last": "2026-12-19T00:16:35.687Z",
         "tracks": [
           {
             "name": "The Only Exception",
@@ -1213,8 +1213,8 @@
           },
           {
             "name": "That's What You Get",
-            "plays": 2,
-            "pic": "https://i.scdn.co/image/ab67616d00001e0269966efa45b125ed6711b43c"
+            "plays": 3,
+            "pic": "https://i.scdn.co/image/ab67616d00001e02bee754528c08d5ff6799a1eb"
           },
           {
             "name": "For a Pessimist, I'm Pretty Optimistic",
