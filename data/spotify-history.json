@@ -23078,6 +23078,50 @@
       "artists": [
         "Parannoul"
       ]
+    },
+    {
+      "played_at": "2026-12-19T07:36:56.614Z",
+      "track_id": "0zXnqruuTKhV7dTmbaO52L",
+      "track_name": "Sunset",
+      "artist_ids": [
+        "5tQMB0cuNXdCtzovGt55uD"
+      ],
+      "artists": [
+        "LUCKI"
+      ]
+    },
+    {
+      "played_at": "2026-12-19T07:55:39.130Z",
+      "track_id": "6HvwmWTC5TOOxDyIKaxuzO",
+      "track_name": "Congrats",
+      "artist_ids": [
+        "0uj6QiPsPfK8ywLC7uwBE1"
+      ],
+      "artists": [
+        "OsamaSon"
+      ]
+    },
+    {
+      "played_at": "2026-12-19T08:00:04.306Z",
+      "track_id": "5QLHGv0DfpeXLNFo7SFEy1",
+      "track_name": "1979 - Remastered 2012",
+      "artist_ids": [
+        "40Yq4vzPs9VNUrIBG5Jr2i"
+      ],
+      "artists": [
+        "The Smashing Pumpkins"
+      ]
+    },
+    {
+      "played_at": "2026-12-19T08:00:33.691Z",
+      "track_id": "730Sd7tP4eRKvPhQceOPYn",
+      "track_name": "JETLGGD",
+      "artist_ids": [
+        "1HPW4jeRjXBFRoUnSvBzoD"
+      ],
+      "artists": [
+        "Destroy Lonely"
+      ]
     }
   ]
 }
