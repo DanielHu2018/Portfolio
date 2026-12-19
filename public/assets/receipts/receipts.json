@@ -75,18 +75,6 @@
         "last": "2026-12-16T07:01:24.082Z"
       },
       {
-        "name": "How to Pretend",
-        "secondary": "10 plays",
-        "id": "0H0eIjcXruQpntK0LuNa5v",
-        "artist": "Lucy Bedroque",
-        "album": "Fête de la Vanille",
-        "year": "2024",
-        "ms": 224086,
-        "pic": "https://i.scdn.co/image/ab67616d00001e02367048530b1e018c30162d35",
-        "url": "https://open.spotify.com/track/0H0eIjcXruQpntK0LuNa5v",
-        "last": "2026-12-11T01:35:10.353Z"
-      },
-      {
         "name": "blade bird",
         "secondary": "10 plays",
         "id": "1zfPxWc0WSQ2MyVsGTLGtF",
@@ -99,34 +87,46 @@
         "last": "2026-12-15T06:36:54.353Z"
       },
       {
-        "name": "Stateside",
+        "name": "Delete",
         "secondary": "9 plays",
-        "id": "5UBfLYnkImP1RKMMy4TGs8",
-        "artist": "PinkPantheress",
-        "album": "Fancy That",
+        "id": "0CVbCtcdXAIw00YBXXbneu",
+        "artist": "Ninajirachi",
+        "album": "I Love My Computer",
         "year": "2025",
-        "ms": 168040,
-        "pic": "https://i.scdn.co/image/ab67616d00001e022a6a5bd7ec690d91a384245d",
-        "url": "https://open.spotify.com/track/5UBfLYnkImP1RKMMy4TGs8",
-        "last": "2026-12-16T19:29:02.411Z"
+        "ms": 231365,
+        "pic": "https://i.scdn.co/image/ab67616d00001e023b9b742c5c525af6e6767d87",
+        "url": "https://open.spotify.com/track/0CVbCtcdXAIw00YBXXbneu",
+        "last": "2026-12-16T06:21:02.206Z"
       },
       {
-        "name": "Don't Look Back In Anger - Remastered",
+        "name": "2010 Justin Bieber",
         "secondary": "9 plays",
-        "id": "12dU3vAh6AFoJkisorfoUl",
-        "artist": "Oasis",
-        "album": "(What's The Story) Morning Glory? (Deluxe Remastered Edition)",
-        "year": "1995",
-        "ms": 289560,
-        "pic": "https://i.scdn.co/image/ab67616d00001e027a4c8c59851c88f6794c3cbf",
-        "url": "https://open.spotify.com/track/12dU3vAh6AFoJkisorfoUl",
-        "last": "2026-12-11T01:25:20.735Z"
+        "id": "5WIGbrfNMvFeCQOx5XykBO",
+        "artist": "Lucy Bedroque",
+        "album": "Unmusique",
+        "year": "2025",
+        "ms": 112139,
+        "pic": "https://i.scdn.co/image/ab67616d00001e0235c2d75dff53d549933ca10b",
+        "url": "https://open.spotify.com/track/5WIGbrfNMvFeCQOx5XykBO",
+        "last": "2026-12-19T03:17:13.835Z"
+      },
+      {
+        "name": "Ex-Factor",
+        "secondary": "8 plays",
+        "id": "2VjXGuPVVxyhMgER3Uz2Fe",
+        "artist": "Ms. Lauryn Hill",
+        "album": "The Miseducation of Lauryn Hill",
+        "year": "1998",
+        "ms": 326533,
+        "pic": "https://i.scdn.co/image/ab67616d00001e02e08b1250db5f75643f1508c9",
+        "url": "https://open.spotify.com/track/2VjXGuPVVxyhMgER3Uz2Fe",
+        "last": "2026-12-15T19:33:02.458Z"
       }
     ],
     "artists-1m": [
       {
         "name": "Lucy Bedroque",
-        "secondary": "128 listens",
+        "secondary": "126 listens",
         "id": "2I8H267eH5va9da4vGt38O",
         "pic": "https://i.scdn.co/image/ab676161000051749803c5232720ce1f024ca93f",
         "genres": [],
@@ -139,14 +139,14 @@
             "pic": "https://i.scdn.co/image/ab67616d00001e02da81537bdc7de47cb60b48fd"
           },
           {
-            "name": "How to Pretend",
-            "plays": 10,
-            "pic": "https://i.scdn.co/image/ab67616d00001e02367048530b1e018c30162d35"
-          },
-          {
             "name": "2010 Justin Bieber",
             "plays": 9,
             "pic": "https://i.scdn.co/image/ab67616d00001e0235c2d75dff53d549933ca10b"
+          },
+          {
+            "name": "How to Pretend",
+            "plays": 8,
+            "pic": "https://i.scdn.co/image/ab67616d00001e02367048530b1e018c30162d35"
           },
           {
             "name": "ERASE YOUR SOCIAL",
@@ -417,7 +417,7 @@
       },
       {
         "name": "Paramore",
-        "secondary": "35 listens",
+        "secondary": "34 listens",
         "id": "74XFHRwlV6OrjEM0A2NCMF",
         "pic": "https://i.scdn.co/image/ab67616100005174b10c34546a4ca2d7faeb8865",
         "genres": [],
@@ -425,14 +425,14 @@
         "last": "2026-12-19T00:16:35.687Z",
         "tracks": [
           {
-            "name": "Pressure",
-            "plays": 8,
-            "pic": "https://i.scdn.co/image/ab67616d00001e025cab62839794c2cc3d6a135b"
-          },
-          {
             "name": "All I Wanted",
             "plays": 7,
             "pic": "https://i.scdn.co/image/ab67616d00001e02e01d7d558032457b0e4883f6"
+          },
+          {
+            "name": "Pressure",
+            "plays": 7,
+            "pic": "https://i.scdn.co/image/ab67616d00001e025cab62839794c2cc3d6a135b"
           },
           {
             "name": "Decode",
