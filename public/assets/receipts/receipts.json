@@ -27,18 +27,6 @@
         "last": "2026-12-15T06:54:50.225Z"
       },
       {
-        "name": "Talk",
-        "secondary": "42 plays",
-        "id": "4tf04WrZTy60CawyvueIdK",
-        "artist": "beabadoobee",
-        "album": "Beatopia",
-        "year": "2022",
-        "ms": 158293,
-        "pic": "https://i.scdn.co/image/ab67616d00001e02384d10f967c2b914de7e2713",
-        "url": "https://open.spotify.com/track/4tf04WrZTy60CawyvueIdK",
-        "last": "2026-12-15T06:29:30.222Z"
-      },
-      {
         "name": "What Ever Happened?",
         "secondary": "42 plays",
         "id": "78Gzxi27GuNHTfkn2BylG4",
@@ -49,6 +37,18 @@
         "pic": "https://i.scdn.co/image/ab67616d00001e020f35726025e0f025da4c688f",
         "url": "https://open.spotify.com/track/78Gzxi27GuNHTfkn2BylG4",
         "last": "2026-12-12T06:21:22.738Z"
+      },
+      {
+        "name": "Talk",
+        "secondary": "41 plays",
+        "id": "4tf04WrZTy60CawyvueIdK",
+        "artist": "beabadoobee",
+        "album": "Beatopia",
+        "year": "2022",
+        "ms": 158293,
+        "pic": "https://i.scdn.co/image/ab67616d00001e02384d10f967c2b914de7e2713",
+        "url": "https://open.spotify.com/track/4tf04WrZTy60CawyvueIdK",
+        "last": "2026-12-15T06:29:30.222Z"
       },
       {
         "name": "Peso",
@@ -228,7 +228,7 @@
       },
       {
         "name": "The Strokes",
-        "secondary": "62 listens",
+        "secondary": "61 listens",
         "id": "0epOFNiUfyON9EYx7Tpr6V",
         "pic": "https://i.scdn.co/image/ab6761610000517498856eea770468af6dd999d9",
         "genres": [],
@@ -241,14 +241,14 @@
             "pic": "https://i.scdn.co/image/ab67616d00001e020f35726025e0f025da4c688f"
           },
           {
-            "name": "Reptilia",
-            "plays": 6,
-            "pic": "https://i.scdn.co/image/ab67616d00001e020f35726025e0f025da4c688f"
-          },
-          {
             "name": "The Adults Are Talking",
             "plays": 5,
             "pic": "https://i.scdn.co/image/ab67616d00001e02e3f1ba3de4659708c25d0f39"
+          },
+          {
+            "name": "Reptilia",
+            "plays": 5,
+            "pic": "https://i.scdn.co/image/ab67616d00001e020f35726025e0f025da4c688f"
           },
           {
             "name": "Barely Legal",
@@ -279,7 +279,7 @@
       },
       {
         "name": "beabadoobee",
-        "secondary": "54 listens",
+        "secondary": "53 listens",
         "id": "35l9BRT7MXmM8bv2WDQiyB",
         "pic": "https://i.scdn.co/image/ab676161000051748724b689605796e605b6b439",
         "genres": [],
@@ -288,7 +288,7 @@
         "tracks": [
           {
             "name": "Talk",
-            "plays": 42,
+            "plays": 41,
             "pic": "https://i.scdn.co/image/ab67616d00001e02384d10f967c2b914de7e2713"
           },
           {
@@ -330,7 +330,7 @@
       },
       {
         "name": "A$AP Rocky",
-        "secondary": "48 listens",
+        "secondary": "46 listens",
         "id": "13ubrt8QOOCPljQ2FL1Kca",
         "pic": "https://i.scdn.co/image/ab67616100005174ad160b333f9a240f84aff7d7",
         "genres": [],
@@ -344,7 +344,7 @@
           },
           {
             "name": "LVL",
-            "plays": 7,
+            "plays": 5,
             "pic": "https://i.scdn.co/image/ab67616d00001e022ae92030b51fb8135d694af9"
           },
           {
@@ -417,18 +417,13 @@
       },
       {
         "name": "Paramore",
-        "secondary": "34 listens",
+        "secondary": "33 listens",
         "id": "74XFHRwlV6OrjEM0A2NCMF",
         "pic": "https://i.scdn.co/image/ab67616100005174b10c34546a4ca2d7faeb8865",
         "genres": [],
         "url": "https://open.spotify.com/artist/74XFHRwlV6OrjEM0A2NCMF",
         "last": "2026-12-19T00:16:35.687Z",
         "tracks": [
-          {
-            "name": "All I Wanted",
-            "plays": 7,
-            "pic": "https://i.scdn.co/image/ab67616d00001e02e01d7d558032457b0e4883f6"
-          },
           {
             "name": "Pressure",
             "plays": 7,
@@ -438,6 +433,11 @@
             "name": "Decode",
             "plays": 6,
             "pic": "https://i.scdn.co/image/ab67616d00001e02b236d0eae2659e7e7adb8b56"
+          },
+          {
+            "name": "All I Wanted",
+            "plays": 6,
+            "pic": "https://i.scdn.co/image/ab67616d00001e02e01d7d558032457b0e4883f6"
           },
           {
             "name": "The Only Exception",
