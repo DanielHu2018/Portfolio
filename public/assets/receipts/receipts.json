@@ -16,7 +16,7 @@
       },
       {
         "name": "Knot Me",
-        "secondary": "46 plays",
+        "secondary": "47 plays",
         "id": "6qyRaRvjQIIYBBRMHSPiz7",
         "artist": "Lucy Bedroque",
         "album": "Fête de la Vanille",
@@ -24,7 +24,7 @@
         "ms": 244735,
         "pic": "https://i.scdn.co/image/ab67616d00001e02da81537bdc7de47cb60b48fd",
         "url": "https://open.spotify.com/track/6qyRaRvjQIIYBBRMHSPiz7",
-        "last": "2026-12-20T04:35:34.318Z"
+        "last": "2026-12-20T16:11:01.001Z"
       },
       {
         "name": "What Ever Happened?",
@@ -87,6 +87,18 @@
         "last": "2026-12-20T04:31:30.610Z"
       },
       {
+        "name": "Don't Look Back In Anger - Remastered",
+        "secondary": "10 plays",
+        "id": "12dU3vAh6AFoJkisorfoUl",
+        "artist": "Oasis",
+        "album": "(What's The Story) Morning Glory? (Deluxe Remastered Edition)",
+        "year": "1995",
+        "ms": 289560,
+        "pic": "https://i.scdn.co/image/ab67616d00001e027a4c8c59851c88f6794c3cbf",
+        "url": "https://open.spotify.com/track/12dU3vAh6AFoJkisorfoUl",
+        "last": "2026-12-20T16:02:53.538Z"
+      },
+      {
         "name": "How to Pretend",
         "secondary": "10 plays",
         "id": "0H0eIjcXruQpntK0LuNa5v",
@@ -97,18 +109,6 @@
         "pic": "https://i.scdn.co/image/ab67616d00001e02367048530b1e018c30162d35",
         "url": "https://open.spotify.com/track/0H0eIjcXruQpntK0LuNa5v",
         "last": "2026-12-20T04:13:53.218Z"
-      },
-      {
-        "name": "Don't Look Back In Anger - Remastered",
-        "secondary": "9 plays",
-        "id": "12dU3vAh6AFoJkisorfoUl",
-        "artist": "Oasis",
-        "album": "(What's The Story) Morning Glory? (Deluxe Remastered Edition)",
-        "year": "1995",
-        "ms": 289560,
-        "pic": "https://i.scdn.co/image/ab67616d00001e027a4c8c59851c88f6794c3cbf",
-        "url": "https://open.spotify.com/track/12dU3vAh6AFoJkisorfoUl",
-        "last": "2026-12-20T01:50:41.117Z"
       },
       {
         "name": "Everlong",
@@ -126,16 +126,16 @@
     "artists-1m": [
       {
         "name": "Lucy Bedroque",
-        "secondary": "129 listens",
+        "secondary": "130 listens",
         "id": "2I8H267eH5va9da4vGt38O",
         "pic": "https://i.scdn.co/image/ab676161000051749803c5232720ce1f024ca93f",
         "genres": [],
         "url": "https://open.spotify.com/artist/2I8H267eH5va9da4vGt38O",
-        "last": "2026-12-20T04:35:34.318Z",
+        "last": "2026-12-20T16:11:01.001Z",
         "tracks": [
           {
             "name": "Knot Me",
-            "plays": 46,
+            "plays": 47,
             "pic": "https://i.scdn.co/image/ab67616d00001e02da81537bdc7de47cb60b48fd"
           },
           {
@@ -228,12 +228,12 @@
       },
       {
         "name": "The Strokes",
-        "secondary": "64 listens",
+        "secondary": "65 listens",
         "id": "0epOFNiUfyON9EYx7Tpr6V",
         "pic": "https://i.scdn.co/image/ab6761610000517498856eea770468af6dd999d9",
         "genres": [],
         "url": "https://open.spotify.com/artist/0epOFNiUfyON9EYx7Tpr6V",
-        "last": "2026-12-20T03:52:10.519Z",
+        "last": "2026-12-20T14:25:22.165Z",
         "tracks": [
           {
             "name": "What Ever Happened?",
@@ -242,7 +242,7 @@
           },
           {
             "name": "The Adults Are Talking",
-            "plays": 6,
+            "plays": 7,
             "pic": "https://i.scdn.co/image/ab67616d00001e02e3f1ba3de4659708c25d0f39"
           },
           {
@@ -330,7 +330,7 @@
       },
       {
         "name": "A$AP Rocky",
-        "secondary": "51 listens",
+        "secondary": "50 listens",
         "id": "13ubrt8QOOCPljQ2FL1Kca",
         "pic": "https://i.scdn.co/image/ab67616100005174ad160b333f9a240f84aff7d7",
         "genres": [],
@@ -349,7 +349,7 @@
           },
           {
             "name": "Fashion Killa",
-            "plays": 4,
+            "plays": 3,
             "pic": "https://i.scdn.co/image/ab67616d00001e022ae92030b51fb8135d694af9"
           },
           {
@@ -468,7 +468,7 @@
       },
       {
         "name": "Playboi Carti",
-        "secondary": "31 listens",
+        "secondary": "30 listens",
         "id": "699OTQXzgjhIYAHMy9RyPD",
         "pic": "https://i.scdn.co/image/ab67616100005174ba50ca67ffc3097f6ea1710a",
         "genres": [],
@@ -479,11 +479,6 @@
             "name": "Magnolia",
             "plays": 5,
             "pic": "https://i.scdn.co/image/ab67616d00001e02e31a279d267f3b3d8912e6f1"
-          },
-          {
-            "name": "AHH YEA",
-            "plays": 4,
-            "pic": "https://i.scdn.co/image/ab67616d00001e026c5ca989e992f812b88c964d"
           },
           {
             "name": "wokeuplikethis*",
@@ -504,6 +499,11 @@
             "name": "ILoveUIHateU",
             "plays": 3,
             "pic": "https://i.scdn.co/image/ab67616d00001e0298ea0e689c91f8fea726d9bb"
+          },
+          {
+            "name": "AHH YEA",
+            "plays": 3,
+            "pic": "https://i.scdn.co/image/ab67616d00001e026c5ca989e992f812b88c964d"
           },
           {
             "name": "Over",
@@ -625,7 +625,7 @@
       },
       {
         "name": "Knot Me",
-        "secondary": "53 plays",
+        "secondary": "54 plays",
         "id": "6qyRaRvjQIIYBBRMHSPiz7",
         "artist": "Lucy Bedroque",
         "album": "Fête de la Vanille",
@@ -633,7 +633,7 @@
         "ms": 244735,
         "pic": "https://i.scdn.co/image/ab67616d00001e02da81537bdc7de47cb60b48fd",
         "url": "https://open.spotify.com/track/6qyRaRvjQIIYBBRMHSPiz7",
-        "last": "2026-12-20T04:35:34.318Z"
+        "last": "2026-12-20T16:11:01.001Z"
       },
       {
         "name": "Talk",
@@ -735,16 +735,16 @@
     "artists-6m": [
       {
         "name": "Lucy Bedroque",
-        "secondary": "184 listens",
+        "secondary": "185 listens",
         "id": "2I8H267eH5va9da4vGt38O",
         "pic": "https://i.scdn.co/image/ab676161000051749803c5232720ce1f024ca93f",
         "genres": [],
         "url": "https://open.spotify.com/artist/2I8H267eH5va9da4vGt38O",
-        "last": "2026-12-20T04:35:34.318Z",
+        "last": "2026-12-20T16:11:01.001Z",
         "tracks": [
           {
             "name": "Knot Me",
-            "plays": 53,
+            "plays": 54,
             "pic": "https://i.scdn.co/image/ab67616d00001e02da81537bdc7de47cb60b48fd"
           },
           {
@@ -888,12 +888,12 @@
       },
       {
         "name": "The Strokes",
-        "secondary": "88 listens",
+        "secondary": "89 listens",
         "id": "0epOFNiUfyON9EYx7Tpr6V",
         "pic": "https://i.scdn.co/image/ab6761610000517498856eea770468af6dd999d9",
         "genres": [],
         "url": "https://open.spotify.com/artist/0epOFNiUfyON9EYx7Tpr6V",
-        "last": "2026-12-20T03:52:10.519Z",
+        "last": "2026-12-20T14:25:22.165Z",
         "tracks": [
           {
             "name": "What Ever Happened?",
@@ -907,7 +907,7 @@
           },
           {
             "name": "The Adults Are Talking",
-            "plays": 9,
+            "plays": 10,
             "pic": "https://i.scdn.co/image/ab67616d00001e02e3f1ba3de4659708c25d0f39"
           },
           {
