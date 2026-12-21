@@ -24165,6 +24165,28 @@
       "artists": [
         "Mazzy Star"
       ]
+    },
+    {
+      "played_at": "2026-12-20T23:59:07.784Z",
+      "track_id": "3BUc2A0MJ53FHwiy3eohBt",
+      "track_name": "Nobody New",
+      "artist_ids": [
+        "2sSGPbdZJkaSE2AbcGOACx"
+      ],
+      "artists": [
+        "The Marías"
+      ]
+    },
+    {
+      "played_at": "2026-12-21T05:26:50.415Z",
+      "track_id": "1jlG3KJ3gdYmhfuySFfpO1",
+      "track_name": "I'm with You",
+      "artist_ids": [
+        "0p4nmQO2msCgU4IF37Wi3j"
+      ],
+      "artists": [
+        "Avril Lavigne"
+      ]
     }
   ]
 }
