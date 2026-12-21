@@ -3,18 +3,6 @@
   "views": {
     "tracks-1m": [
       {
-        "name": "Knot Me",
-        "secondary": "47 plays",
-        "id": "6qyRaRvjQIIYBBRMHSPiz7",
-        "artist": "Lucy Bedroque",
-        "album": "Fête de la Vanille",
-        "year": "2024",
-        "ms": 244735,
-        "pic": "https://i.scdn.co/image/ab67616d00001e02da81537bdc7de47cb60b48fd",
-        "url": "https://open.spotify.com/track/6qyRaRvjQIIYBBRMHSPiz7",
-        "last": "2026-12-20T16:11:01.001Z"
-      },
-      {
         "name": "iPod Touch",
         "secondary": "47 plays",
         "id": "1xqT27jSG1Y15vOXfsV0gv",
@@ -25,6 +13,18 @@
         "pic": "https://i.scdn.co/image/ab67616d00001e023b9b742c5c525af6e6767d87",
         "url": "https://open.spotify.com/track/1xqT27jSG1Y15vOXfsV0gv",
         "last": "2026-12-20T02:48:12.271Z"
+      },
+      {
+        "name": "Knot Me",
+        "secondary": "46 plays",
+        "id": "6qyRaRvjQIIYBBRMHSPiz7",
+        "artist": "Lucy Bedroque",
+        "album": "Fête de la Vanille",
+        "year": "2024",
+        "ms": 244735,
+        "pic": "https://i.scdn.co/image/ab67616d00001e02da81537bdc7de47cb60b48fd",
+        "url": "https://open.spotify.com/track/6qyRaRvjQIIYBBRMHSPiz7",
+        "last": "2026-12-20T16:11:01.001Z"
       },
       {
         "name": "Talk",
@@ -88,7 +88,7 @@
       },
       {
         "name": "How to Pretend",
-        "secondary": "10 plays",
+        "secondary": "9 plays",
         "id": "0H0eIjcXruQpntK0LuNa5v",
         "artist": "Lucy Bedroque",
         "album": "Fête de la Vanille",
@@ -126,7 +126,7 @@
     "artists-1m": [
       {
         "name": "Lucy Bedroque",
-        "secondary": "130 listens",
+        "secondary": "128 listens",
         "id": "2I8H267eH5va9da4vGt38O",
         "pic": "https://i.scdn.co/image/ab676161000051749803c5232720ce1f024ca93f",
         "genres": [],
@@ -135,12 +135,12 @@
         "tracks": [
           {
             "name": "Knot Me",
-            "plays": 47,
+            "plays": 46,
             "pic": "https://i.scdn.co/image/ab67616d00001e02da81537bdc7de47cb60b48fd"
           },
           {
             "name": "How to Pretend",
-            "plays": 10,
+            "plays": 9,
             "pic": "https://i.scdn.co/image/ab67616d00001e02367048530b1e018c30162d35"
           },
           {
