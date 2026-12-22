@@ -87,6 +87,18 @@
         "last": "2026-12-20T04:31:30.610Z"
       },
       {
+        "name": "Pressure",
+        "secondary": "9 plays",
+        "id": "7mG2RbhyzGsjpQOz568d39",
+        "artist": "Paramore",
+        "album": "All We Know Is Falling",
+        "year": "2005",
+        "ms": 185733,
+        "pic": "https://i.scdn.co/image/ab67616d00001e025cab62839794c2cc3d6a135b",
+        "url": "https://open.spotify.com/track/7mG2RbhyzGsjpQOz568d39",
+        "last": "2026-12-21T21:24:27.928Z"
+      },
+      {
         "name": "How to Pretend",
         "secondary": "9 plays",
         "id": "0H0eIjcXruQpntK0LuNa5v",
@@ -109,18 +121,6 @@
         "pic": "https://i.scdn.co/image/ab67616d00001e027a4c8c59851c88f6794c3cbf",
         "url": "https://open.spotify.com/track/12dU3vAh6AFoJkisorfoUl",
         "last": "2026-12-20T16:02:53.538Z"
-      },
-      {
-        "name": "Delete",
-        "secondary": "9 plays",
-        "id": "0CVbCtcdXAIw00YBXXbneu",
-        "artist": "Ninajirachi",
-        "album": "I Love My Computer",
-        "year": "2025",
-        "ms": 231365,
-        "pic": "https://i.scdn.co/image/ab67616d00001e023b9b742c5c525af6e6767d87",
-        "url": "https://open.spotify.com/track/0CVbCtcdXAIw00YBXXbneu",
-        "last": "2026-12-16T06:21:02.206Z"
       }
     ],
     "artists-1m": [
@@ -330,12 +330,12 @@
       },
       {
         "name": "A$AP Rocky",
-        "secondary": "49 listens",
+        "secondary": "50 listens",
         "id": "13ubrt8QOOCPljQ2FL1Kca",
         "pic": "https://i.scdn.co/image/ab67616100005174ad160b333f9a240f84aff7d7",
         "genres": [],
         "url": "https://open.spotify.com/artist/13ubrt8QOOCPljQ2FL1Kca",
-        "last": "2026-12-20T04:57:21.612Z",
+        "last": "2026-12-21T22:00:13.098Z",
         "tracks": [
           {
             "name": "Peso",
@@ -361,6 +361,11 @@
             "name": "Sandman",
             "plays": 1,
             "pic": "https://i.scdn.co/image/ab67616d00001e02c8ced8a4d6b6b61eb592f3dd"
+          },
+          {
+            "name": "Hun43rd",
+            "plays": 1,
+            "pic": "https://i.scdn.co/image/ab67616d00001e02bfcb8d00cee4f8257a6b7fe1"
           }
         ]
       },
@@ -417,16 +422,16 @@
       },
       {
         "name": "Paramore",
-        "secondary": "35 listens",
+        "secondary": "37 listens",
         "id": "74XFHRwlV6OrjEM0A2NCMF",
         "pic": "https://i.scdn.co/image/ab67616100005174b10c34546a4ca2d7faeb8865",
         "genres": [],
         "url": "https://open.spotify.com/artist/74XFHRwlV6OrjEM0A2NCMF",
-        "last": "2026-12-20T04:40:01.023Z",
+        "last": "2026-12-21T22:03:57.902Z",
         "tracks": [
           {
             "name": "Pressure",
-            "plays": 8,
+            "plays": 9,
             "pic": "https://i.scdn.co/image/ab67616d00001e025cab62839794c2cc3d6a135b"
           },
           {
@@ -435,14 +440,14 @@
             "pic": "https://i.scdn.co/image/ab67616d00001e02e01d7d558032457b0e4883f6"
           },
           {
+            "name": "All I Wanted",
+            "plays": 7,
+            "pic": "https://i.scdn.co/image/ab67616d00001e02e01d7d558032457b0e4883f6"
+          },
+          {
             "name": "Decode",
             "plays": 6,
             "pic": "https://i.scdn.co/image/ab67616d00001e02b236d0eae2659e7e7adb8b56"
-          },
-          {
-            "name": "All I Wanted",
-            "plays": 6,
-            "pic": "https://i.scdn.co/image/ab67616d00001e02e01d7d558032457b0e4883f6"
           },
           {
             "name": "That's What You Get",
@@ -468,21 +473,21 @@
       },
       {
         "name": "Playboi Carti",
-        "secondary": "30 listens",
+        "secondary": "31 listens",
         "id": "699OTQXzgjhIYAHMy9RyPD",
         "pic": "https://i.scdn.co/image/ab67616100005174ba50ca67ffc3097f6ea1710a",
         "genres": [],
         "url": "https://open.spotify.com/artist/699OTQXzgjhIYAHMy9RyPD",
-        "last": "2026-12-20T03:04:07.559Z",
+        "last": "2026-12-21T21:11:48.767Z",
         "tracks": [
           {
-            "name": "Magnolia",
+            "name": "wokeuplikethis*",
             "plays": 5,
             "pic": "https://i.scdn.co/image/ab67616d00001e02e31a279d267f3b3d8912e6f1"
           },
           {
-            "name": "wokeuplikethis*",
-            "plays": 4,
+            "name": "Magnolia",
+            "plays": 5,
             "pic": "https://i.scdn.co/image/ab67616d00001e02e31a279d267f3b3d8912e6f1"
           },
           {
@@ -560,12 +565,12 @@
       },
       {
         "name": "underscores",
-        "secondary": "26 listens",
+        "secondary": "27 listens",
         "id": "7HfUJxeVTgrvhk0eWHFzV7",
         "pic": "https://i.scdn.co/image/ab67616100005174de8dfaf8e64fee65ef479e68",
         "genres": [],
         "url": "https://open.spotify.com/artist/7HfUJxeVTgrvhk0eWHFzV7",
-        "last": "2026-12-16T21:00:30.206Z",
+        "last": "2026-12-21T21:56:11.414Z",
         "tracks": [
           {
             "name": "Do It",
@@ -573,12 +578,12 @@
             "pic": "https://i.scdn.co/image/ab67616d00001e02cab898cdda3ee7d1e9b25646"
           },
           {
-            "name": "Music",
-            "plays": 3,
+            "name": "Wish U Well",
+            "plays": 4,
             "pic": "https://i.scdn.co/image/ab67616d00001e02cab898cdda3ee7d1e9b25646"
           },
           {
-            "name": "Wish U Well",
+            "name": "Music",
             "plays": 3,
             "pic": "https://i.scdn.co/image/ab67616d00001e02cab898cdda3ee7d1e9b25646"
           },
@@ -990,12 +995,12 @@
       },
       {
         "name": "A$AP Rocky",
-        "secondary": "77 listens",
+        "secondary": "78 listens",
         "id": "13ubrt8QOOCPljQ2FL1Kca",
         "pic": "https://i.scdn.co/image/ab67616100005174ad160b333f9a240f84aff7d7",
         "genres": [],
         "url": "https://open.spotify.com/artist/13ubrt8QOOCPljQ2FL1Kca",
-        "last": "2026-12-20T04:57:21.612Z",
+        "last": "2026-12-21T22:00:13.098Z",
         "tracks": [
           {
             "name": "Peso",
@@ -1026,6 +1031,62 @@
             "name": "Sandman",
             "plays": 1,
             "pic": "https://i.scdn.co/image/ab67616d00001e02c8ced8a4d6b6b61eb592f3dd"
+          },
+          {
+            "name": "Hun43rd",
+            "plays": 1,
+            "pic": "https://i.scdn.co/image/ab67616d00001e02bfcb8d00cee4f8257a6b7fe1"
+          }
+        ]
+      },
+      {
+        "name": "Paramore",
+        "secondary": "68 listens",
+        "id": "74XFHRwlV6OrjEM0A2NCMF",
+        "pic": "https://i.scdn.co/image/ab67616100005174b10c34546a4ca2d7faeb8865",
+        "genres": [],
+        "url": "https://open.spotify.com/artist/74XFHRwlV6OrjEM0A2NCMF",
+        "last": "2026-12-21T22:03:57.902Z",
+        "tracks": [
+          {
+            "name": "The Only Exception",
+            "plays": 19,
+            "pic": "https://i.scdn.co/image/ab67616d00001e02e01d7d558032457b0e4883f6"
+          },
+          {
+            "name": "All I Wanted",
+            "plays": 15,
+            "pic": "https://i.scdn.co/image/ab67616d00001e02e01d7d558032457b0e4883f6"
+          },
+          {
+            "name": "Pressure",
+            "plays": 12,
+            "pic": "https://i.scdn.co/image/ab67616d00001e025cab62839794c2cc3d6a135b"
+          },
+          {
+            "name": "Decode",
+            "plays": 10,
+            "pic": "https://i.scdn.co/image/ab67616d00001e02b236d0eae2659e7e7adb8b56"
+          },
+          {
+            "name": "That's What You Get",
+            "plays": 3,
+            "pic": "https://i.scdn.co/image/ab67616d00001e02bee754528c08d5ff6799a1eb"
+          },
+          {
+            "name": "For a Pessimist, I'm Pretty Optimistic",
+            "plays": 1,
+            "pic": "https://i.scdn.co/image/ab67616d00001e0269966efa45b125ed6711b43c"
+          },
+          {
+            "name": "Hallelujah",
+            "plays": 1,
+            "pic": "https://i.scdn.co/image/ab67616d00001e0269966efa45b125ed6711b43c"
+          },
+          {
+            "name": "Misery Business",
+            "plays": 1,
+            "pic": "https://i.scdn.co/image/ab67616d00001e0269966efa45b125ed6711b43c"
           }
         ]
       },
@@ -1081,53 +1142,53 @@
         ]
       },
       {
-        "name": "Paramore",
-        "secondary": "66 listens",
-        "id": "74XFHRwlV6OrjEM0A2NCMF",
-        "pic": "https://i.scdn.co/image/ab67616100005174b10c34546a4ca2d7faeb8865",
+        "name": "underscores",
+        "secondary": "64 listens",
+        "id": "7HfUJxeVTgrvhk0eWHFzV7",
+        "pic": "https://i.scdn.co/image/ab67616100005174de8dfaf8e64fee65ef479e68",
         "genres": [],
-        "url": "https://open.spotify.com/artist/74XFHRwlV6OrjEM0A2NCMF",
-        "last": "2026-12-20T04:40:01.023Z",
+        "url": "https://open.spotify.com/artist/7HfUJxeVTgrvhk0eWHFzV7",
+        "last": "2026-12-21T21:56:11.414Z",
         "tracks": [
           {
-            "name": "The Only Exception",
-            "plays": 19,
-            "pic": "https://i.scdn.co/image/ab67616d00001e02e01d7d558032457b0e4883f6"
+            "name": "The Peace",
+            "plays": 15,
+            "pic": "https://i.scdn.co/image/ab67616d00001e02cab898cdda3ee7d1e9b25646"
           },
           {
-            "name": "All I Wanted",
-            "plays": 14,
-            "pic": "https://i.scdn.co/image/ab67616d00001e02e01d7d558032457b0e4883f6"
+            "name": "Do It",
+            "plays": 8,
+            "pic": "https://i.scdn.co/image/ab67616d00001e02cab898cdda3ee7d1e9b25646"
           },
           {
-            "name": "Pressure",
-            "plays": 11,
-            "pic": "https://i.scdn.co/image/ab67616d00001e025cab62839794c2cc3d6a135b"
+            "name": "Wish U Well",
+            "plays": 8,
+            "pic": "https://i.scdn.co/image/ab67616d00001e02cab898cdda3ee7d1e9b25646"
           },
           {
-            "name": "Decode",
-            "plays": 10,
-            "pic": "https://i.scdn.co/image/ab67616d00001e02b236d0eae2659e7e7adb8b56"
+            "name": "Lovefield",
+            "plays": 6,
+            "pic": "https://i.scdn.co/image/ab67616d00001e02cab898cdda3ee7d1e9b25646"
           },
           {
-            "name": "That's What You Get",
+            "name": "Music",
+            "plays": 4,
+            "pic": "https://i.scdn.co/image/ab67616d00001e02cab898cdda3ee7d1e9b25646"
+          },
+          {
+            "name": "Bodyfeeling",
             "plays": 3,
-            "pic": "https://i.scdn.co/image/ab67616d00001e02bee754528c08d5ff6799a1eb"
+            "pic": "https://i.scdn.co/image/ab67616d00001e02cab898cdda3ee7d1e9b25646"
           },
           {
-            "name": "For a Pessimist, I'm Pretty Optimistic",
-            "plays": 1,
-            "pic": "https://i.scdn.co/image/ab67616d00001e0269966efa45b125ed6711b43c"
+            "name": "Perfect Pinterest Garden - Ninajirachi & underscores Remix",
+            "plays": 3,
+            "pic": "https://i.scdn.co/image/ab67616d00001e02d2425ac83bd7f4fec63f1c9c"
           },
           {
-            "name": "Hallelujah",
-            "plays": 1,
-            "pic": "https://i.scdn.co/image/ab67616d00001e0269966efa45b125ed6711b43c"
-          },
-          {
-            "name": "Misery Business",
-            "plays": 1,
-            "pic": "https://i.scdn.co/image/ab67616d00001e0269966efa45b125ed6711b43c"
+            "name": "Tell Me (U Want It)",
+            "plays": 3,
+            "pic": "https://i.scdn.co/image/ab67616d00001e02cab898cdda3ee7d1e9b25646"
           }
         ]
       },
@@ -1179,57 +1240,6 @@
             "name": "Mosquito",
             "plays": 2,
             "pic": "https://i.scdn.co/image/ab67616d00001e0215a9d5a02103c2d683c07fb4"
-          }
-        ]
-      },
-      {
-        "name": "underscores",
-        "secondary": "63 listens",
-        "id": "7HfUJxeVTgrvhk0eWHFzV7",
-        "pic": "https://i.scdn.co/image/ab67616100005174de8dfaf8e64fee65ef479e68",
-        "genres": [],
-        "url": "https://open.spotify.com/artist/7HfUJxeVTgrvhk0eWHFzV7",
-        "last": "2026-12-16T21:00:30.206Z",
-        "tracks": [
-          {
-            "name": "The Peace",
-            "plays": 15,
-            "pic": "https://i.scdn.co/image/ab67616d00001e02cab898cdda3ee7d1e9b25646"
-          },
-          {
-            "name": "Do It",
-            "plays": 8,
-            "pic": "https://i.scdn.co/image/ab67616d00001e02cab898cdda3ee7d1e9b25646"
-          },
-          {
-            "name": "Wish U Well",
-            "plays": 7,
-            "pic": "https://i.scdn.co/image/ab67616d00001e02cab898cdda3ee7d1e9b25646"
-          },
-          {
-            "name": "Lovefield",
-            "plays": 6,
-            "pic": "https://i.scdn.co/image/ab67616d00001e02cab898cdda3ee7d1e9b25646"
-          },
-          {
-            "name": "Music",
-            "plays": 4,
-            "pic": "https://i.scdn.co/image/ab67616d00001e02cab898cdda3ee7d1e9b25646"
-          },
-          {
-            "name": "Bodyfeeling",
-            "plays": 3,
-            "pic": "https://i.scdn.co/image/ab67616d00001e02cab898cdda3ee7d1e9b25646"
-          },
-          {
-            "name": "Perfect Pinterest Garden - Ninajirachi & underscores Remix",
-            "plays": 3,
-            "pic": "https://i.scdn.co/image/ab67616d00001e02d2425ac83bd7f4fec63f1c9c"
-          },
-          {
-            "name": "Tell Me (U Want It)",
-            "plays": 3,
-            "pic": "https://i.scdn.co/image/ab67616d00001e02cab898cdda3ee7d1e9b25646"
           }
         ]
       }

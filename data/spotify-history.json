@@ -24187,6 +24187,151 @@
       "artists": [
         "Avril Lavigne"
       ]
+    },
+    {
+      "played_at": "2026-12-21T05:28:24.141Z",
+      "track_id": "2Co0IjcLTSHMtodwD4gzfg",
+      "track_name": "I Bet on Losing Dogs",
+      "artist_ids": [
+        "2uYWxilOVlUdk4oV9DvwqK"
+      ],
+      "artists": [
+        "Mitski"
+      ]
+    },
+    {
+      "played_at": "2026-12-21T21:11:48.767Z",
+      "track_id": "59J5nzL1KniFHnU120dQzt",
+      "track_name": "wokeuplikethis*",
+      "artist_ids": [
+        "699OTQXzgjhIYAHMy9RyPD",
+        "4O15NlyKLIASxsJ0PrXPfz"
+      ],
+      "artists": [
+        "Playboi Carti",
+        "Lil Uzi Vert"
+      ]
+    },
+    {
+      "played_at": "2026-12-21T21:21:23.213Z",
+      "track_id": "1jJci4qxiYcOHhQR247rEU",
+      "track_name": "Kids",
+      "artist_ids": [
+        "0SwO7SWeDHJijQ3XNS7xEE"
+      ],
+      "artists": [
+        "MGMT"
+      ]
+    },
+    {
+      "played_at": "2026-12-21T21:24:27.928Z",
+      "track_id": "7mG2RbhyzGsjpQOz568d39",
+      "track_name": "Pressure",
+      "artist_ids": [
+        "74XFHRwlV6OrjEM0A2NCMF"
+      ],
+      "artists": [
+        "Paramore"
+      ]
+    },
+    {
+      "played_at": "2026-12-21T21:28:57.436Z",
+      "track_id": "0I3q5fE6wg7LIfHGngUTnV",
+      "track_name": "Ms. Jackson",
+      "artist_ids": [
+        "1G9G7WwrXka3Z1r7aIDjI7"
+      ],
+      "artists": [
+        "Outkast"
+      ]
+    },
+    {
+      "played_at": "2026-12-21T21:33:56.328Z",
+      "track_id": "4Uiw0Sl9yskBaC6P4DcdVD",
+      "track_name": "Be Quiet and Drive (Far Away)",
+      "artist_ids": [
+        "6Ghvu1VvMGScGpOUJBAHNH"
+      ],
+      "artists": [
+        "Deftones"
+      ]
+    },
+    {
+      "played_at": "2026-12-21T21:37:48.232Z",
+      "track_id": "2VtXANhW6YpAzsMDQCFkAv",
+      "track_name": "Your face",
+      "artist_ids": [
+        "3TJZG17pjOKXwx1ELKJPfm"
+      ],
+      "artists": [
+        "Wisp"
+      ]
+    },
+    {
+      "played_at": "2026-12-21T21:41:51.712Z",
+      "track_id": "5xEM5hIgJ1jjgcEBfpkt2F",
+      "track_name": "Complicated",
+      "artist_ids": [
+        "0p4nmQO2msCgU4IF37Wi3j"
+      ],
+      "artists": [
+        "Avril Lavigne"
+      ]
+    },
+    {
+      "played_at": "2026-12-21T21:45:47.317Z",
+      "track_id": "2wxICse8QdKYbdBS6ofpxG",
+      "track_name": "Sword",
+      "artist_ids": [
+        "3TJZG17pjOKXwx1ELKJPfm"
+      ],
+      "artists": [
+        "Wisp"
+      ]
+    },
+    {
+      "played_at": "2026-12-21T21:51:51.124Z",
+      "track_id": "2VjXGuPVVxyhMgER3Uz2Fe",
+      "track_name": "Ex-Factor",
+      "artist_ids": [
+        "2Mu5NfyYm8n5iTomuKAEHl"
+      ],
+      "artists": [
+        "Ms. Lauryn Hill"
+      ]
+    },
+    {
+      "played_at": "2026-12-21T21:56:11.414Z",
+      "track_id": "0ny6sr26ROicSIpAatlVAP",
+      "track_name": "Wish U Well",
+      "artist_ids": [
+        "7HfUJxeVTgrvhk0eWHFzV7"
+      ],
+      "artists": [
+        "underscores"
+      ]
+    },
+    {
+      "played_at": "2026-12-21T22:00:13.098Z",
+      "track_id": "1r33iukEx0COYuBzyXPmPP",
+      "track_name": "Hun43rd",
+      "artist_ids": [
+        "13ubrt8QOOCPljQ2FL1Kca"
+      ],
+      "artists": [
+        "A$AP Rocky"
+      ]
+    },
+    {
+      "played_at": "2026-12-21T22:03:57.902Z",
+      "track_id": "1Bv3h7Vc4AaYA2BcSM3rVd",
+      "track_name": "All I Wanted",
+      "artist_ids": [
+        "74XFHRwlV6OrjEM0A2NCMF"
+      ],
+      "artists": [
+        "Paramore"
+      ]
     }
   ]
 }
