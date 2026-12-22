@@ -64,7 +64,7 @@
       },
       {
         "name": "Easter Pink",
-        "secondary": "13 plays",
+        "secondary": "14 plays",
         "id": "6RM6SBmaiv1ouUxh9nmQLj",
         "artist": "fakemink",
         "album": "Easter Pink",
@@ -72,7 +72,7 @@
         "ms": 84846,
         "pic": "https://i.scdn.co/image/ab67616d00001e02148b32e65eb2564ea53b5f74",
         "url": "https://open.spotify.com/track/6RM6SBmaiv1ouUxh9nmQLj",
-        "last": "2026-12-16T07:01:24.082Z"
+        "last": "2026-12-22T03:51:59.510Z"
       },
       {
         "name": "blade bird",
@@ -85,6 +85,18 @@
         "pic": "https://i.scdn.co/image/ab67616d00001e020b68095c4016bdeabd032e89",
         "url": "https://open.spotify.com/track/1zfPxWc0WSQ2MyVsGTLGtF",
         "last": "2026-12-20T04:31:30.610Z"
+      },
+      {
+        "name": "Sunday - Remastered 2026",
+        "secondary": "9 plays",
+        "id": "2nTcgF0BGEJBI3argOQWps",
+        "artist": "The Cranberries",
+        "album": "Everybody Else Is Doing It, So Why Can't We? (Remastered 2026)",
+        "year": "1993",
+        "ms": 210760,
+        "pic": "https://i.scdn.co/image/ab67616d00001e02753dbf92830094154a21b193",
+        "url": "https://open.spotify.com/track/2nTcgF0BGEJBI3argOQWps",
+        "last": "2026-12-22T04:06:58.293Z"
       },
       {
         "name": "Pressure",
@@ -109,18 +121,6 @@
         "pic": "https://i.scdn.co/image/ab67616d00001e02367048530b1e018c30162d35",
         "url": "https://open.spotify.com/track/0H0eIjcXruQpntK0LuNa5v",
         "last": "2026-12-20T04:13:53.218Z"
-      },
-      {
-        "name": "Don't Look Back In Anger - Remastered",
-        "secondary": "9 plays",
-        "id": "12dU3vAh6AFoJkisorfoUl",
-        "artist": "Oasis",
-        "album": "(What's The Story) Morning Glory? (Deluxe Remastered Edition)",
-        "year": "1995",
-        "ms": 289560,
-        "pic": "https://i.scdn.co/image/ab67616d00001e027a4c8c59851c88f6794c3cbf",
-        "url": "https://open.spotify.com/track/12dU3vAh6AFoJkisorfoUl",
-        "last": "2026-12-20T16:02:53.538Z"
       }
     ],
     "artists-1m": [
@@ -228,7 +228,7 @@
       },
       {
         "name": "The Strokes",
-        "secondary": "64 listens",
+        "secondary": "63 listens",
         "id": "0epOFNiUfyON9EYx7Tpr6V",
         "pic": "https://i.scdn.co/image/ab6761610000517498856eea770468af6dd999d9",
         "genres": [],
@@ -242,7 +242,7 @@
           },
           {
             "name": "The Adults Are Talking",
-            "plays": 7,
+            "plays": 6,
             "pic": "https://i.scdn.co/image/ab67616d00001e02e3f1ba3de4659708c25d0f39"
           },
           {
@@ -330,12 +330,12 @@
       },
       {
         "name": "A$AP Rocky",
-        "secondary": "50 listens",
+        "secondary": "52 listens",
         "id": "13ubrt8QOOCPljQ2FL1Kca",
         "pic": "https://i.scdn.co/image/ab67616100005174ad160b333f9a240f84aff7d7",
         "genres": [],
         "url": "https://open.spotify.com/artist/13ubrt8QOOCPljQ2FL1Kca",
-        "last": "2026-12-21T22:00:13.098Z",
+        "last": "2026-12-22T03:34:29.204Z",
         "tracks": [
           {
             "name": "Peso",
@@ -348,14 +348,14 @@
             "pic": "https://i.scdn.co/image/ab67616d00001e022ae92030b51fb8135d694af9"
           },
           {
+            "name": "DON'T BE DUMB / TRIP BABY",
+            "plays": 4,
+            "pic": "https://i.scdn.co/image/ab67616d00001e02be35d523672e13da3debc413"
+          },
+          {
             "name": "Fashion Killa",
             "plays": 3,
             "pic": "https://i.scdn.co/image/ab67616d00001e022ae92030b51fb8135d694af9"
-          },
-          {
-            "name": "DON'T BE DUMB / TRIP BABY",
-            "plays": 2,
-            "pic": "https://i.scdn.co/image/ab67616d00001e02be35d523672e13da3debc413"
           },
           {
             "name": "Sandman",
@@ -371,16 +371,16 @@
       },
       {
         "name": "fakemink",
-        "secondary": "42 listens",
+        "secondary": "43 listens",
         "id": "0qc4BFxcwRFZfevTck4fOi",
         "pic": "https://i.scdn.co/image/ab67616100005174fea7ad1b3bc4a7f94234bd1c",
         "genres": [],
         "url": "https://open.spotify.com/artist/0qc4BFxcwRFZfevTck4fOi",
-        "last": "2026-12-18T04:50:57.991Z",
+        "last": "2026-12-22T03:51:59.510Z",
         "tracks": [
           {
             "name": "Easter Pink",
-            "plays": 13,
+            "plays": 14,
             "pic": "https://i.scdn.co/image/ab67616d00001e02148b32e65eb2564ea53b5f74"
           },
           {
@@ -422,12 +422,12 @@
       },
       {
         "name": "Paramore",
-        "secondary": "37 listens",
+        "secondary": "38 listens",
         "id": "74XFHRwlV6OrjEM0A2NCMF",
         "pic": "https://i.scdn.co/image/ab67616100005174b10c34546a4ca2d7faeb8865",
         "genres": [],
         "url": "https://open.spotify.com/artist/74XFHRwlV6OrjEM0A2NCMF",
-        "last": "2026-12-21T22:03:57.902Z",
+        "last": "2026-12-22T03:42:59.005Z",
         "tracks": [
           {
             "name": "Pressure",
@@ -440,14 +440,14 @@
             "pic": "https://i.scdn.co/image/ab67616d00001e02e01d7d558032457b0e4883f6"
           },
           {
+            "name": "Decode",
+            "plays": 7,
+            "pic": "https://i.scdn.co/image/ab67616d00001e02b236d0eae2659e7e7adb8b56"
+          },
+          {
             "name": "All I Wanted",
             "plays": 7,
             "pic": "https://i.scdn.co/image/ab67616d00001e02e01d7d558032457b0e4883f6"
-          },
-          {
-            "name": "Decode",
-            "plays": 6,
-            "pic": "https://i.scdn.co/image/ab67616d00001e02b236d0eae2659e7e7adb8b56"
           },
           {
             "name": "That's What You Get",
@@ -524,16 +524,16 @@
       },
       {
         "name": "The Cranberries",
-        "secondary": "27 listens",
+        "secondary": "28 listens",
         "id": "7t0rwkOPGlDPEhaOcVtOt9",
         "pic": "https://i.scdn.co/image/ab676161000051749d7ed10720669900a0649c98",
         "genres": [],
         "url": "https://open.spotify.com/artist/7t0rwkOPGlDPEhaOcVtOt9",
-        "last": "2026-12-20T17:13:24.725Z",
+        "last": "2026-12-22T04:06:58.293Z",
         "tracks": [
           {
             "name": "Sunday - Remastered 2026",
-            "plays": 8,
+            "plays": 9,
             "pic": "https://i.scdn.co/image/ab67616d00001e02753dbf92830094154a21b193"
           },
           {
@@ -678,7 +678,7 @@
       },
       {
         "name": "Sunday - Remastered 2026",
-        "secondary": "30 plays",
+        "secondary": "31 plays",
         "id": "2nTcgF0BGEJBI3argOQWps",
         "artist": "The Cranberries",
         "album": "Everybody Else Is Doing It, So Why Can't We? (Remastered 2026)",
@@ -686,7 +686,7 @@
         "ms": 210760,
         "pic": "https://i.scdn.co/image/ab67616d00001e02753dbf92830094154a21b193",
         "url": "https://open.spotify.com/track/2nTcgF0BGEJBI3argOQWps",
-        "last": "2026-12-20T17:13:24.725Z"
+        "last": "2026-12-22T04:06:58.293Z"
       },
       {
         "name": "How to Pretend",
@@ -713,20 +713,8 @@
         "last": "2026-12-20T04:31:30.610Z"
       },
       {
-        "name": "Heaven or Las Vegas",
-        "secondary": "20 plays",
-        "id": "0AxZUYeQ9bZwSdt1LmZuok",
-        "artist": "Cocteau Twins",
-        "album": "Heaven or Las Vegas",
-        "year": "1990",
-        "ms": 298400,
-        "pic": "https://i.scdn.co/image/ab67616d00001e02fe6211303e796f3d5b7a0e02",
-        "url": "https://open.spotify.com/track/0AxZUYeQ9bZwSdt1LmZuok",
-        "last": "2026-12-20T04:27:24.592Z"
-      },
-      {
         "name": "Cherry-coloured Funk",
-        "secondary": "20 plays",
+        "secondary": "21 plays",
         "id": "37pKTyMwalomKCZjxTc2QZ",
         "artist": "Cocteau Twins",
         "album": "Heaven or Las Vegas",
@@ -734,7 +722,19 @@
         "ms": 192466,
         "pic": "https://i.scdn.co/image/ab67616d00001e02fe6211303e796f3d5b7a0e02",
         "url": "https://open.spotify.com/track/37pKTyMwalomKCZjxTc2QZ",
-        "last": "2026-12-20T03:21:15.977Z"
+        "last": "2026-12-22T03:50:35.676Z"
+      },
+      {
+        "name": "Easter Pink",
+        "secondary": "20 plays",
+        "id": "6RM6SBmaiv1ouUxh9nmQLj",
+        "artist": "fakemink",
+        "album": "Easter Pink",
+        "year": "2025",
+        "ms": 84846,
+        "pic": "https://i.scdn.co/image/ab67616d00001e02148b32e65eb2564ea53b5f74",
+        "url": "https://open.spotify.com/track/6RM6SBmaiv1ouUxh9nmQLj",
+        "last": "2026-12-22T03:51:59.510Z"
       }
     ],
     "artists-6m": [
@@ -842,16 +842,16 @@
       },
       {
         "name": "The Cranberries",
-        "secondary": "95 listens",
+        "secondary": "96 listens",
         "id": "7t0rwkOPGlDPEhaOcVtOt9",
         "pic": "https://i.scdn.co/image/ab676161000051749d7ed10720669900a0649c98",
         "genres": [],
         "url": "https://open.spotify.com/artist/7t0rwkOPGlDPEhaOcVtOt9",
-        "last": "2026-12-20T17:13:24.725Z",
+        "last": "2026-12-22T04:06:58.293Z",
         "tracks": [
           {
             "name": "Sunday - Remastered 2026",
-            "plays": 30,
+            "plays": 31,
             "pic": "https://i.scdn.co/image/ab67616d00001e02753dbf92830094154a21b193"
           },
           {
@@ -995,12 +995,12 @@
       },
       {
         "name": "A$AP Rocky",
-        "secondary": "78 listens",
+        "secondary": "80 listens",
         "id": "13ubrt8QOOCPljQ2FL1Kca",
         "pic": "https://i.scdn.co/image/ab67616100005174ad160b333f9a240f84aff7d7",
         "genres": [],
         "url": "https://open.spotify.com/artist/13ubrt8QOOCPljQ2FL1Kca",
-        "last": "2026-12-21T22:00:13.098Z",
+        "last": "2026-12-22T03:34:29.204Z",
         "tracks": [
           {
             "name": "Peso",
@@ -1019,7 +1019,7 @@
           },
           {
             "name": "DON'T BE DUMB / TRIP BABY",
-            "plays": 6,
+            "plays": 8,
             "pic": "https://i.scdn.co/image/ab67616d00001e02be35d523672e13da3debc413"
           },
           {
@@ -1041,12 +1041,12 @@
       },
       {
         "name": "Paramore",
-        "secondary": "68 listens",
+        "secondary": "69 listens",
         "id": "74XFHRwlV6OrjEM0A2NCMF",
         "pic": "https://i.scdn.co/image/ab67616100005174b10c34546a4ca2d7faeb8865",
         "genres": [],
         "url": "https://open.spotify.com/artist/74XFHRwlV6OrjEM0A2NCMF",
-        "last": "2026-12-21T22:03:57.902Z",
+        "last": "2026-12-22T03:42:59.005Z",
         "tracks": [
           {
             "name": "The Only Exception",
@@ -1065,7 +1065,7 @@
           },
           {
             "name": "Decode",
-            "plays": 10,
+            "plays": 11,
             "pic": "https://i.scdn.co/image/ab67616d00001e02b236d0eae2659e7e7adb8b56"
           },
           {
@@ -1092,16 +1092,16 @@
       },
       {
         "name": "fakemink",
-        "secondary": "67 listens",
+        "secondary": "68 listens",
         "id": "0qc4BFxcwRFZfevTck4fOi",
         "pic": "https://i.scdn.co/image/ab67616100005174fea7ad1b3bc4a7f94234bd1c",
         "genres": [],
         "url": "https://open.spotify.com/artist/0qc4BFxcwRFZfevTck4fOi",
-        "last": "2026-12-18T04:50:57.991Z",
+        "last": "2026-12-22T03:51:59.510Z",
         "tracks": [
           {
             "name": "Easter Pink",
-            "plays": 19,
+            "plays": 20,
             "pic": "https://i.scdn.co/image/ab67616d00001e02148b32e65eb2564ea53b5f74"
           },
           {
