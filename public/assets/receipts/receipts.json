@@ -75,18 +75,6 @@
         "last": "2026-12-24T21:49:22.107Z"
       },
       {
-        "name": "blade bird",
-        "secondary": "12 plays",
-        "id": "1zfPxWc0WSQ2MyVsGTLGtF",
-        "artist": "Oklou",
-        "album": "choke enough",
-        "year": "2025",
-        "ms": 198587,
-        "pic": "https://i.scdn.co/image/ab67616d00001e020b68095c4016bdeabd032e89",
-        "url": "https://open.spotify.com/track/1zfPxWc0WSQ2MyVsGTLGtF",
-        "last": "2026-12-24T21:40:27.832Z"
-      },
-      {
         "name": "How to Pretend",
         "secondary": "11 plays",
         "id": "0H0eIjcXruQpntK0LuNa5v",
@@ -121,6 +109,18 @@
         "pic": "https://i.scdn.co/image/ab67616d00001e023865a0a3cc677b2b547d6506",
         "url": "https://open.spotify.com/track/7hKUH1NXQXOt6bQjHhRZQg",
         "last": "2026-12-24T22:54:27.447Z"
+      },
+      {
+        "name": "blade bird",
+        "secondary": "10 plays",
+        "id": "1zfPxWc0WSQ2MyVsGTLGtF",
+        "artist": "Oklou",
+        "album": "choke enough",
+        "year": "2025",
+        "ms": 198587,
+        "pic": "https://i.scdn.co/image/ab67616d00001e020b68095c4016bdeabd032e89",
+        "url": "https://open.spotify.com/track/1zfPxWc0WSQ2MyVsGTLGtF",
+        "last": "2026-12-24T21:40:27.832Z"
       }
     ],
     "artists-1m": [
@@ -176,57 +176,6 @@
         ]
       },
       {
-        "name": "Ninajirachi",
-        "secondary": "70 listens",
-        "id": "3MekbRujJg5VZThubOlrkR",
-        "pic": "https://i.scdn.co/image/ab676161000051746363b3a1630b8811a4d3d718",
-        "genres": [],
-        "url": "https://open.spotify.com/artist/3MekbRujJg5VZThubOlrkR",
-        "last": "2026-12-24T21:09:55.221Z",
-        "tracks": [
-          {
-            "name": "iPod Touch",
-            "plays": 48,
-            "pic": "https://i.scdn.co/image/ab67616d00001e023b9b742c5c525af6e6767d87"
-          },
-          {
-            "name": "Delete",
-            "plays": 10,
-            "pic": "https://i.scdn.co/image/ab67616d00001e023b9b742c5c525af6e6767d87"
-          },
-          {
-            "name": "Perfect Pinterest Garden - Ninajirachi & underscores Remix",
-            "plays": 2,
-            "pic": "https://i.scdn.co/image/ab67616d00001e0223ec08c009803fc432437314"
-          },
-          {
-            "name": "WannaCry",
-            "plays": 2,
-            "pic": "https://i.scdn.co/image/ab67616d00001e02a4cd3b67b8747f787068b366"
-          },
-          {
-            "name": "iPod Touch - nate sib & kimj Remix",
-            "plays": 1,
-            "pic": "https://i.scdn.co/image/ab67616d00001e022df94c148f37ef8e4a0444af"
-          },
-          {
-            "name": "girl EDM",
-            "plays": 1,
-            "pic": "https://i.scdn.co/image/ab67616d00001e02debe7f77e35c78a95ad5603c"
-          },
-          {
-            "name": "Battery Death / Took It Too Far",
-            "plays": 1,
-            "pic": "https://i.scdn.co/image/ab67616d00001e025627491f58da1415e3d01f08"
-          },
-          {
-            "name": "It's You - underscores' \"It’s U\" Remix",
-            "plays": 1,
-            "pic": "https://i.scdn.co/image/ab67616d00001e025627491f58da1415e3d01f08"
-          }
-        ]
-      },
-      {
         "name": "The Strokes",
         "secondary": "67 listens",
         "id": "0epOFNiUfyON9EYx7Tpr6V",
@@ -274,6 +223,57 @@
             "name": "12:51",
             "plays": 1,
             "pic": "https://i.scdn.co/image/ab67616d00001e020f35726025e0f025da4c688f"
+          }
+        ]
+      },
+      {
+        "name": "Ninajirachi",
+        "secondary": "67 listens",
+        "id": "3MekbRujJg5VZThubOlrkR",
+        "pic": "https://i.scdn.co/image/ab676161000051746363b3a1630b8811a4d3d718",
+        "genres": [],
+        "url": "https://open.spotify.com/artist/3MekbRujJg5VZThubOlrkR",
+        "last": "2026-12-24T21:09:55.221Z",
+        "tracks": [
+          {
+            "name": "iPod Touch",
+            "plays": 48,
+            "pic": "https://i.scdn.co/image/ab67616d00001e023b9b742c5c525af6e6767d87"
+          },
+          {
+            "name": "Delete",
+            "plays": 10,
+            "pic": "https://i.scdn.co/image/ab67616d00001e023b9b742c5c525af6e6767d87"
+          },
+          {
+            "name": "WannaCry",
+            "plays": 2,
+            "pic": "https://i.scdn.co/image/ab67616d00001e02a4cd3b67b8747f787068b366"
+          },
+          {
+            "name": "Battery Death / Took It Too Far",
+            "plays": 1,
+            "pic": "https://i.scdn.co/image/ab67616d00001e025627491f58da1415e3d01f08"
+          },
+          {
+            "name": "Perfect Pinterest Garden - Ninajirachi & underscores Remix",
+            "plays": 1,
+            "pic": "https://i.scdn.co/image/ab67616d00001e02d2425ac83bd7f4fec63f1c9c"
+          },
+          {
+            "name": "It's You - underscores' \"It’s U\" Remix",
+            "plays": 1,
+            "pic": "https://i.scdn.co/image/ab67616d00001e025627491f58da1415e3d01f08"
+          },
+          {
+            "name": "Fuck My Computer",
+            "plays": 1,
+            "pic": "https://i.scdn.co/image/ab67616d00001e023b9b742c5c525af6e6767d87"
+          },
+          {
+            "name": "Battery Death",
+            "plays": 1,
+            "pic": "https://i.scdn.co/image/ab67616d00001e023b9b742c5c525af6e6767d87"
           }
         ]
       },
@@ -575,12 +575,12 @@
       },
       {
         "name": "The Cranberries",
-        "secondary": "29 listens",
+        "secondary": "30 listens",
         "id": "7t0rwkOPGlDPEhaOcVtOt9",
         "pic": "https://i.scdn.co/image/ab676161000051749d7ed10720669900a0649c98",
         "genres": [],
         "url": "https://open.spotify.com/artist/7t0rwkOPGlDPEhaOcVtOt9",
-        "last": "2026-12-23T21:46:51.706Z",
+        "last": "2026-12-25T05:30:23.347Z",
         "tracks": [
           {
             "name": "Linger - Remastered 2026",
@@ -594,7 +594,7 @@
           },
           {
             "name": "Zombie - 2025 Remastered",
-            "plays": 7,
+            "plays": 8,
             "pic": "https://i.scdn.co/image/ab67616d00001e0220a28883cdd0fc7d5f85a9a9"
           },
           {
@@ -842,12 +842,12 @@
       },
       {
         "name": "The Cranberries",
-        "secondary": "100 listens",
+        "secondary": "101 listens",
         "id": "7t0rwkOPGlDPEhaOcVtOt9",
         "pic": "https://i.scdn.co/image/ab676161000051749d7ed10720669900a0649c98",
         "genres": [],
         "url": "https://open.spotify.com/artist/7t0rwkOPGlDPEhaOcVtOt9",
-        "last": "2026-12-23T21:46:51.706Z",
+        "last": "2026-12-25T05:30:23.347Z",
         "tracks": [
           {
             "name": "Sunday - Remastered 2026",
@@ -861,7 +861,7 @@
           },
           {
             "name": "Zombie - 2025 Remastered",
-            "plays": 18,
+            "plays": 19,
             "pic": "https://i.scdn.co/image/ab67616d00001e0220a28883cdd0fc7d5f85a9a9"
           },
           {

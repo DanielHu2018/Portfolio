@@ -26802,6 +26802,17 @@
       "artists": [
         "Clairo"
       ]
+    },
+    {
+      "played_at": "2026-12-25T05:30:23.347Z",
+      "track_id": "3gjHnylel3PTRpjS44ocqr",
+      "track_name": "Zombie - 2025 Remastered",
+      "artist_ids": [
+        "7t0rwkOPGlDPEhaOcVtOt9"
+      ],
+      "artists": [
+        "The Cranberries"
+      ]
     }
   ]
 }
