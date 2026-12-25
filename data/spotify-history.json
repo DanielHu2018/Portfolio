@@ -26813,6 +26813,76 @@
       "artists": [
         "The Cranberries"
       ]
+    },
+    {
+      "played_at": "2026-12-25T21:02:51.567Z",
+      "track_id": "7ejepEh5DJ79YI6owGRfkk",
+      "track_name": "New N3on",
+      "artist_ids": [
+        "699OTQXzgjhIYAHMy9RyPD"
+      ],
+      "artists": [
+        "Playboi Carti"
+      ]
+    },
+    {
+      "played_at": "2026-12-25T21:06:17.586Z",
+      "track_id": "475jSz0H6U3duJyNiDS0tT",
+      "track_name": "Right Now (feat. Pi'erre Bourne)",
+      "artist_ids": [
+        "699OTQXzgjhIYAHMy9RyPD",
+        "3x3jSlhyv5CiCZDZlaTq0M"
+      ],
+      "artists": [
+        "Playboi Carti",
+        "Pi’erre Bourne"
+      ]
+    },
+    {
+      "played_at": "2026-12-25T21:09:25.284Z",
+      "track_id": "3MtB4aOzFkXJvAREmsy1Dj",
+      "track_name": "Green Room",
+      "artist_ids": [
+        "3gBZUcNeVumkeeJ19CY2sX"
+      ],
+      "artists": [
+        "Ken Carson"
+      ]
+    },
+    {
+      "played_at": "2026-12-25T21:12:02.490Z",
+      "track_id": "1bjTEsJdDdbuA5JsdRRxhP",
+      "track_name": "Wassup",
+      "artist_ids": [
+        "13ubrt8QOOCPljQ2FL1Kca"
+      ],
+      "artists": [
+        "A$AP Rocky"
+      ]
+    },
+    {
+      "played_at": "2026-12-25T21:15:11.559Z",
+      "track_id": "09hbZ8vF8YmlVQq55Ai1Ay",
+      "track_name": "Switching Lanes (feat. Playboi Carti)",
+      "artist_ids": [
+        "3x3jSlhyv5CiCZDZlaTq0M",
+        "699OTQXzgjhIYAHMy9RyPD"
+      ],
+      "artists": [
+        "Pi’erre Bourne",
+        "Playboi Carti"
+      ]
+    },
+    {
+      "played_at": "2026-12-25T21:28:16.803Z",
+      "track_id": "610gzNqwaSz89u6YIpDlyZ",
+      "track_name": "NEVEREVER",
+      "artist_ids": [
+        "1HPW4jeRjXBFRoUnSvBzoD"
+      ],
+      "artists": [
+        "Destroy Lonely"
+      ]
     }
   ]
 }
