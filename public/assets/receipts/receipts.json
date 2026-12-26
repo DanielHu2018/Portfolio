@@ -4,7 +4,7 @@
     "tracks-1m": [
       {
         "name": "iPod Touch",
-        "secondary": "49 plays",
+        "secondary": "33 plays",
         "id": "1xqT27jSG1Y15vOXfsV0gv",
         "artist": "Ninajirachi",
         "album": "I Love My Computer",
@@ -16,7 +16,7 @@
       },
       {
         "name": "Knot Me",
-        "secondary": "46 plays",
+        "secondary": "31 plays",
         "id": "6qyRaRvjQIIYBBRMHSPiz7",
         "artist": "Lucy Bedroque",
         "album": "Fête de la Vanille",
@@ -28,7 +28,7 @@
       },
       {
         "name": "Talk",
-        "secondary": "43 plays",
+        "secondary": "28 plays",
         "id": "4tf04WrZTy60CawyvueIdK",
         "artist": "beabadoobee",
         "album": "Beatopia",
@@ -40,7 +40,7 @@
       },
       {
         "name": "What Ever Happened?",
-        "secondary": "42 plays",
+        "secondary": "27 plays",
         "id": "78Gzxi27GuNHTfkn2BylG4",
         "artist": "The Strokes",
         "album": "Room On Fire",
@@ -52,7 +52,7 @@
       },
       {
         "name": "Peso",
-        "secondary": "38 plays",
+        "secondary": "22 plays",
         "id": "3tTpvK7QgjjQCKGnHt5xn3",
         "artist": "A$AP Rocky",
         "album": "LIVE.LOVE.A$AP",
@@ -126,7 +126,7 @@
     "artists-1m": [
       {
         "name": "Lucy Bedroque",
-        "secondary": "135 listens",
+        "secondary": "120 listens",
         "id": "2I8H267eH5va9da4vGt38O",
         "pic": "https://i.scdn.co/image/ab676161000051749803c5232720ce1f024ca93f",
         "genres": [],
@@ -135,7 +135,7 @@
         "tracks": [
           {
             "name": "Knot Me",
-            "plays": 46,
+            "plays": 31,
             "pic": "https://i.scdn.co/image/ab67616d00001e02da81537bdc7de47cb60b48fd"
           },
           {
@@ -176,59 +176,8 @@
         ]
       },
       {
-        "name": "Ninajirachi",
-        "secondary": "69 listens",
-        "id": "3MekbRujJg5VZThubOlrkR",
-        "pic": "https://i.scdn.co/image/ab676161000051746363b3a1630b8811a4d3d718",
-        "genres": [],
-        "url": "https://open.spotify.com/artist/3MekbRujJg5VZThubOlrkR",
-        "last": "2026-12-25T23:34:53.204Z",
-        "tracks": [
-          {
-            "name": "iPod Touch",
-            "plays": 49,
-            "pic": "https://i.scdn.co/image/ab67616d00001e023b9b742c5c525af6e6767d87"
-          },
-          {
-            "name": "Delete",
-            "plays": 11,
-            "pic": "https://i.scdn.co/image/ab67616d00001e023b9b742c5c525af6e6767d87"
-          },
-          {
-            "name": "WannaCry",
-            "plays": 2,
-            "pic": "https://i.scdn.co/image/ab67616d00001e02a4cd3b67b8747f787068b366"
-          },
-          {
-            "name": "Battery Death / Took It Too Far",
-            "plays": 1,
-            "pic": "https://i.scdn.co/image/ab67616d00001e025627491f58da1415e3d01f08"
-          },
-          {
-            "name": "Perfect Pinterest Garden - Ninajirachi & underscores Remix",
-            "plays": 1,
-            "pic": "https://i.scdn.co/image/ab67616d00001e02d2425ac83bd7f4fec63f1c9c"
-          },
-          {
-            "name": "It's You - underscores' \"It’s U\" Remix",
-            "plays": 1,
-            "pic": "https://i.scdn.co/image/ab67616d00001e025627491f58da1415e3d01f08"
-          },
-          {
-            "name": "Fuck My Computer",
-            "plays": 1,
-            "pic": "https://i.scdn.co/image/ab67616d00001e023b9b742c5c525af6e6767d87"
-          },
-          {
-            "name": "Battery Death",
-            "plays": 1,
-            "pic": "https://i.scdn.co/image/ab67616d00001e023b9b742c5c525af6e6767d87"
-          }
-        ]
-      },
-      {
         "name": "The Strokes",
-        "secondary": "68 listens",
+        "secondary": "53 listens",
         "id": "0epOFNiUfyON9EYx7Tpr6V",
         "pic": "https://i.scdn.co/image/ab6761610000517498856eea770468af6dd999d9",
         "genres": [],
@@ -237,7 +186,7 @@
         "tracks": [
           {
             "name": "What Ever Happened?",
-            "plays": 42,
+            "plays": 27,
             "pic": "https://i.scdn.co/image/ab67616d00001e020f35726025e0f025da4c688f"
           },
           {
@@ -278,99 +227,53 @@
         ]
       },
       {
-        "name": "A$AP Rocky",
-        "secondary": "61 listens",
-        "id": "13ubrt8QOOCPljQ2FL1Kca",
-        "pic": "https://i.scdn.co/image/ab67616100005174ad160b333f9a240f84aff7d7",
+        "name": "Ninajirachi",
+        "secondary": "53 listens",
+        "id": "3MekbRujJg5VZThubOlrkR",
+        "pic": "https://i.scdn.co/image/ab676161000051746363b3a1630b8811a4d3d718",
         "genres": [],
-        "url": "https://open.spotify.com/artist/13ubrt8QOOCPljQ2FL1Kca",
-        "last": "2026-12-26T03:47:40.217Z",
+        "url": "https://open.spotify.com/artist/3MekbRujJg5VZThubOlrkR",
+        "last": "2026-12-25T23:34:53.204Z",
         "tracks": [
           {
-            "name": "Peso",
-            "plays": 38,
-            "pic": "https://i.scdn.co/image/ab67616d00001e02c8ced8a4d6b6b61eb592f3dd"
+            "name": "iPod Touch",
+            "plays": 33,
+            "pic": "https://i.scdn.co/image/ab67616d00001e023b9b742c5c525af6e6767d87"
           },
           {
-            "name": "DON'T BE DUMB / TRIP BABY",
-            "plays": 7,
-            "pic": "https://i.scdn.co/image/ab67616d00001e02be35d523672e13da3debc413"
+            "name": "Delete",
+            "plays": 11,
+            "pic": "https://i.scdn.co/image/ab67616d00001e023b9b742c5c525af6e6767d87"
           },
           {
-            "name": "LVL",
-            "plays": 6,
-            "pic": "https://i.scdn.co/image/ab67616d00001e022ae92030b51fb8135d694af9"
-          },
-          {
-            "name": "Fashion Killa",
-            "plays": 4,
-            "pic": "https://i.scdn.co/image/ab67616d00001e022ae92030b51fb8135d694af9"
-          },
-          {
-            "name": "Sandman",
-            "plays": 3,
-            "pic": "https://i.scdn.co/image/ab67616d00001e02c8ced8a4d6b6b61eb592f3dd"
-          },
-          {
-            "name": "Hun43rd",
+            "name": "WannaCry",
             "plays": 2,
-            "pic": "https://i.scdn.co/image/ab67616d00001e02bfcb8d00cee4f8257a6b7fe1"
+            "pic": "https://i.scdn.co/image/ab67616d00001e02a4cd3b67b8747f787068b366"
           },
           {
-            "name": "Wassup",
+            "name": "Battery Death / Took It Too Far",
             "plays": 1,
-            "pic": "https://i.scdn.co/image/ab67616d00001e02c8ced8a4d6b6b61eb592f3dd"
-          }
-        ]
-      },
-      {
-        "name": "beabadoobee",
-        "secondary": "60 listens",
-        "id": "35l9BRT7MXmM8bv2WDQiyB",
-        "pic": "https://i.scdn.co/image/ab676161000051748724b689605796e605b6b439",
-        "genres": [],
-        "url": "https://open.spotify.com/artist/35l9BRT7MXmM8bv2WDQiyB",
-        "last": "2026-12-24T22:57:41.448Z",
-        "tracks": [
-          {
-            "name": "Talk",
-            "plays": 43,
-            "pic": "https://i.scdn.co/image/ab67616d00001e02384d10f967c2b914de7e2713"
+            "pic": "https://i.scdn.co/image/ab67616d00001e025627491f58da1415e3d01f08"
           },
           {
-            "name": "Beaches",
-            "plays": 6,
-            "pic": "https://i.scdn.co/image/ab67616d00001e027d9a2e7835a178df7b0153aa"
-          },
-          {
-            "name": "10:36",
-            "plays": 5,
-            "pic": "https://i.scdn.co/image/ab67616d00001e02384d10f967c2b914de7e2713"
-          },
-          {
-            "name": "California",
-            "plays": 2,
-            "pic": "https://i.scdn.co/image/ab67616d00001e027d9a2e7835a178df7b0153aa"
-          },
-          {
-            "name": "Cologne",
+            "name": "Perfect Pinterest Garden - Ninajirachi & underscores Remix",
             "plays": 1,
-            "pic": "https://i.scdn.co/image/ab67616d00001e02110bbc10d8188cf73b3d336c"
+            "pic": "https://i.scdn.co/image/ab67616d00001e02d2425ac83bd7f4fec63f1c9c"
           },
           {
-            "name": "Take A Bite",
+            "name": "It's You - underscores' \"It’s U\" Remix",
             "plays": 1,
-            "pic": "https://i.scdn.co/image/ab67616d00001e027d9a2e7835a178df7b0153aa"
+            "pic": "https://i.scdn.co/image/ab67616d00001e025627491f58da1415e3d01f08"
           },
           {
-            "name": "See you Soon",
+            "name": "Fuck My Computer",
             "plays": 1,
-            "pic": "https://i.scdn.co/image/ab67616d00001e02384d10f967c2b914de7e2713"
+            "pic": "https://i.scdn.co/image/ab67616d00001e023b9b742c5c525af6e6767d87"
           },
           {
-            "name": "Post",
+            "name": "Battery Death",
             "plays": 1,
-            "pic": "https://i.scdn.co/image/ab67616d00001e027d9a2e7835a178df7b0153aa"
+            "pic": "https://i.scdn.co/image/ab67616d00001e023b9b742c5c525af6e6767d87"
           }
         ]
       },
@@ -422,6 +325,103 @@
             "name": "Look At Me",
             "plays": 2,
             "pic": "https://i.scdn.co/image/ab67616d00001e02124264cc7959edf33748823c"
+          }
+        ]
+      },
+      {
+        "name": "beabadoobee",
+        "secondary": "45 listens",
+        "id": "35l9BRT7MXmM8bv2WDQiyB",
+        "pic": "https://i.scdn.co/image/ab676161000051748724b689605796e605b6b439",
+        "genres": [],
+        "url": "https://open.spotify.com/artist/35l9BRT7MXmM8bv2WDQiyB",
+        "last": "2026-12-24T22:57:41.448Z",
+        "tracks": [
+          {
+            "name": "Talk",
+            "plays": 28,
+            "pic": "https://i.scdn.co/image/ab67616d00001e02384d10f967c2b914de7e2713"
+          },
+          {
+            "name": "Beaches",
+            "plays": 6,
+            "pic": "https://i.scdn.co/image/ab67616d00001e027d9a2e7835a178df7b0153aa"
+          },
+          {
+            "name": "10:36",
+            "plays": 5,
+            "pic": "https://i.scdn.co/image/ab67616d00001e02384d10f967c2b914de7e2713"
+          },
+          {
+            "name": "California",
+            "plays": 2,
+            "pic": "https://i.scdn.co/image/ab67616d00001e027d9a2e7835a178df7b0153aa"
+          },
+          {
+            "name": "Cologne",
+            "plays": 1,
+            "pic": "https://i.scdn.co/image/ab67616d00001e02110bbc10d8188cf73b3d336c"
+          },
+          {
+            "name": "Take A Bite",
+            "plays": 1,
+            "pic": "https://i.scdn.co/image/ab67616d00001e027d9a2e7835a178df7b0153aa"
+          },
+          {
+            "name": "See you Soon",
+            "plays": 1,
+            "pic": "https://i.scdn.co/image/ab67616d00001e02384d10f967c2b914de7e2713"
+          },
+          {
+            "name": "Post",
+            "plays": 1,
+            "pic": "https://i.scdn.co/image/ab67616d00001e027d9a2e7835a178df7b0153aa"
+          }
+        ]
+      },
+      {
+        "name": "A$AP Rocky",
+        "secondary": "45 listens",
+        "id": "13ubrt8QOOCPljQ2FL1Kca",
+        "pic": "https://i.scdn.co/image/ab67616100005174ad160b333f9a240f84aff7d7",
+        "genres": [],
+        "url": "https://open.spotify.com/artist/13ubrt8QOOCPljQ2FL1Kca",
+        "last": "2026-12-26T03:47:40.217Z",
+        "tracks": [
+          {
+            "name": "Peso",
+            "plays": 22,
+            "pic": "https://i.scdn.co/image/ab67616d00001e02c8ced8a4d6b6b61eb592f3dd"
+          },
+          {
+            "name": "DON'T BE DUMB / TRIP BABY",
+            "plays": 7,
+            "pic": "https://i.scdn.co/image/ab67616d00001e02be35d523672e13da3debc413"
+          },
+          {
+            "name": "LVL",
+            "plays": 6,
+            "pic": "https://i.scdn.co/image/ab67616d00001e022ae92030b51fb8135d694af9"
+          },
+          {
+            "name": "Fashion Killa",
+            "plays": 4,
+            "pic": "https://i.scdn.co/image/ab67616d00001e022ae92030b51fb8135d694af9"
+          },
+          {
+            "name": "Sandman",
+            "plays": 3,
+            "pic": "https://i.scdn.co/image/ab67616d00001e02c8ced8a4d6b6b61eb592f3dd"
+          },
+          {
+            "name": "Hun43rd",
+            "plays": 2,
+            "pic": "https://i.scdn.co/image/ab67616d00001e02bfcb8d00cee4f8257a6b7fe1"
+          },
+          {
+            "name": "Wassup",
+            "plays": 1,
+            "pic": "https://i.scdn.co/image/ab67616d00001e02c8ced8a4d6b6b61eb592f3dd"
           }
         ]
       },
