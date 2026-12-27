@@ -4,7 +4,7 @@
     "tracks-1m": [
       {
         "name": "iPod Touch",
-        "secondary": "33 plays",
+        "secondary": "28 plays",
         "id": "1xqT27jSG1Y15vOXfsV0gv",
         "artist": "Ninajirachi",
         "album": "I Love My Computer",
@@ -16,7 +16,7 @@
       },
       {
         "name": "Knot Me",
-        "secondary": "32 plays",
+        "secondary": "27 plays",
         "id": "6qyRaRvjQIIYBBRMHSPiz7",
         "artist": "Lucy Bedroque",
         "album": "Fête de la Vanille",
@@ -28,7 +28,7 @@
       },
       {
         "name": "Talk",
-        "secondary": "29 plays",
+        "secondary": "24 plays",
         "id": "4tf04WrZTy60CawyvueIdK",
         "artist": "beabadoobee",
         "album": "Beatopia",
@@ -40,7 +40,7 @@
       },
       {
         "name": "What Ever Happened?",
-        "secondary": "28 plays",
+        "secondary": "22 plays",
         "id": "78Gzxi27GuNHTfkn2BylG4",
         "artist": "The Strokes",
         "album": "Room On Fire",
@@ -52,7 +52,7 @@
       },
       {
         "name": "Peso",
-        "secondary": "24 plays",
+        "secondary": "19 plays",
         "id": "3tTpvK7QgjjQCKGnHt5xn3",
         "artist": "A$AP Rocky",
         "album": "LIVE.LOVE.A$AP",
@@ -126,7 +126,7 @@
     "artists-1m": [
       {
         "name": "Lucy Bedroque",
-        "secondary": "121 listens",
+        "secondary": "116 listens",
         "id": "2I8H267eH5va9da4vGt38O",
         "pic": "https://i.scdn.co/image/ab676161000051749803c5232720ce1f024ca93f",
         "genres": [],
@@ -135,7 +135,7 @@
         "tracks": [
           {
             "name": "Knot Me",
-            "plays": 32,
+            "plays": 27,
             "pic": "https://i.scdn.co/image/ab67616d00001e02da81537bdc7de47cb60b48fd"
           },
           {
@@ -177,7 +177,7 @@
       },
       {
         "name": "Ninajirachi",
-        "secondary": "55 listens",
+        "secondary": "50 listens",
         "id": "3MekbRujJg5VZThubOlrkR",
         "pic": "https://i.scdn.co/image/ab676161000051746363b3a1630b8811a4d3d718",
         "genres": [],
@@ -186,7 +186,7 @@
         "tracks": [
           {
             "name": "iPod Touch",
-            "plays": 33,
+            "plays": 28,
             "pic": "https://i.scdn.co/image/ab67616d00001e023b9b742c5c525af6e6767d87"
           },
           {
@@ -228,7 +228,7 @@
       },
       {
         "name": "The Strokes",
-        "secondary": "54 listens",
+        "secondary": "48 listens",
         "id": "0epOFNiUfyON9EYx7Tpr6V",
         "pic": "https://i.scdn.co/image/ab6761610000517498856eea770468af6dd999d9",
         "genres": [],
@@ -237,7 +237,7 @@
         "tracks": [
           {
             "name": "What Ever Happened?",
-            "plays": 28,
+            "plays": 22,
             "pic": "https://i.scdn.co/image/ab67616d00001e020f35726025e0f025da4c688f"
           },
           {
@@ -274,57 +274,6 @@
             "name": "12:51",
             "plays": 1,
             "pic": "https://i.scdn.co/image/ab67616d00001e020f35726025e0f025da4c688f"
-          }
-        ]
-      },
-      {
-        "name": "A$AP Rocky",
-        "secondary": "50 listens",
-        "id": "13ubrt8QOOCPljQ2FL1Kca",
-        "pic": "https://i.scdn.co/image/ab67616100005174ad160b333f9a240f84aff7d7",
-        "genres": [],
-        "url": "https://open.spotify.com/artist/13ubrt8QOOCPljQ2FL1Kca",
-        "last": "2026-12-26T21:54:55.176Z",
-        "tracks": [
-          {
-            "name": "Peso",
-            "plays": 24,
-            "pic": "https://i.scdn.co/image/ab67616d00001e02c8ced8a4d6b6b61eb592f3dd"
-          },
-          {
-            "name": "DON'T BE DUMB / TRIP BABY",
-            "plays": 7,
-            "pic": "https://i.scdn.co/image/ab67616d00001e02be35d523672e13da3debc413"
-          },
-          {
-            "name": "LVL",
-            "plays": 7,
-            "pic": "https://i.scdn.co/image/ab67616d00001e022ae92030b51fb8135d694af9"
-          },
-          {
-            "name": "Fashion Killa",
-            "plays": 4,
-            "pic": "https://i.scdn.co/image/ab67616d00001e022ae92030b51fb8135d694af9"
-          },
-          {
-            "name": "Sandman",
-            "plays": 4,
-            "pic": "https://i.scdn.co/image/ab67616d00001e02c8ced8a4d6b6b61eb592f3dd"
-          },
-          {
-            "name": "Hun43rd",
-            "plays": 2,
-            "pic": "https://i.scdn.co/image/ab67616d00001e02bfcb8d00cee4f8257a6b7fe1"
-          },
-          {
-            "name": "Wassup",
-            "plays": 1,
-            "pic": "https://i.scdn.co/image/ab67616d00001e02c8ced8a4d6b6b61eb592f3dd"
-          },
-          {
-            "name": "Everyday (feat. Rod Stewart, Miguel & Mark Ronson)",
-            "plays": 1,
-            "pic": "https://i.scdn.co/image/ab67616d00001e0249efdc44d0733042f8b99d57"
           }
         ]
       },
@@ -380,57 +329,6 @@
         ]
       },
       {
-        "name": "beabadoobee",
-        "secondary": "47 listens",
-        "id": "35l9BRT7MXmM8bv2WDQiyB",
-        "pic": "https://i.scdn.co/image/ab676161000051748724b689605796e605b6b439",
-        "genres": [],
-        "url": "https://open.spotify.com/artist/35l9BRT7MXmM8bv2WDQiyB",
-        "last": "2026-12-26T17:23:22.094Z",
-        "tracks": [
-          {
-            "name": "Talk",
-            "plays": 29,
-            "pic": "https://i.scdn.co/image/ab67616d00001e02384d10f967c2b914de7e2713"
-          },
-          {
-            "name": "10:36",
-            "plays": 6,
-            "pic": "https://i.scdn.co/image/ab67616d00001e02384d10f967c2b914de7e2713"
-          },
-          {
-            "name": "Beaches",
-            "plays": 6,
-            "pic": "https://i.scdn.co/image/ab67616d00001e027d9a2e7835a178df7b0153aa"
-          },
-          {
-            "name": "California",
-            "plays": 2,
-            "pic": "https://i.scdn.co/image/ab67616d00001e027d9a2e7835a178df7b0153aa"
-          },
-          {
-            "name": "Cologne",
-            "plays": 1,
-            "pic": "https://i.scdn.co/image/ab67616d00001e02110bbc10d8188cf73b3d336c"
-          },
-          {
-            "name": "Take A Bite",
-            "plays": 1,
-            "pic": "https://i.scdn.co/image/ab67616d00001e027d9a2e7835a178df7b0153aa"
-          },
-          {
-            "name": "See you Soon",
-            "plays": 1,
-            "pic": "https://i.scdn.co/image/ab67616d00001e02384d10f967c2b914de7e2713"
-          },
-          {
-            "name": "Post",
-            "plays": 1,
-            "pic": "https://i.scdn.co/image/ab67616d00001e027d9a2e7835a178df7b0153aa"
-          }
-        ]
-      },
-      {
         "name": "Paramore",
         "secondary": "47 listens",
         "id": "74XFHRwlV6OrjEM0A2NCMF",
@@ -478,6 +376,108 @@
             "name": "(One of Those) Crazy Girls",
             "plays": 1,
             "pic": "https://i.scdn.co/image/ab67616d00001e02532033d0d90736f661c13d35"
+          }
+        ]
+      },
+      {
+        "name": "A$AP Rocky",
+        "secondary": "45 listens",
+        "id": "13ubrt8QOOCPljQ2FL1Kca",
+        "pic": "https://i.scdn.co/image/ab67616100005174ad160b333f9a240f84aff7d7",
+        "genres": [],
+        "url": "https://open.spotify.com/artist/13ubrt8QOOCPljQ2FL1Kca",
+        "last": "2026-12-26T21:54:55.176Z",
+        "tracks": [
+          {
+            "name": "Peso",
+            "plays": 19,
+            "pic": "https://i.scdn.co/image/ab67616d00001e02c8ced8a4d6b6b61eb592f3dd"
+          },
+          {
+            "name": "DON'T BE DUMB / TRIP BABY",
+            "plays": 7,
+            "pic": "https://i.scdn.co/image/ab67616d00001e02be35d523672e13da3debc413"
+          },
+          {
+            "name": "LVL",
+            "plays": 7,
+            "pic": "https://i.scdn.co/image/ab67616d00001e022ae92030b51fb8135d694af9"
+          },
+          {
+            "name": "Fashion Killa",
+            "plays": 4,
+            "pic": "https://i.scdn.co/image/ab67616d00001e022ae92030b51fb8135d694af9"
+          },
+          {
+            "name": "Sandman",
+            "plays": 4,
+            "pic": "https://i.scdn.co/image/ab67616d00001e02c8ced8a4d6b6b61eb592f3dd"
+          },
+          {
+            "name": "Hun43rd",
+            "plays": 2,
+            "pic": "https://i.scdn.co/image/ab67616d00001e02bfcb8d00cee4f8257a6b7fe1"
+          },
+          {
+            "name": "Wassup",
+            "plays": 1,
+            "pic": "https://i.scdn.co/image/ab67616d00001e02c8ced8a4d6b6b61eb592f3dd"
+          },
+          {
+            "name": "Everyday (feat. Rod Stewart, Miguel & Mark Ronson)",
+            "plays": 1,
+            "pic": "https://i.scdn.co/image/ab67616d00001e0249efdc44d0733042f8b99d57"
+          }
+        ]
+      },
+      {
+        "name": "beabadoobee",
+        "secondary": "42 listens",
+        "id": "35l9BRT7MXmM8bv2WDQiyB",
+        "pic": "https://i.scdn.co/image/ab676161000051748724b689605796e605b6b439",
+        "genres": [],
+        "url": "https://open.spotify.com/artist/35l9BRT7MXmM8bv2WDQiyB",
+        "last": "2026-12-26T17:23:22.094Z",
+        "tracks": [
+          {
+            "name": "Talk",
+            "plays": 24,
+            "pic": "https://i.scdn.co/image/ab67616d00001e02384d10f967c2b914de7e2713"
+          },
+          {
+            "name": "10:36",
+            "plays": 6,
+            "pic": "https://i.scdn.co/image/ab67616d00001e02384d10f967c2b914de7e2713"
+          },
+          {
+            "name": "Beaches",
+            "plays": 6,
+            "pic": "https://i.scdn.co/image/ab67616d00001e027d9a2e7835a178df7b0153aa"
+          },
+          {
+            "name": "California",
+            "plays": 2,
+            "pic": "https://i.scdn.co/image/ab67616d00001e027d9a2e7835a178df7b0153aa"
+          },
+          {
+            "name": "Cologne",
+            "plays": 1,
+            "pic": "https://i.scdn.co/image/ab67616d00001e02110bbc10d8188cf73b3d336c"
+          },
+          {
+            "name": "Take A Bite",
+            "plays": 1,
+            "pic": "https://i.scdn.co/image/ab67616d00001e027d9a2e7835a178df7b0153aa"
+          },
+          {
+            "name": "See you Soon",
+            "plays": 1,
+            "pic": "https://i.scdn.co/image/ab67616d00001e02384d10f967c2b914de7e2713"
+          },
+          {
+            "name": "Post",
+            "plays": 1,
+            "pic": "https://i.scdn.co/image/ab67616d00001e027d9a2e7835a178df7b0153aa"
           }
         ]
       },
