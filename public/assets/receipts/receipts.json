@@ -15,18 +15,6 @@
         "last": "2026-12-26T17:53:10.385Z"
       },
       {
-        "name": "iPod Touch",
-        "secondary": "14 plays",
-        "id": "1xqT27jSG1Y15vOXfsV0gv",
-        "artist": "Ninajirachi",
-        "album": "I Love My Computer",
-        "year": "2025",
-        "ms": 196522,
-        "pic": "https://i.scdn.co/image/ab67616d00001e023b9b742c5c525af6e6767d87",
-        "url": "https://open.spotify.com/track/1xqT27jSG1Y15vOXfsV0gv",
-        "last": "2026-12-25T23:34:53.204Z"
-      },
-      {
         "name": "ERASE YOUR SOCIAL",
         "secondary": "14 plays",
         "id": "6VyuRrtlCvxzL9n4HRlhFi",
@@ -37,6 +25,18 @@
         "pic": "https://i.scdn.co/image/ab67616d00001e0242f1c3ef70c241fe934bbcca",
         "url": "https://open.spotify.com/track/6VyuRrtlCvxzL9n4HRlhFi",
         "last": "2026-12-28T21:47:29.103Z"
+      },
+      {
+        "name": "iPod Touch",
+        "secondary": "13 plays",
+        "id": "1xqT27jSG1Y15vOXfsV0gv",
+        "artist": "Ninajirachi",
+        "album": "I Love My Computer",
+        "year": "2025",
+        "ms": 196522,
+        "pic": "https://i.scdn.co/image/ab67616d00001e023b9b742c5c525af6e6767d87",
+        "url": "https://open.spotify.com/track/1xqT27jSG1Y15vOXfsV0gv",
+        "last": "2026-12-25T23:34:53.204Z"
       },
       {
         "name": "Knot Me",
@@ -126,7 +126,7 @@
     "artists-1m": [
       {
         "name": "Lucy Bedroque",
-        "secondary": "97 listens",
+        "secondary": "96 listens",
         "id": "2I8H267eH5va9da4vGt38O",
         "pic": "https://i.scdn.co/image/ab676161000051749803c5232720ce1f024ca93f",
         "genres": [],
@@ -228,7 +228,7 @@
       },
       {
         "name": "fakemink",
-        "secondary": "47 listens",
+        "secondary": "46 listens",
         "id": "0qc4BFxcwRFZfevTck4fOi",
         "pic": "https://i.scdn.co/image/ab67616100005174fea7ad1b3bc4a7f94234bd1c",
         "genres": [],
@@ -261,14 +261,14 @@
             "pic": "https://i.scdn.co/image/ab67616d00001e024a8d870aff0c63f489ebd063"
           },
           {
-            "name": "Face To Face",
-            "plays": 3,
-            "pic": "https://i.scdn.co/image/ab67616d00001e02909a8f4e79302b0d43737330"
-          },
-          {
             "name": "Milk & Honey .",
             "plays": 3,
             "pic": "https://i.scdn.co/image/ab67616d00001e02423ed6dcc25a665806ded0c0"
+          },
+          {
+            "name": "Face To Face",
+            "plays": 2,
+            "pic": "https://i.scdn.co/image/ab67616d00001e02909a8f4e79302b0d43737330"
           },
           {
             "name": "Look At Me",
@@ -381,7 +381,7 @@
       },
       {
         "name": "Ninajirachi",
-        "secondary": "36 listens",
+        "secondary": "35 listens",
         "id": "3MekbRujJg5VZThubOlrkR",
         "pic": "https://i.scdn.co/image/ab676161000051746363b3a1630b8811a4d3d718",
         "genres": [],
@@ -390,7 +390,7 @@
         "tracks": [
           {
             "name": "iPod Touch",
-            "plays": 14,
+            "plays": 13,
             "pic": "https://i.scdn.co/image/ab67616d00001e023b9b742c5c525af6e6767d87"
           },
           {
