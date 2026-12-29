@@ -28137,6 +28137,39 @@
       "artists": [
         "Lucy Bedroque"
       ]
+    },
+    {
+      "played_at": "2026-12-28T13:54:01.882Z",
+      "track_id": "6VyuRrtlCvxzL9n4HRlhFi",
+      "track_name": "ERASE YOUR SOCIAL",
+      "artist_ids": [
+        "2I8H267eH5va9da4vGt38O"
+      ],
+      "artists": [
+        "Lucy Bedroque"
+      ]
+    },
+    {
+      "played_at": "2026-12-28T21:47:29.103Z",
+      "track_id": "6VyuRrtlCvxzL9n4HRlhFi",
+      "track_name": "ERASE YOUR SOCIAL",
+      "artist_ids": [
+        "2I8H267eH5va9da4vGt38O"
+      ],
+      "artists": [
+        "Lucy Bedroque"
+      ]
+    },
+    {
+      "played_at": "2026-12-28T21:52:04.057Z",
+      "track_id": "3SoarlzPEiF7NgSeGsh44S",
+      "track_name": "the feeling",
+      "artist_ids": [
+        "57vWImR43h4CaDao012Ofp"
+      ],
+      "artists": [
+        "Steve Lacy"
+      ]
     }
   ]
 }
