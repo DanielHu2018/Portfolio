@@ -4,7 +4,7 @@
     "tracks-1m": [
       {
         "name": "Easter Pink",
-        "secondary": "16 plays",
+        "secondary": "15 plays",
         "id": "6RM6SBmaiv1ouUxh9nmQLj",
         "artist": "fakemink",
         "album": "Easter Pink",
@@ -16,7 +16,7 @@
       },
       {
         "name": "ERASE YOUR SOCIAL",
-        "secondary": "14 plays",
+        "secondary": "13 plays",
         "id": "6VyuRrtlCvxzL9n4HRlhFi",
         "artist": "Lucy Bedroque",
         "album": "c",
@@ -28,7 +28,7 @@
       },
       {
         "name": "iPod Touch",
-        "secondary": "13 plays",
+        "secondary": "12 plays",
         "id": "1xqT27jSG1Y15vOXfsV0gv",
         "artist": "Ninajirachi",
         "album": "I Love My Computer",
@@ -37,30 +37,6 @@
         "pic": "https://i.scdn.co/image/ab67616d00001e023b9b742c5c525af6e6767d87",
         "url": "https://open.spotify.com/track/1xqT27jSG1Y15vOXfsV0gv",
         "last": "2026-12-25T23:34:53.204Z"
-      },
-      {
-        "name": "Knot Me",
-        "secondary": "12 plays",
-        "id": "3n6Djc8XgC8VJwe1MGmWYf",
-        "artist": "Lucy Bedroque",
-        "album": "Fête de la Vanille",
-        "year": "2024",
-        "ms": 244735,
-        "pic": "https://i.scdn.co/image/ab67616d00001e02367048530b1e018c30162d35",
-        "url": "https://open.spotify.com/track/3n6Djc8XgC8VJwe1MGmWYf",
-        "last": "2026-12-26T19:35:26.018Z"
-      },
-      {
-        "name": "How to Pretend",
-        "secondary": "11 plays",
-        "id": "0H0eIjcXruQpntK0LuNa5v",
-        "artist": "Lucy Bedroque",
-        "album": "Fête de la Vanille",
-        "year": "2024",
-        "ms": 224086,
-        "pic": "https://i.scdn.co/image/ab67616d00001e02367048530b1e018c30162d35",
-        "url": "https://open.spotify.com/track/0H0eIjcXruQpntK0LuNa5v",
-        "last": "2026-12-25T23:42:25.086Z"
       },
       {
         "name": "Delete",
@@ -73,6 +49,18 @@
         "pic": "https://i.scdn.co/image/ab67616d00001e023b9b742c5c525af6e6767d87",
         "url": "https://open.spotify.com/track/0CVbCtcdXAIw00YBXXbneu",
         "last": "2026-12-25T23:19:54.884Z"
+      },
+      {
+        "name": "Knot Me",
+        "secondary": "11 plays",
+        "id": "3n6Djc8XgC8VJwe1MGmWYf",
+        "artist": "Lucy Bedroque",
+        "album": "Fête de la Vanille",
+        "year": "2024",
+        "ms": 244735,
+        "pic": "https://i.scdn.co/image/ab67616d00001e02367048530b1e018c30162d35",
+        "url": "https://open.spotify.com/track/3n6Djc8XgC8VJwe1MGmWYf",
+        "last": "2026-12-26T19:35:26.018Z"
       },
       {
         "name": "Stateside",
@@ -99,16 +87,16 @@
         "last": "2026-12-27T13:26:48.345Z"
       },
       {
-        "name": "Don't Look Back In Anger - Remastered",
+        "name": "How to Pretend",
         "secondary": "10 plays",
-        "id": "12dU3vAh6AFoJkisorfoUl",
-        "artist": "Oasis",
-        "album": "(What's The Story) Morning Glory? (Deluxe Remastered Edition)",
-        "year": "1995",
-        "ms": 289560,
-        "pic": "https://i.scdn.co/image/ab67616d00001e027a4c8c59851c88f6794c3cbf",
-        "url": "https://open.spotify.com/track/12dU3vAh6AFoJkisorfoUl",
-        "last": "2026-12-23T01:31:01.822Z"
+        "id": "0H0eIjcXruQpntK0LuNa5v",
+        "artist": "Lucy Bedroque",
+        "album": "Fête de la Vanille",
+        "year": "2024",
+        "ms": 224086,
+        "pic": "https://i.scdn.co/image/ab67616d00001e02367048530b1e018c30162d35",
+        "url": "https://open.spotify.com/track/0H0eIjcXruQpntK0LuNa5v",
+        "last": "2026-12-25T23:42:25.086Z"
       },
       {
         "name": "Princess",
@@ -121,12 +109,24 @@
         "pic": "https://i.scdn.co/image/ab67616d00001e023865a0a3cc677b2b547d6506",
         "url": "https://open.spotify.com/track/7hKUH1NXQXOt6bQjHhRZQg",
         "last": "2026-12-26T21:15:58.775Z"
+      },
+      {
+        "name": "Cherry-coloured Funk",
+        "secondary": "10 plays",
+        "id": "37pKTyMwalomKCZjxTc2QZ",
+        "artist": "Cocteau Twins",
+        "album": "Heaven or Las Vegas",
+        "year": "1990",
+        "ms": 192466,
+        "pic": "https://i.scdn.co/image/ab67616d00001e02fe6211303e796f3d5b7a0e02",
+        "url": "https://open.spotify.com/track/37pKTyMwalomKCZjxTc2QZ",
+        "last": "2026-12-25T23:23:06.510Z"
       }
     ],
     "artists-1m": [
       {
         "name": "Lucy Bedroque",
-        "secondary": "96 listens",
+        "secondary": "92 listens",
         "id": "2I8H267eH5va9da4vGt38O",
         "pic": "https://i.scdn.co/image/ab676161000051749803c5232720ce1f024ca93f",
         "genres": [],
@@ -135,17 +135,17 @@
         "tracks": [
           {
             "name": "ERASE YOUR SOCIAL",
-            "plays": 14,
+            "plays": 13,
             "pic": "https://i.scdn.co/image/ab67616d00001e0242f1c3ef70c241fe934bbcca"
           },
           {
             "name": "Knot Me",
-            "plays": 12,
+            "plays": 11,
             "pic": "https://i.scdn.co/image/ab67616d00001e02367048530b1e018c30162d35"
           },
           {
             "name": "How to Pretend",
-            "plays": 11,
+            "plays": 10,
             "pic": "https://i.scdn.co/image/ab67616d00001e02367048530b1e018c30162d35"
           },
           {
@@ -177,7 +177,7 @@
       },
       {
         "name": "Paramore",
-        "secondary": "49 listens",
+        "secondary": "48 listens",
         "id": "74XFHRwlV6OrjEM0A2NCMF",
         "pic": "https://i.scdn.co/image/ab67616100005174b10c34546a4ca2d7faeb8865",
         "genres": [],
@@ -201,7 +201,7 @@
           },
           {
             "name": "The Only Exception",
-            "plays": 8,
+            "plays": 7,
             "pic": "https://i.scdn.co/image/ab67616d00001e02e01d7d558032457b0e4883f6"
           },
           {
@@ -228,7 +228,7 @@
       },
       {
         "name": "fakemink",
-        "secondary": "46 listens",
+        "secondary": "45 listens",
         "id": "0qc4BFxcwRFZfevTck4fOi",
         "pic": "https://i.scdn.co/image/ab67616100005174fea7ad1b3bc4a7f94234bd1c",
         "genres": [],
@@ -237,7 +237,7 @@
         "tracks": [
           {
             "name": "Easter Pink",
-            "plays": 16,
+            "plays": 15,
             "pic": "https://i.scdn.co/image/ab67616d00001e02148b32e65eb2564ea53b5f74"
           },
           {
@@ -381,7 +381,7 @@
       },
       {
         "name": "Ninajirachi",
-        "secondary": "35 listens",
+        "secondary": "34 listens",
         "id": "3MekbRujJg5VZThubOlrkR",
         "pic": "https://i.scdn.co/image/ab676161000051746363b3a1630b8811a4d3d718",
         "genres": [],
@@ -390,7 +390,7 @@
         "tracks": [
           {
             "name": "iPod Touch",
-            "plays": 13,
+            "plays": 12,
             "pic": "https://i.scdn.co/image/ab67616d00001e023b9b742c5c525af6e6767d87"
           },
           {
@@ -427,57 +427,6 @@
             "name": "Fuck My Computer",
             "plays": 1,
             "pic": "https://i.scdn.co/image/ab67616d00001e023b9b742c5c525af6e6767d87"
-          }
-        ]
-      },
-      {
-        "name": "A$AP Rocky",
-        "secondary": "34 listens",
-        "id": "13ubrt8QOOCPljQ2FL1Kca",
-        "pic": "https://i.scdn.co/image/ab67616100005174ad160b333f9a240f84aff7d7",
-        "genres": [],
-        "url": "https://open.spotify.com/artist/13ubrt8QOOCPljQ2FL1Kca",
-        "last": "2026-12-26T21:54:55.176Z",
-        "tracks": [
-          {
-            "name": "Peso",
-            "plays": 8,
-            "pic": "https://i.scdn.co/image/ab67616d00001e0220f0799a7bfd974e465fea7a"
-          },
-          {
-            "name": "DON'T BE DUMB / TRIP BABY",
-            "plays": 7,
-            "pic": "https://i.scdn.co/image/ab67616d00001e02be35d523672e13da3debc413"
-          },
-          {
-            "name": "LVL",
-            "plays": 7,
-            "pic": "https://i.scdn.co/image/ab67616d00001e022ae92030b51fb8135d694af9"
-          },
-          {
-            "name": "Fashion Killa",
-            "plays": 4,
-            "pic": "https://i.scdn.co/image/ab67616d00001e022ae92030b51fb8135d694af9"
-          },
-          {
-            "name": "Sandman",
-            "plays": 4,
-            "pic": "https://i.scdn.co/image/ab67616d00001e02c8ced8a4d6b6b61eb592f3dd"
-          },
-          {
-            "name": "Hun43rd",
-            "plays": 2,
-            "pic": "https://i.scdn.co/image/ab67616d00001e02bfcb8d00cee4f8257a6b7fe1"
-          },
-          {
-            "name": "Wassup",
-            "plays": 1,
-            "pic": "https://i.scdn.co/image/ab67616d00001e02c8ced8a4d6b6b61eb592f3dd"
-          },
-          {
-            "name": "Everyday (feat. Rod Stewart, Miguel & Mark Ronson)",
-            "plays": 1,
-            "pic": "https://i.scdn.co/image/ab67616d00001e0249efdc44d0733042f8b99d57"
           }
         ]
       },
@@ -533,8 +482,59 @@
         ]
       },
       {
+        "name": "A$AP Rocky",
+        "secondary": "33 listens",
+        "id": "13ubrt8QOOCPljQ2FL1Kca",
+        "pic": "https://i.scdn.co/image/ab67616100005174ad160b333f9a240f84aff7d7",
+        "genres": [],
+        "url": "https://open.spotify.com/artist/13ubrt8QOOCPljQ2FL1Kca",
+        "last": "2026-12-26T21:54:55.176Z",
+        "tracks": [
+          {
+            "name": "Peso",
+            "plays": 8,
+            "pic": "https://i.scdn.co/image/ab67616d00001e0220f0799a7bfd974e465fea7a"
+          },
+          {
+            "name": "LVL",
+            "plays": 7,
+            "pic": "https://i.scdn.co/image/ab67616d00001e022ae92030b51fb8135d694af9"
+          },
+          {
+            "name": "DON'T BE DUMB / TRIP BABY",
+            "plays": 6,
+            "pic": "https://i.scdn.co/image/ab67616d00001e02be35d523672e13da3debc413"
+          },
+          {
+            "name": "Fashion Killa",
+            "plays": 4,
+            "pic": "https://i.scdn.co/image/ab67616d00001e022ae92030b51fb8135d694af9"
+          },
+          {
+            "name": "Sandman",
+            "plays": 4,
+            "pic": "https://i.scdn.co/image/ab67616d00001e02c8ced8a4d6b6b61eb592f3dd"
+          },
+          {
+            "name": "Hun43rd",
+            "plays": 2,
+            "pic": "https://i.scdn.co/image/ab67616d00001e02bfcb8d00cee4f8257a6b7fe1"
+          },
+          {
+            "name": "Wassup",
+            "plays": 1,
+            "pic": "https://i.scdn.co/image/ab67616d00001e02c8ced8a4d6b6b61eb592f3dd"
+          },
+          {
+            "name": "Everyday (feat. Rod Stewart, Miguel & Mark Ronson)",
+            "plays": 1,
+            "pic": "https://i.scdn.co/image/ab67616d00001e0249efdc44d0733042f8b99d57"
+          }
+        ]
+      },
+      {
         "name": "The Cranberries",
-        "secondary": "32 listens",
+        "secondary": "30 listens",
         "id": "7t0rwkOPGlDPEhaOcVtOt9",
         "pic": "https://i.scdn.co/image/ab676161000051749d7ed10720669900a0649c98",
         "genres": [],
@@ -542,14 +542,14 @@
         "last": "2026-12-26T19:48:35.139Z",
         "tracks": [
           {
-            "name": "Linger - Remastered 2026",
-            "plays": 9,
-            "pic": "https://i.scdn.co/image/ab67616d00001e02753dbf92830094154a21b193"
-          },
-          {
             "name": "Zombie - 2025 Remastered",
             "plays": 9,
             "pic": "https://i.scdn.co/image/ab67616d00001e0220a28883cdd0fc7d5f85a9a9"
+          },
+          {
+            "name": "Linger - Remastered 2026",
+            "plays": 8,
+            "pic": "https://i.scdn.co/image/ab67616d00001e02753dbf92830094154a21b193"
           },
           {
             "name": "Sunday - Remastered 2026",
@@ -557,14 +557,14 @@
             "pic": "https://i.scdn.co/image/ab67616d00001e02753dbf92830094154a21b193"
           },
           {
-            "name": "Dreams - Remastered 2026",
-            "plays": 3,
-            "pic": "https://i.scdn.co/image/ab67616d00001e02753dbf92830094154a21b193"
-          },
-          {
             "name": "Ode To My Family - 2025 Remastered",
             "plays": 2,
             "pic": "https://i.scdn.co/image/ab67616d00001e0220a28883cdd0fc7d5f85a9a9"
+          },
+          {
+            "name": "Dreams - Remastered 2026",
+            "plays": 2,
+            "pic": "https://i.scdn.co/image/ab67616d00001e02753dbf92830094154a21b193"
           },
           {
             "name": "When You're Gone",
