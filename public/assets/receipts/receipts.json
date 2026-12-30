@@ -4,7 +4,7 @@
     "tracks-1m": [
       {
         "name": "Easter Pink",
-        "secondary": "15 plays",
+        "secondary": "14 plays",
         "id": "6RM6SBmaiv1ouUxh9nmQLj",
         "artist": "fakemink",
         "album": "Easter Pink",
@@ -25,30 +25,6 @@
         "pic": "https://i.scdn.co/image/ab67616d00001e0242f1c3ef70c241fe934bbcca",
         "url": "https://open.spotify.com/track/6VyuRrtlCvxzL9n4HRlhFi",
         "last": "2026-12-28T21:47:29.103Z"
-      },
-      {
-        "name": "iPod Touch",
-        "secondary": "12 plays",
-        "id": "1xqT27jSG1Y15vOXfsV0gv",
-        "artist": "Ninajirachi",
-        "album": "I Love My Computer",
-        "year": "2025",
-        "ms": 196522,
-        "pic": "https://i.scdn.co/image/ab67616d00001e023b9b742c5c525af6e6767d87",
-        "url": "https://open.spotify.com/track/1xqT27jSG1Y15vOXfsV0gv",
-        "last": "2026-12-25T23:34:53.204Z"
-      },
-      {
-        "name": "Knot Me",
-        "secondary": "11 plays",
-        "id": "3n6Djc8XgC8VJwe1MGmWYf",
-        "artist": "Lucy Bedroque",
-        "album": "Fête de la Vanille",
-        "year": "2024",
-        "ms": 244735,
-        "pic": "https://i.scdn.co/image/ab67616d00001e02367048530b1e018c30162d35",
-        "url": "https://open.spotify.com/track/3n6Djc8XgC8VJwe1MGmWYf",
-        "last": "2026-12-26T19:35:26.018Z"
       },
       {
         "name": "Stateside",
@@ -75,28 +51,16 @@
         "last": "2026-12-27T13:26:48.345Z"
       },
       {
-        "name": "Princess",
-        "secondary": "10 plays",
-        "id": "7hKUH1NXQXOt6bQjHhRZQg",
-        "artist": "Feng",
-        "album": "Princess",
+        "name": "iPod Touch",
+        "secondary": "11 plays",
+        "id": "1xqT27jSG1Y15vOXfsV0gv",
+        "artist": "Ninajirachi",
+        "album": "I Love My Computer",
         "year": "2025",
-        "ms": 87272,
-        "pic": "https://i.scdn.co/image/ab67616d00001e023865a0a3cc677b2b547d6506",
-        "url": "https://open.spotify.com/track/7hKUH1NXQXOt6bQjHhRZQg",
-        "last": "2026-12-26T21:15:58.775Z"
-      },
-      {
-        "name": "Cherry-coloured Funk",
-        "secondary": "10 plays",
-        "id": "37pKTyMwalomKCZjxTc2QZ",
-        "artist": "Cocteau Twins",
-        "album": "Heaven or Las Vegas",
-        "year": "1990",
-        "ms": 192466,
-        "pic": "https://i.scdn.co/image/ab67616d00001e02fe6211303e796f3d5b7a0e02",
-        "url": "https://open.spotify.com/track/37pKTyMwalomKCZjxTc2QZ",
-        "last": "2026-12-25T23:23:06.510Z"
+        "ms": 196522,
+        "pic": "https://i.scdn.co/image/ab67616d00001e023b9b742c5c525af6e6767d87",
+        "url": "https://open.spotify.com/track/1xqT27jSG1Y15vOXfsV0gv",
+        "last": "2026-12-25T23:34:53.204Z"
       },
       {
         "name": "Self Control",
@@ -121,12 +85,48 @@
         "pic": "https://i.scdn.co/image/ab67616d00001e02b236d0eae2659e7e7adb8b56",
         "url": "https://open.spotify.com/track/1ZLtE9tSJdaUiIJ9YoKHQe",
         "last": "2026-12-26T19:31:22.263Z"
+      },
+      {
+        "name": "Pressure",
+        "secondary": "10 plays",
+        "id": "7mG2RbhyzGsjpQOz568d39",
+        "artist": "Paramore",
+        "album": "All We Know Is Falling",
+        "year": "2005",
+        "ms": 185733,
+        "pic": "https://i.scdn.co/image/ab67616d00001e025cab62839794c2cc3d6a135b",
+        "url": "https://open.spotify.com/track/7mG2RbhyzGsjpQOz568d39",
+        "last": "2026-12-26T00:09:35.910Z"
+      },
+      {
+        "name": "Knot Me",
+        "secondary": "10 plays",
+        "id": "3n6Djc8XgC8VJwe1MGmWYf",
+        "artist": "Lucy Bedroque",
+        "album": "Fête de la Vanille",
+        "year": "2024",
+        "ms": 244735,
+        "pic": "https://i.scdn.co/image/ab67616d00001e02367048530b1e018c30162d35",
+        "url": "https://open.spotify.com/track/3n6Djc8XgC8VJwe1MGmWYf",
+        "last": "2026-12-26T19:35:26.018Z"
+      },
+      {
+        "name": "Delete",
+        "secondary": "10 plays",
+        "id": "0CVbCtcdXAIw00YBXXbneu",
+        "artist": "Ninajirachi",
+        "album": "I Love My Computer",
+        "year": "2025",
+        "ms": 231365,
+        "pic": "https://i.scdn.co/image/ab67616d00001e023b9b742c5c525af6e6767d87",
+        "url": "https://open.spotify.com/track/0CVbCtcdXAIw00YBXXbneu",
+        "last": "2026-12-25T23:19:54.884Z"
       }
     ],
     "artists-1m": [
       {
         "name": "Lucy Bedroque",
-        "secondary": "91 listens",
+        "secondary": "90 listens",
         "id": "2I8H267eH5va9da4vGt38O",
         "pic": "https://i.scdn.co/image/ab676161000051749803c5232720ce1f024ca93f",
         "genres": [],
@@ -140,7 +140,7 @@
           },
           {
             "name": "Knot Me",
-            "plays": 11,
+            "plays": 10,
             "pic": "https://i.scdn.co/image/ab67616d00001e02367048530b1e018c30162d35"
           },
           {
@@ -228,7 +228,7 @@
       },
       {
         "name": "fakemink",
-        "secondary": "43 listens",
+        "secondary": "41 listens",
         "id": "0qc4BFxcwRFZfevTck4fOi",
         "pic": "https://i.scdn.co/image/ab67616100005174fea7ad1b3bc4a7f94234bd1c",
         "genres": [],
@@ -237,7 +237,7 @@
         "tracks": [
           {
             "name": "Easter Pink",
-            "plays": 15,
+            "plays": 14,
             "pic": "https://i.scdn.co/image/ab67616d00001e02148b32e65eb2564ea53b5f74"
           },
           {
@@ -266,14 +266,14 @@
             "pic": "https://i.scdn.co/image/ab67616d00001e0211177bbdbdd2ed6f8d409616"
           },
           {
-            "name": "Face To Face",
-            "plays": 2,
-            "pic": "https://i.scdn.co/image/ab67616d00001e02909a8f4e79302b0d43737330"
-          },
-          {
             "name": "Look At Me",
             "plays": 2,
             "pic": "https://i.scdn.co/image/ab67616d00001e02124264cc7959edf33748823c"
+          },
+          {
+            "name": "What Now ?",
+            "plays": 2,
+            "pic": "https://i.scdn.co/image/ab67616d00001e0220317b5b8928c25ba9b3e498"
           }
         ]
       },
@@ -431,57 +431,6 @@
         ]
       },
       {
-        "name": "Ninajirachi",
-        "secondary": "33 listens",
-        "id": "3MekbRujJg5VZThubOlrkR",
-        "pic": "https://i.scdn.co/image/ab676161000051746363b3a1630b8811a4d3d718",
-        "genres": [],
-        "url": "https://open.spotify.com/artist/3MekbRujJg5VZThubOlrkR",
-        "last": "2026-12-26T20:19:22.072Z",
-        "tracks": [
-          {
-            "name": "iPod Touch",
-            "plays": 12,
-            "pic": "https://i.scdn.co/image/ab67616d00001e023b9b742c5c525af6e6767d87"
-          },
-          {
-            "name": "Delete",
-            "plays": 10,
-            "pic": "https://i.scdn.co/image/ab67616d00001e023b9b742c5c525af6e6767d87"
-          },
-          {
-            "name": "WannaCry",
-            "plays": 3,
-            "pic": "https://i.scdn.co/image/ab67616d00001e02a4cd3b67b8747f787068b366"
-          },
-          {
-            "name": "Infohazard",
-            "plays": 2,
-            "pic": "https://i.scdn.co/image/ab67616d00001e023b9b742c5c525af6e6767d87"
-          },
-          {
-            "name": "Battery Death / Took It Too Far",
-            "plays": 1,
-            "pic": "https://i.scdn.co/image/ab67616d00001e025627491f58da1415e3d01f08"
-          },
-          {
-            "name": "Perfect Pinterest Garden - Ninajirachi & underscores Remix",
-            "plays": 1,
-            "pic": "https://i.scdn.co/image/ab67616d00001e02d2425ac83bd7f4fec63f1c9c"
-          },
-          {
-            "name": "It's You - underscores' \"It’s U\" Remix",
-            "plays": 1,
-            "pic": "https://i.scdn.co/image/ab67616d00001e025627491f58da1415e3d01f08"
-          },
-          {
-            "name": "Fuck My Computer",
-            "plays": 1,
-            "pic": "https://i.scdn.co/image/ab67616d00001e023b9b742c5c525af6e6767d87"
-          }
-        ]
-      },
-      {
         "name": "A$AP Rocky",
         "secondary": "33 listens",
         "id": "13ubrt8QOOCPljQ2FL1Kca",
@@ -533,43 +482,53 @@
         ]
       },
       {
-        "name": "The Cranberries",
-        "secondary": "30 listens",
-        "id": "7t0rwkOPGlDPEhaOcVtOt9",
-        "pic": "https://i.scdn.co/image/ab676161000051749d7ed10720669900a0649c98",
+        "name": "Ninajirachi",
+        "secondary": "32 listens",
+        "id": "3MekbRujJg5VZThubOlrkR",
+        "pic": "https://i.scdn.co/image/ab676161000051746363b3a1630b8811a4d3d718",
         "genres": [],
-        "url": "https://open.spotify.com/artist/7t0rwkOPGlDPEhaOcVtOt9",
-        "last": "2026-12-26T19:48:35.139Z",
+        "url": "https://open.spotify.com/artist/3MekbRujJg5VZThubOlrkR",
+        "last": "2026-12-26T20:19:22.072Z",
         "tracks": [
           {
-            "name": "Zombie - 2025 Remastered",
-            "plays": 9,
-            "pic": "https://i.scdn.co/image/ab67616d00001e0220a28883cdd0fc7d5f85a9a9"
+            "name": "iPod Touch",
+            "plays": 11,
+            "pic": "https://i.scdn.co/image/ab67616d00001e023b9b742c5c525af6e6767d87"
           },
           {
-            "name": "Linger - Remastered 2026",
-            "plays": 8,
-            "pic": "https://i.scdn.co/image/ab67616d00001e02753dbf92830094154a21b193"
+            "name": "Delete",
+            "plays": 10,
+            "pic": "https://i.scdn.co/image/ab67616d00001e023b9b742c5c525af6e6767d87"
           },
           {
-            "name": "Sunday - Remastered 2026",
-            "plays": 8,
-            "pic": "https://i.scdn.co/image/ab67616d00001e02753dbf92830094154a21b193"
+            "name": "WannaCry",
+            "plays": 3,
+            "pic": "https://i.scdn.co/image/ab67616d00001e02a4cd3b67b8747f787068b366"
           },
           {
-            "name": "Ode To My Family - 2025 Remastered",
+            "name": "Infohazard",
             "plays": 2,
-            "pic": "https://i.scdn.co/image/ab67616d00001e0220a28883cdd0fc7d5f85a9a9"
+            "pic": "https://i.scdn.co/image/ab67616d00001e023b9b742c5c525af6e6767d87"
           },
           {
-            "name": "Dreams - Remastered 2026",
-            "plays": 2,
-            "pic": "https://i.scdn.co/image/ab67616d00001e02753dbf92830094154a21b193"
-          },
-          {
-            "name": "When You're Gone",
+            "name": "Battery Death / Took It Too Far",
             "plays": 1,
-            "pic": "https://i.scdn.co/image/ab67616d00001e021eab8368d90f9c87692e6474"
+            "pic": "https://i.scdn.co/image/ab67616d00001e025627491f58da1415e3d01f08"
+          },
+          {
+            "name": "Perfect Pinterest Garden - Ninajirachi & underscores Remix",
+            "plays": 1,
+            "pic": "https://i.scdn.co/image/ab67616d00001e02d2425ac83bd7f4fec63f1c9c"
+          },
+          {
+            "name": "It's You - underscores' \"It’s U\" Remix",
+            "plays": 1,
+            "pic": "https://i.scdn.co/image/ab67616d00001e025627491f58da1415e3d01f08"
+          },
+          {
+            "name": "Fuck My Computer",
+            "plays": 1,
+            "pic": "https://i.scdn.co/image/ab67616d00001e023b9b742c5c525af6e6767d87"
           }
         ]
       },
@@ -621,6 +580,57 @@
             "name": "My Own Summer (Shove It)",
             "plays": 1,
             "pic": "https://i.scdn.co/image/ab67616d00001e020b1129853982ea17845d4eb6"
+          }
+        ]
+      },
+      {
+        "name": "beabadoobee",
+        "secondary": "26 listens",
+        "id": "35l9BRT7MXmM8bv2WDQiyB",
+        "pic": "https://i.scdn.co/image/ab676161000051748724b689605796e605b6b439",
+        "genres": [],
+        "url": "https://open.spotify.com/artist/35l9BRT7MXmM8bv2WDQiyB",
+        "last": "2026-12-26T17:23:22.094Z",
+        "tracks": [
+          {
+            "name": "Talk",
+            "plays": 8,
+            "pic": "https://i.scdn.co/image/ab67616d00001e02384d10f967c2b914de7e2713"
+          },
+          {
+            "name": "10:36",
+            "plays": 6,
+            "pic": "https://i.scdn.co/image/ab67616d00001e02384d10f967c2b914de7e2713"
+          },
+          {
+            "name": "Beaches",
+            "plays": 6,
+            "pic": "https://i.scdn.co/image/ab67616d00001e027d9a2e7835a178df7b0153aa"
+          },
+          {
+            "name": "California",
+            "plays": 2,
+            "pic": "https://i.scdn.co/image/ab67616d00001e027d9a2e7835a178df7b0153aa"
+          },
+          {
+            "name": "Cologne",
+            "plays": 1,
+            "pic": "https://i.scdn.co/image/ab67616d00001e02110bbc10d8188cf73b3d336c"
+          },
+          {
+            "name": "Take A Bite",
+            "plays": 1,
+            "pic": "https://i.scdn.co/image/ab67616d00001e027d9a2e7835a178df7b0153aa"
+          },
+          {
+            "name": "See you Soon",
+            "plays": 1,
+            "pic": "https://i.scdn.co/image/ab67616d00001e02384d10f967c2b914de7e2713"
+          },
+          {
+            "name": "Post",
+            "plays": 1,
+            "pic": "https://i.scdn.co/image/ab67616d00001e027d9a2e7835a178df7b0153aa"
           }
         ]
       }
