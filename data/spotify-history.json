@@ -28291,6 +28291,155 @@
       "artists": [
         "yeongseo"
       ]
+    },
+    {
+      "played_at": "2026-12-31T23:18:44.433Z",
+      "track_id": "4BBL8YQ1SUhSbcsEguX8kL",
+      "track_name": "Do It",
+      "artist_ids": [
+        "7HfUJxeVTgrvhk0eWHFzV7"
+      ],
+      "artists": [
+        "underscores"
+      ]
+    },
+    {
+      "played_at": "2026-12-31T23:33:35.950Z",
+      "track_id": "5ST9lMM8h2Ju7vzPsUkjFs",
+      "track_name": "Mona Lisa",
+      "artist_ids": [
+        "3dz0NnIZhtKKeXZxLOxCam",
+        "6R1kfr0GIWnwxY4zW11Vag"
+      ],
+      "artists": [
+        "Porter Robinson",
+        "Frost Children"
+      ]
+    },
+    {
+      "played_at": "2026-12-31T23:43:39.273Z",
+      "track_id": "7jkdIwcprpMI1K3of1aLj0",
+      "track_name": "I RUN MY HANDS THRU IT",
+      "artist_ids": [
+        "4lyCoxLN0aW7nJy5rec0tG"
+      ],
+      "artists": [
+        "daine"
+      ]
+    },
+    {
+      "played_at": "2026-12-31T23:48:35.461Z",
+      "track_id": "5PTG6rrL6EPFD9E2QMI2pl",
+      "track_name": "JAPAN",
+      "artist_ids": [
+        "0WOxhx4hikIsyF3CRPLC8W"
+      ],
+      "artists": [
+        "Famous Dex"
+      ]
+    },
+    {
+      "played_at": "2026-12-31T23:54:17.566Z",
+      "track_id": "0Fpen1PTuEnCmOJtUU9Iud",
+      "track_name": "New Patek",
+      "artist_ids": [
+        "4O15NlyKLIASxsJ0PrXPfz"
+      ],
+      "artists": [
+        "Lil Uzi Vert"
+      ]
+    },
+    {
+      "played_at": "2026-12-31T23:57:05.395Z",
+      "track_id": "3yk7PJnryiJ8mAPqsrujzf",
+      "track_name": "Location",
+      "artist_ids": [
+        "699OTQXzgjhIYAHMy9RyPD"
+      ],
+      "artists": [
+        "Playboi Carti"
+      ]
+    },
+    {
+      "played_at": "2026-12-31T23:58:43.482Z",
+      "track_id": "5gQcxYXqnofyocKgEbGYKt",
+      "track_name": "Bounce Out With That",
+      "artist_ids": [
+        "3gGUMEwIX6XodWsYEvKSal"
+      ],
+      "artists": [
+        "YBN Nahmir"
+      ]
+    },
+    {
+      "played_at": "2027-01-01T00:02:08.928Z",
+      "track_id": "7491l7CnemDkYH0jsoLvYr",
+      "track_name": "Guillotine",
+      "artist_ids": [
+        "3x3jSlhyv5CiCZDZlaTq0M"
+      ],
+      "artists": [
+        "Pi’erre Bourne"
+      ]
+    },
+    {
+      "played_at": "2027-01-01T00:05:42.979Z",
+      "track_id": "6NVPqZgAzkD3RmDRthNOqt",
+      "track_name": "Flaurrr",
+      "artist_ids": [
+        "6R1kfr0GIWnwxY4zW11Vag",
+        "3Xt3RrJMFv5SZkCfUE8C1J"
+      ],
+      "artists": [
+        "Frost Children",
+        "Kim Petras"
+      ]
+    },
+    {
+      "played_at": "2027-01-01T01:09:42.088Z",
+      "track_id": "2nTcgF0BGEJBI3argOQWps",
+      "track_name": "Sunday - Remastered 2026",
+      "artist_ids": [
+        "7t0rwkOPGlDPEhaOcVtOt9"
+      ],
+      "artists": [
+        "The Cranberries"
+      ]
+    },
+    {
+      "played_at": "2027-01-01T01:12:59.727Z",
+      "track_id": "1zfPxWc0WSQ2MyVsGTLGtF",
+      "track_name": "blade bird",
+      "artist_ids": [
+        "6fFcUOFcbjeIuEomuUthkw"
+      ],
+      "artists": [
+        "Oklou"
+      ]
+    },
+    {
+      "played_at": "2027-01-01T01:17:37.986Z",
+      "track_id": "0I3q5fE6wg7LIfHGngUTnV",
+      "track_name": "Ms. Jackson",
+      "artist_ids": [
+        "1G9G7WwrXka3Z1r7aIDjI7"
+      ],
+      "artists": [
+        "Outkast"
+      ]
+    },
+    {
+      "played_at": "2027-01-01T01:19:43.150Z",
+      "track_id": "57RA3JGafJm5zRtKJiKPIm",
+      "track_name": "Are You Bored Yet? (feat. Clairo)",
+      "artist_ids": [
+        "0NIPkIjTV8mB795yEIiPYL",
+        "3l0CmX0FuQjFxr8SK7Vqag"
+      ],
+      "artists": [
+        "Wallows",
+        "Clairo"
+      ]
     }
   ]
 }
